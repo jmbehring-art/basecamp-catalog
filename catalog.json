@@ -156,6 +156,45 @@
           "icon": "🔮"
         }
       ]
+    },
+    {
+      "id": "art_savanna",
+      "title": "Savannenfunde",
+      "color": "#e0a33a",
+      "items": [
+        {
+          "name": "Pfeilspitze",
+          "icon": "🪨"
+        },
+        {
+          "name": "Perlenkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Holzmaske",
+          "icon": "🎭"
+        },
+        {
+          "name": "Trommel",
+          "icon": "🥁"
+        },
+        {
+          "name": "Elfenbeinkamm",
+          "icon": "🪮"
+        },
+        {
+          "name": "Bronzespeer",
+          "icon": "🗡️"
+        },
+        {
+          "name": "Goldene Giraffe",
+          "icon": "🦒"
+        },
+        {
+          "name": "Goldener Löwenkopf",
+          "icon": "🦁"
+        }
+      ]
     }
   ],
   "regions": [
@@ -430,6 +469,74 @@
       "minApp": "0.14.0",
       "artifact": "art_cave",
       "museum": "Der Kristall des Lichts aus der großen Halle. Er sammelt jeden Lichtstrahl und strahlt ihn verstärkt zurück."
+    },
+    {
+      "id": "savanna",
+      "title": "Savanne",
+      "intro": "Goldenes Gras bis zum Horizont, ein riesiger Affenbrotbaum – und an den Felsen uralte Malereien.",
+      "outro": "Die Felsmalereien sind entschlüsselt! Sie zeigen einen Fluss voller Mangroven.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_savanna"
+      ],
+      "tasks": [
+        {
+          "id": "lodge",
+          "title": "Safarizelt aufbauen",
+          "cost": 60,
+          "x": 0.26,
+          "y": 0.8,
+          "w": 0.34
+        },
+        {
+          "id": "waterhole",
+          "title": "Wasserstelle sichern",
+          "cost": 68,
+          "x": 0.52,
+          "y": 0.85,
+          "w": 0.24
+        },
+        {
+          "id": "lookout",
+          "title": "Aussichtsturm errichten",
+          "cost": 76,
+          "x": 0.84,
+          "y": 0.7,
+          "w": 0.2
+        },
+        {
+          "id": "truck",
+          "title": "Geländelaster beladen",
+          "cost": 84,
+          "x": 0.82,
+          "y": 0.98,
+          "w": 0.3
+        },
+        {
+          "id": "baobab",
+          "title": "Baumhaus im Affenbrotbaum",
+          "cost": 92,
+          "x": 0.3,
+          "y": 0.58,
+          "w": 0.26
+        },
+        {
+          "id": "rockart",
+          "title": "Felsmalereien freilegen",
+          "cost": 100,
+          "x": 0.81,
+          "y": 0.25,
+          "w": 0.26
+        }
+      ],
+      "artifact": "art_savanna",
+      "museum": "Der goldene Löwenkopf aus der Savanne. Er stand einst über dem Eingang einer Felsenhöhle voller Malereien.",
+      "minApp": "0.14.0"
     }
   ],
   "story": {
@@ -721,6 +828,76 @@
         "text": "Und er hat uns gerade eine neue Karte gegeben: ein riesiger Baum in einer Savanne. Er will mitkommen. Aber können wir ihm trauen?"
       }
     ],
+    "start:savanna": [
+      {
+        "who": "albrecht",
+        "text": "Viktor reist ab jetzt mit uns. Seine Karte zeigt einen Affenbrotbaum."
+      },
+      {
+        "who": "tom",
+        "text": "Ich behalte ihn im Auge. Und meine Kekse auch."
+      }
+    ],
+    "lodge": [
+      {
+        "who": "lena",
+        "text": "Das Safarizelt steht."
+      },
+      {
+        "who": "mira",
+        "text": "Nachts hören wir Löwen. Viktor schläft trotzdem draußen. Er sagt, er mag das."
+      }
+    ],
+    "waterhole": [
+      {
+        "who": "mira",
+        "text": "Die Wasserstelle ist gesichert. Gestern kamen drei Elefanten zum Trinken."
+      },
+      {
+        "who": "lena",
+        "text": "Wir halten Abstand. Die Tiere waren zuerst hier."
+      }
+    ],
+    "lookout": [
+      {
+        "who": "tom",
+        "text": "Vom Turm aus sieht man kilometerweit."
+      },
+      {
+        "who": "mira",
+        "text": "Viktor hat heimlich telefoniert. Mit wem?"
+      }
+    ],
+    "truck": [
+      {
+        "who": "tom",
+        "text": "Der Laster ist beladen und läuft."
+      },
+      {
+        "who": "lena",
+        "text": "Viktor will unbedingt vorne fahren. Interessant."
+      }
+    ],
+    "baobab": [
+      {
+        "who": "mira",
+        "text": "Ein Baumhaus im Affenbrotbaum! Der Baum ist über tausend Jahre alt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Viktor hat mir alles gestanden: Seine alten Partner sind hinter den Funden her. Er will aussteigen."
+      }
+    ],
+    "rockart": [
+      {
+        "who": "mira",
+        "text": "Die Felsmalereien zeigen einen Fluss voller Mangroven."
+      },
+      {
+        "who": "tom",
+        "text": "Und daneben sind frische Reifenspuren. Viktors alte Partner sind schon hier."
+      }
+    ],
     "visit:glacier": [
       {
         "who": "tom",
@@ -743,6 +920,12 @@
       {
         "who": "albrecht",
         "text": "Hier unten haben wir Viktor gefunden. Manchmal führt eine Rettung zu einer Freundschaft."
+      }
+    ],
+    "visit:savanna": [
+      {
+        "who": "mira",
+        "text": "Die Elefanten kommen immer noch an die Wasserstelle. Und Viktor schläft hier immer noch am liebsten draußen."
       }
     ]
   },
