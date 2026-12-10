@@ -177,7 +177,7 @@
         {
           "id": "igloo",
           "title": "Kuppelzelte verankern",
-          "cost": 14,
+          "cost": 28,
           "x": 0.28,
           "y": 0.78,
           "w": 0.34
@@ -185,7 +185,7 @@
         {
           "id": "stove",
           "title": "Heizofen anheizen",
-          "cost": 18,
+          "cost": 36,
           "x": 0.5,
           "y": 0.84,
           "w": 0.15
@@ -193,7 +193,7 @@
         {
           "id": "wind",
           "title": "Windrad aufstellen",
-          "cost": 22,
+          "cost": 44,
           "x": 0.82,
           "y": 0.7,
           "w": 0.22
@@ -201,7 +201,7 @@
         {
           "id": "ladder",
           "title": "Leiterbrücke über die Spalte",
-          "cost": 26,
+          "cost": 52,
           "x": 0.6,
           "y": 0.53,
           "w": 0.3
@@ -209,7 +209,7 @@
         {
           "id": "sled",
           "title": "Motorschlitten flottmachen",
-          "cost": 30,
+          "cost": 60,
           "x": 0.76,
           "y": 0.83,
           "w": 0.28
@@ -217,7 +217,7 @@
         {
           "id": "icecave",
           "title": "Eishöhle freilegen",
-          "cost": 34,
+          "cost": 68,
           "x": 0.38,
           "y": 0.5,
           "w": 0.28
@@ -245,7 +245,7 @@
         {
           "id": "hut",
           "title": "Pfahlhütte bauen",
-          "cost": 18,
+          "cost": 36,
           "x": 0.24,
           "y": 0.76,
           "w": 0.32
@@ -253,7 +253,7 @@
         {
           "id": "pier",
           "title": "Steg ins Wasser legen",
-          "cost": 22,
+          "cost": 44,
           "x": 0.44,
           "y": 0.5,
           "w": 0.34
@@ -261,7 +261,7 @@
         {
           "id": "boat",
           "title": "Tauchboot startklar machen",
-          "cost": 26,
+          "cost": 52,
           "x": 0.62,
           "y": 0.39,
           "w": 0.22
@@ -269,7 +269,7 @@
         {
           "id": "tank",
           "title": "Druckluftstation aufbauen",
-          "cost": 30,
+          "cost": 60,
           "x": 0.52,
           "y": 0.82,
           "w": 0.18
@@ -277,7 +277,7 @@
         {
           "id": "beacon",
           "title": "Leuchtfeuer errichten",
-          "cost": 34,
+          "cost": 68,
           "x": 0.12,
           "y": 0.64,
           "w": 0.16
@@ -285,7 +285,7 @@
         {
           "id": "reef",
           "title": "Riffmauer kartieren",
-          "cost": 38,
+          "cost": 76,
           "x": 0.72,
           "y": 0.62,
           "w": 0.26
@@ -313,7 +313,7 @@
         {
           "id": "shelter",
           "title": "Schutzhütte errichten",
-          "cost": 22,
+          "cost": 44,
           "x": 0.27,
           "y": 0.77,
           "w": 0.32
@@ -321,7 +321,7 @@
         {
           "id": "sensor",
           "title": "Messstation aufbauen",
-          "cost": 26,
+          "cost": 52,
           "x": 0.8,
           "y": 0.7,
           "w": 0.2
@@ -329,7 +329,7 @@
         {
           "id": "cable",
           "title": "Seilbahn zum Kraterrand",
-          "cost": 30,
+          "cost": 60,
           "x": 0.72,
           "y": 0.46,
           "w": 0.34
@@ -337,7 +337,7 @@
         {
           "id": "cool",
           "title": "Kühlbecken anlegen",
-          "cost": 34,
+          "cost": 68,
           "x": 0.52,
           "y": 0.86,
           "w": 0.28
@@ -345,7 +345,7 @@
         {
           "id": "heli",
           "title": "Hubschrauberlandeplatz",
-          "cost": 38,
+          "cost": 76,
           "x": 0.82,
           "y": 0.95,
           "w": 0.28
@@ -353,7 +353,7 @@
         {
           "id": "sungate",
           "title": "Sonnentor freilegen",
-          "cost": 42,
+          "cost": 84,
           "x": 0.64,
           "y": 0.135,
           "w": 0.17
@@ -381,7 +381,7 @@
         {
           "id": "lamps",
           "title": "Lampenkette verlegen",
-          "cost": 26,
+          "cost": 52,
           "x": 0.3,
           "y": 0.76,
           "w": 0.34
@@ -389,7 +389,7 @@
         {
           "id": "raft",
           "title": "Floß bauen",
-          "cost": 30,
+          "cost": 60,
           "x": 0.76,
           "y": 0.43,
           "w": 0.3
@@ -397,7 +397,7 @@
         {
           "id": "winch",
           "title": "Seilwinde montieren",
-          "cost": 34,
+          "cost": 68,
           "x": 0.82,
           "y": 0.66,
           "w": 0.22
@@ -405,7 +405,7 @@
         {
           "id": "camp2",
           "title": "Höhlenlager einrichten",
-          "cost": 38,
+          "cost": 76,
           "x": 0.22,
           "y": 0.92,
           "w": 0.34
@@ -413,7 +413,7 @@
         {
           "id": "stairs",
           "title": "Steinstufen sichern",
-          "cost": 42,
+          "cost": 84,
           "x": 0.56,
           "y": 0.62,
           "w": 0.3
@@ -421,7 +421,7 @@
         {
           "id": "hall",
           "title": "Halle des Lichts öffnen",
-          "cost": 46,
+          "cost": 92,
           "x": 0.45,
           "y": 0.48,
           "w": 0.34
@@ -436,11 +436,11 @@
     "start:glacier": [
       {
         "who": "albrecht",
-        "text": "Die Steinkarte aus dem Tempel zeigt einen Gletscher im Norden. Dort soll eine Höhle mit denselben Zeichen sein."
+        "text": "Die halbe Steinkarte zeigt einen Gletscher im Norden. Wenn Krall die andere Hälfte hat, ist er schon unterwegs."
       },
       {
         "who": "tom",
-        "text": "Minus zwanzig Grad. Ich hätte die dicken Socken einpacken sollen."
+        "text": "Minus zwanzig Grad. Hoffentlich friert er auch."
       }
     ],
     "igloo": [
@@ -460,7 +460,7 @@
       },
       {
         "who": "mira",
-        "text": "Ich. Und meine Finger auch."
+        "text": "Ich. Aber hört ihr das? Ein Motorschlitten, ganz in der Nähe."
       }
     ],
     "wind": [
@@ -470,17 +470,17 @@
       },
       {
         "who": "lena",
-        "text": "Dann können wir die Bohrkerne nachts auswerten."
+        "text": "Gut. Heute Nacht halten wir abwechselnd Wache."
       }
     ],
     "ladder": [
       {
         "who": "lena",
-        "text": "Die Leiterbrücke liegt über der Spalte. Langsam gehen und nicht nach unten schauen."
+        "text": "Die Leiterbrücke liegt über der Spalte. Langsam gehen, nicht nach unten schauen."
       },
       {
         "who": "tom",
-        "text": "Zu spät."
+        "text": "Zu spät. Und drüben hängt ein abgerissenes Seil – mit Adler-Anhänger."
       }
     ],
     "sled": [
@@ -490,27 +490,31 @@
       },
       {
         "who": "mira",
-        "text": "Damit sind wir in zehn Minuten an der Eiswand."
+        "text": "Wir folgen der Spur. Sie führt direkt zur Eiswand."
       }
     ],
     "icecave": [
       {
         "who": "mira",
-        "text": "In der Eishöhle sind die Zeichen ins Eis geritzt. Und eine Muschel, mitten im Gletscher!"
+        "text": "In der Eishöhle steckt eine Muschel im Eis – mitten im Gletscher! Und davor liegt ein Notizbuch."
       },
       {
         "who": "albrecht",
-        "text": "Eine Muschel? Dann führt die Spur ans Meer. Sehr spannend."
+        "text": "Ein Notizbuch? Lest vor!"
+      },
+      {
+        "who": "lena",
+        "text": "„Für V. K. – Die Insel mit dem versunkenen Riff. Wer zuerst taucht, gewinnt.“"
       }
     ],
     "start:coral": [
       {
         "who": "albrecht",
-        "text": "Die Muschel stammt von einer Insel im Süden. Taucher erzählen dort von Mauern unter Wasser."
+        "text": "Die Muschel stammt von einer Insel im Süden. Krall hat ein großes Boot – aber wir kennen den Fischer, der das Riff kennt."
       },
       {
         "who": "mira",
-        "text": "Endlich warm! Ich gehe als Erste schnorcheln."
+        "text": "Und ich tauche als Erste!"
       }
     ],
     "hut": [
@@ -526,61 +530,61 @@
     "pier": [
       {
         "who": "tom",
-        "text": "Der Steg reicht bis ins tiefe Wasser. Perfekt für das Tauchboot."
+        "text": "Der Steg reicht bis ins tiefe Wasser."
       },
       {
         "who": "mira",
-        "text": "Und zum Sonnenuntergang anschauen."
+        "text": "Draußen ankert eine große Jacht. Mit einem Adler am Bug."
       }
     ],
     "boat": [
       {
         "who": "tom",
-        "text": "Das Tauchboot ist startklar. Kurze Proberunde gefällig?"
+        "text": "Das Tauchboot ist startklar. Kurze Proberunde?"
       },
       {
         "who": "lena",
-        "text": "Erst die Sicherheitsprüfung, Tom."
+        "text": "Erst die Sicherheitsprüfung, Tom. Gerade jetzt."
       }
     ],
     "tank": [
       {
         "who": "mira",
-        "text": "Die Druckluftstation läuft. Jetzt können wir länger am Riff bleiben."
+        "text": "Die Druckluftstation läuft."
       },
       {
         "who": "lena",
-        "text": "Wir tauchen immer zu zweit. Keine Ausnahmen."
+        "text": "Und jemand hat heute Nacht an unseren Flaschen herumgeschraubt. Ab jetzt schließen wir sie ein."
       }
     ],
     "beacon": [
       {
         "who": "tom",
-        "text": "Das Leuchtfeuer brennt. Die Fischer wissen jetzt, wo wir sind."
+        "text": "Das Leuchtfeuer brennt."
       },
       {
         "who": "albrecht",
-        "text": "Und ich sehe euch sogar auf der Satellitenkarte. Großartig."
+        "text": "Gut. Dann sehen die Fischer, wo ihr seid – und Krall weiß, dass ihr nicht aufgebt."
       }
     ],
     "reef": [
       {
         "who": "mira",
-        "text": "Die Riffmauer ist kartiert. In der Mitte ist eine Sonne eingemeißelt, genau wie am Wüstentempel."
+        "text": "Die Riffmauer ist kartiert. In der Mitte ist eine Sonne eingemeißelt, wie am Wüstentempel."
       },
       {
         "who": "lena",
-        "text": "Und sie zeigt auf einen Berg, der raucht. Ein Vulkan."
+        "text": "Und da – ein Taucher mit Adler auf dem Anzug. Er hat ein Foto gemacht und ist weg. Richtung Vulkan."
       }
     ],
     "start:volcano": [
       {
         "who": "albrecht",
-        "text": "Am Kraterrand dieses Vulkans steht ein Steintor. Die Leute hier nennen es das Sonnentor."
+        "text": "Am Kraterrand steht das Sonnentor. Kralls Jacht liegt schon in der Bucht."
       },
       {
         "who": "lena",
-        "text": "Wir bleiben vorsichtig. Erst die Hütte, dann die Messgeräte."
+        "text": "Diesmal nicht. Erst die Hütte, dann die Messgeräte, dann rauf."
       }
     ],
     "shelter": [
@@ -590,13 +594,13 @@
       },
       {
         "who": "tom",
-        "text": "Grummelt er öfter?"
+        "text": "Grummelt er denn öfter?"
       }
     ],
     "sensor": [
       {
         "who": "mira",
-        "text": "Die Messstation zeigt alles ruhig. Der Vulkan schläft."
+        "text": "Die Messstation zeigt: Der Vulkan schläft. Fürs Erste."
       },
       {
         "who": "tom",
@@ -606,17 +610,17 @@
     "cable": [
       {
         "who": "tom",
-        "text": "Die Seilbahn läuft bis zum Kraterrand. Bitte nicht schaukeln!"
+        "text": "Die Seilbahn fährt bis zum Kraterrand!"
       },
       {
         "who": "mira",
-        "text": "Was für eine Aussicht!"
+        "text": "Oben steht schon ein Zelt. Leer. Nur ein Stapel Kisten mit Adler drauf."
       }
     ],
     "cool": [
       {
         "who": "lena",
-        "text": "Im Kühlbecken lassen sich die Funde abkühlen. Die Steine hier sind richtig heiß."
+        "text": "Im Kühlbecken lassen sich die heißen Funde abkühlen."
       },
       {
         "who": "tom",
@@ -626,31 +630,31 @@
     "heli": [
       {
         "who": "tom",
-        "text": "Der Landeplatz ist fertig. Der Hubschrauber bringt Nachschub."
+        "text": "Der Landeplatz ist fertig."
       },
       {
         "who": "albrecht",
-        "text": "Und mich! Ich komme morgen vorbei."
+        "text": "Ich komme morgen. Und ich will Krall persönlich sprechen."
       }
     ],
     "sungate": [
       {
         "who": "albrecht",
-        "text": "Das Sonnentor! Seht nur, wie die Morgensonne durch die Öffnung fällt."
+        "text": "Das Sonnentor! Seht, wie das Licht durch die Öffnung fällt und auf einen Spalt im Fels zeigt."
       },
       {
         "who": "mira",
-        "text": "Der Lichtstrahl zeigt auf einen Spalt im Fels. Dahinter geht es tief hinunter."
+        "text": "Aus dem Spalt hängt ein Seil. Krall ist schon unten."
       }
     ],
     "start:cave": [
       {
         "who": "albrecht",
-        "text": "Unter dem Vulkan liegt eine riesige Tropfsteinhöhle. Ganz unten soll die Halle des Lichts sein."
+        "text": "Unter dem Vulkan liegt eine riesige Höhle. Krall ist allein hinunter – das ist gefährlich, auch für ihn."
       },
       {
         "who": "lena",
-        "text": "Ohne Licht kommen wir nicht weit. Zuerst die Lampen."
+        "text": "Dann holen wir ihn raus. Und finden die Halle zuerst."
       }
     ],
     "lamps": [
@@ -670,47 +674,51 @@
       },
       {
         "who": "tom",
-        "text": "Das Wasser ist so klar, man sieht bis zum Grund."
+        "text": "Da drüben! Ein umgekipptes Schlauchboot."
       }
     ],
     "winch": [
       {
         "who": "tom",
-        "text": "Die Seilwinde hält. Damit bekommen wir auch schwere Kisten nach unten."
+        "text": "Die Seilwinde hält."
       },
       {
         "who": "lena",
-        "text": "Gute Arbeit. Ohne die Winde wäre das hier unmöglich."
+        "text": "Hört ihr das? Da ruft jemand um Hilfe."
       }
     ],
     "camp2": [
       {
         "who": "mira",
-        "text": "Das Höhlenlager steht. Hier unten ist es still und erstaunlich warm."
+        "text": "Wir haben ihn gefunden: Viktor Krall, mit verstauchtem Knöchel."
       },
       {
-        "who": "tom",
-        "text": "Ich vermisse trotzdem die Sonne."
+        "who": "albrecht",
+        "text": "Viktor … bringt ihn ins Lager. Reden können wir später."
       }
     ],
     "stairs": [
       {
         "who": "lena",
-        "text": "Die Steinstufen sind gesichert. Sie führen genau zu dem Licht dort unten."
+        "text": "Die Steinstufen sind gesichert."
       },
       {
-        "who": "albrecht",
-        "text": "Ich bin ganz aufgeregt. Erzählt mir alles!"
+        "who": "tom",
+        "text": "Krall humpelt mit. Er ist ziemlich still geworden."
       }
     ],
     "hall": [
       {
         "who": "mira",
-        "text": "Die Halle des Lichts! Kristalle werfen das Licht von oben bis in jeden Winkel."
+        "text": "Die Halle des Lichts! Überall Kristalle, die das Licht in jeden Winkel werfen."
       },
       {
         "who": "albrecht",
-        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und seht nur: An der Wand ist eine Karte mit einem riesigen Baum in der Savanne …"
+        "text": "Viktor war einmal mein bester Student, wisst ihr."
+      },
+      {
+        "who": "lena",
+        "text": "Und er hat uns gerade eine neue Karte gegeben: ein riesiger Baum in einer Savanne. Er will mitkommen. Aber können wir ihm trauen?"
       }
     ]
   },
@@ -1117,5 +1125,6 @@
         }
       ]
     }
-  ]
+  ],
+  "album": []
 }
