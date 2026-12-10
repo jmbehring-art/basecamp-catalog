@@ -13,7 +13,7 @@
         "shelter",
         "water",
         "food",
-        "finds"
+        "art_glacier"
       ],
       "tasks": [
         {
@@ -65,7 +65,9 @@
           "w": 0.3
         }
       ],
-      "minApp": "0.13.0"
+      "minApp": "0.14.0",
+      "artifact": "art_glacier",
+      "museum": "Die Kristallkrone aus der Eishöhle. Sie lag tief im Gletscher, umgeben von uralten Zeichen."
     },
     {
       "id": "coral",
@@ -79,7 +81,7 @@
         "shelter",
         "water",
         "food",
-        "finds"
+        "art_coral"
       ],
       "tasks": [
         {
@@ -131,7 +133,9 @@
           "w": 0.32
         }
       ],
-      "minApp": "0.13.0"
+      "minApp": "0.14.0",
+      "artifact": "art_coral",
+      "museum": "Die Perlenkrone aus dem versunkenen Riff. Taucher hatten jahrhundertelang nach ihr gesucht."
     },
     {
       "id": "volcano",
@@ -145,7 +149,7 @@
         "shelter",
         "water",
         "food",
-        "finds"
+        "art_volcano"
       ],
       "tasks": [
         {
@@ -197,7 +201,9 @@
           "w": 0.3
         }
       ],
-      "minApp": "0.13.0"
+      "minApp": "0.14.0",
+      "artifact": "art_volcano",
+      "museum": "Das Herz des Vulkans, ein glühender Edelstein aus dem Sonnentor. Er leuchtet noch immer leise."
     },
     {
       "id": "cave",
@@ -211,7 +217,7 @@
         "shelter",
         "water",
         "food",
-        "finds"
+        "art_cave"
       ],
       "tasks": [
         {
@@ -263,7 +269,9 @@
           "w": 0.34
         }
       ],
-      "minApp": "0.13.0"
+      "minApp": "0.14.0",
+      "artifact": "art_cave",
+      "museum": "Der Kristall des Lichts aus der großen Halle. Er sammelt jeden Lichtstrahl und strahlt ihn verstärkt zurück."
     }
   ],
   "story": {
@@ -548,5 +556,163 @@
       }
     ]
   },
-  "events": []
+  "events": [],
+  "chains": [
+    {
+      "id": "art_glacier",
+      "title": "Eisfunde",
+      "color": "#7fb8e0",
+      "items": [
+        {
+          "name": "Eiskristall",
+          "icon": "❄️"
+        },
+        {
+          "name": "Knochennadel",
+          "icon": "🦴"
+        },
+        {
+          "name": "Bernstein",
+          "icon": "🟠"
+        },
+        {
+          "name": "Elfenbeinschnitzerei",
+          "icon": "🦣"
+        },
+        {
+          "name": "Mammutzahn",
+          "icon": "🦷"
+        },
+        {
+          "name": "Runenstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Eisbär-Figur",
+          "icon": "🐻‍❄️"
+        },
+        {
+          "name": "Kristallkrone",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_coral",
+      "title": "Rifffunde",
+      "color": "#ff8c7a",
+      "items": [
+        {
+          "name": "Muschel",
+          "icon": "🐚"
+        },
+        {
+          "name": "Perle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Koralle",
+          "icon": "🪸"
+        },
+        {
+          "name": "Münze",
+          "icon": "🪙"
+        },
+        {
+          "name": "Kompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Galionsfigur",
+          "icon": "🧜"
+        },
+        {
+          "name": "Schatztruhe",
+          "icon": "🧰"
+        },
+        {
+          "name": "Perlenkrone des Riffs",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_volcano",
+      "title": "Vulkanfunde",
+      "color": "#e0572b",
+      "items": [
+        {
+          "name": "Obsidian",
+          "icon": "⬛"
+        },
+        {
+          "name": "Feuerstein",
+          "icon": "🔥"
+        },
+        {
+          "name": "Lavaperle",
+          "icon": "🔴"
+        },
+        {
+          "name": "Sonnenscheibe",
+          "icon": "🌞"
+        },
+        {
+          "name": "Feuervogel",
+          "icon": "🐦‍🔥"
+        },
+        {
+          "name": "Steinmaske",
+          "icon": "🗿"
+        },
+        {
+          "name": "Goldener Kelch",
+          "icon": "🏆"
+        },
+        {
+          "name": "Herz des Vulkans",
+          "icon": "❤️‍🔥"
+        }
+      ]
+    },
+    {
+      "id": "art_cave",
+      "title": "Höhlenfunde",
+      "color": "#57c4b8",
+      "items": [
+        {
+          "name": "Tropfstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Höhlenperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Bergkristall",
+          "icon": "💎"
+        },
+        {
+          "name": "Leuchtstein",
+          "icon": "✨"
+        },
+        {
+          "name": "Felsbild",
+          "icon": "🖼️"
+        },
+        {
+          "name": "Kristallschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Lichtlaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Kristall des Lichts",
+          "icon": "🔮"
+        }
+      ]
+    }
+  ]
 }
