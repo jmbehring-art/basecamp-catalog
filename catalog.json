@@ -117,6 +117,45 @@
           "icon": "❤️‍🔥"
         }
       ]
+    },
+    {
+      "id": "art_cave",
+      "title": "Höhlenfunde",
+      "color": "#57c4b8",
+      "items": [
+        {
+          "name": "Tropfstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Höhlenperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Bergkristall",
+          "icon": "💎"
+        },
+        {
+          "name": "Leuchtstein",
+          "icon": "✨"
+        },
+        {
+          "name": "Felsbild",
+          "icon": "🖼️"
+        },
+        {
+          "name": "Kristallschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Lichtlaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Kristall des Lichts",
+          "icon": "🔮"
+        }
+      ]
     }
   ],
   "regions": [
@@ -323,6 +362,74 @@
       "minApp": "0.14.0",
       "artifact": "art_volcano",
       "museum": "Das Herz des Vulkans, ein glühender Edelstein aus dem Sonnentor. Er leuchtet noch immer leise."
+    },
+    {
+      "id": "cave",
+      "title": "Tropfsteinhöhle",
+      "intro": "Tropfsteine, unterirdische Seen und ein Licht, das von ganz unten kommt.",
+      "outro": "Die Halle des Lichts ist gefunden! Die Reise beginnt von vorn – mit neuen Spuren.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_cave"
+      ],
+      "tasks": [
+        {
+          "id": "lamps",
+          "title": "Lampenkette verlegen",
+          "cost": 26,
+          "x": 0.3,
+          "y": 0.76,
+          "w": 0.34
+        },
+        {
+          "id": "raft",
+          "title": "Floß bauen",
+          "cost": 30,
+          "x": 0.76,
+          "y": 0.43,
+          "w": 0.3
+        },
+        {
+          "id": "winch",
+          "title": "Seilwinde montieren",
+          "cost": 34,
+          "x": 0.82,
+          "y": 0.66,
+          "w": 0.22
+        },
+        {
+          "id": "camp2",
+          "title": "Höhlenlager einrichten",
+          "cost": 38,
+          "x": 0.22,
+          "y": 0.92,
+          "w": 0.34
+        },
+        {
+          "id": "stairs",
+          "title": "Steinstufen sichern",
+          "cost": 42,
+          "x": 0.56,
+          "y": 0.62,
+          "w": 0.3
+        },
+        {
+          "id": "hall",
+          "title": "Halle des Lichts öffnen",
+          "cost": 46,
+          "x": 0.45,
+          "y": 0.48,
+          "w": 0.34
+        }
+      ],
+      "minApp": "0.14.0",
+      "artifact": "art_cave",
+      "museum": "Der Kristall des Lichts aus der großen Halle. Er sammelt jeden Lichtstrahl und strahlt ihn verstärkt zurück."
     }
   ],
   "story": {
@@ -534,6 +641,76 @@
       {
         "who": "mira",
         "text": "Der Lichtstrahl zeigt auf einen Spalt im Fels. Dahinter geht es tief hinunter."
+      }
+    ],
+    "start:cave": [
+      {
+        "who": "albrecht",
+        "text": "Unter dem Vulkan liegt eine riesige Tropfsteinhöhle. Ganz unten soll die Halle des Lichts sein."
+      },
+      {
+        "who": "lena",
+        "text": "Ohne Licht kommen wir nicht weit. Zuerst die Lampen."
+      }
+    ],
+    "lamps": [
+      {
+        "who": "tom",
+        "text": "Die Lampenkette leuchtet. Jetzt sieht man erst, wie groß die Höhle ist."
+      },
+      {
+        "who": "mira",
+        "text": "Die Tropfsteine glitzern wie Kristall."
+      }
+    ],
+    "raft": [
+      {
+        "who": "lena",
+        "text": "Das Floß trägt uns über den unterirdischen See."
+      },
+      {
+        "who": "tom",
+        "text": "Das Wasser ist so klar, man sieht bis zum Grund."
+      }
+    ],
+    "winch": [
+      {
+        "who": "tom",
+        "text": "Die Seilwinde hält. Damit bekommen wir auch schwere Kisten nach unten."
+      },
+      {
+        "who": "lena",
+        "text": "Gute Arbeit. Ohne die Winde wäre das hier unmöglich."
+      }
+    ],
+    "camp2": [
+      {
+        "who": "mira",
+        "text": "Das Höhlenlager steht. Hier unten ist es still und erstaunlich warm."
+      },
+      {
+        "who": "tom",
+        "text": "Ich vermisse trotzdem die Sonne."
+      }
+    ],
+    "stairs": [
+      {
+        "who": "lena",
+        "text": "Die Steinstufen sind gesichert. Sie führen genau zu dem Licht dort unten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich bin ganz aufgeregt. Erzählt mir alles!"
+      }
+    ],
+    "hall": [
+      {
+        "who": "mira",
+        "text": "Die Halle des Lichts! Kristalle werfen das Licht von oben bis in jeden Winkel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und ich habe schon die nächste Karte gefunden …"
       }
     ]
   },
