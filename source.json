@@ -1118,6 +1118,54 @@
         "who": "lena",
         "text": "Viktor hat die herausgerissene Seite gefunden. Sie zeigt einen Ort tief unter dem Meer. Ich glaube, unsere Reise fängt gerade erst an."
       }
+    ],
+    "visit:glacier": [
+      {
+        "who": "tom",
+        "text": "Das Windrad dreht sich immer noch. Ich hätte trotzdem dickere Socken einpacken sollen."
+      }
+    ],
+    "visit:coral": [
+      {
+        "who": "mira",
+        "text": "Das Riff ist so schön wie am ersten Tag. Ich tauche gleich noch eine Runde."
+      }
+    ],
+    "visit:volcano": [
+      {
+        "who": "lena",
+        "text": "Die Messstation sagt: Der Vulkan schläft noch. Trotzdem nicht zu nah an den Krater."
+      }
+    ],
+    "visit:cave": [
+      {
+        "who": "albrecht",
+        "text": "Hier unten haben wir Viktor gefunden. Manchmal führt eine Rettung zu einer Freundschaft."
+      }
+    ],
+    "visit:savanna": [
+      {
+        "who": "mira",
+        "text": "Die Elefanten kommen immer noch an die Wasserstelle. Und Viktor schläft hier immer noch am liebsten draußen."
+      }
+    ],
+    "visit:mangrove": [
+      {
+        "who": "tom",
+        "text": "Das Mückenspray von Viktor habe ich immer noch. Man weiß ja nie."
+      }
+    ],
+    "visit:canyon": [
+      {
+        "who": "tom",
+        "text": "Kurt das Kamel ist auch noch da. Er mag mich immer noch nicht."
+      }
+    ],
+    "visit:summit": [
+      {
+        "who": "lena",
+        "text": "Von der Sternwarte aus sieht man jeden Ort, an dem wir je waren. Was für eine Reise."
+      }
     ]
   },
   "events": [

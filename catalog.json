@@ -720,6 +720,30 @@
         "who": "lena",
         "text": "Und er hat uns gerade eine neue Karte gegeben: ein riesiger Baum in einer Savanne. Er will mitkommen. Aber können wir ihm trauen?"
       }
+    ],
+    "visit:glacier": [
+      {
+        "who": "tom",
+        "text": "Das Windrad dreht sich immer noch. Ich hätte trotzdem dickere Socken einpacken sollen."
+      }
+    ],
+    "visit:coral": [
+      {
+        "who": "mira",
+        "text": "Das Riff ist so schön wie am ersten Tag. Ich tauche gleich noch eine Runde."
+      }
+    ],
+    "visit:volcano": [
+      {
+        "who": "lena",
+        "text": "Die Messstation sagt: Der Vulkan schläft noch. Trotzdem nicht zu nah an den Krater."
+      }
+    ],
+    "visit:cave": [
+      {
+        "who": "albrecht",
+        "text": "Hier unten haben wir Viktor gefunden. Manchmal führt eine Rettung zu einer Freundschaft."
+      }
     ]
   },
   "events": [

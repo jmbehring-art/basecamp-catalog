@@ -14,7 +14,7 @@ for r in src["regions"]:
         files += [ROOT / "items" / r["artifact"] / f"{lv}.png" for lv in range(1, 9)]
     missing = [f for f in files if not f.exists()]
     (waiting if missing else ready).append((r, missing))
-keys = {k for r, _ in ready for k in [f"start:{r['id']}", *[t["id"] for t in r["tasks"]]]}
+keys = {k for r, _ in ready for k in [f"start:{r['id']}", f"visit:{r['id']}", *[t["id"] for t in r["tasks"]]]}
 used = {r.get("artifact") for r, _ in ready}
 out = {"version": src["version"], "chains": [c for c in src.get("chains", []) if c["id"] in used], "regions": [r for r, _ in ready], "story": {k: v for k, v in src["story"].items() if k in keys}, "events": src.get("events", []), "album": [pg for pg in src.get("album", []) if all((ROOT / "album" / pg["id"] / f"{i + 1}.png").exists() for i in range(len(pg["stickers"])))]}
 (ROOT / "catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
