@@ -720,6 +720,46 @@
       ]
     },
     {
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ],
+      "id": "wetter2027",
+      "title": "Wetterkapriolen",
+      "icon": "🌪️",
+      "item": "Sandsäcke",
+      "text": "Monsun im Regenwald, Sandsturm in der Wüste, Frost am Gletscher – Tom schreibt fluchend ins Logbuch. Jeder Auftrag bringt Sandsäcke, damit das Lager steht!",
+      "start": "2027-03-01",
+      "end": "2027-03-14"
+    },
+    {
       "id": "ostern2027",
       "title": "Ostereiersuche",
       "icon": "🥚",
@@ -798,6 +838,86 @@
           "gems": 3
         }
       ]
+    },
+    {
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ],
+      "id": "zeitkapsel2027",
+      "title": "Die Zeitkapsel",
+      "icon": "📼",
+      "item": "Kuriositäten",
+      "text": "Zwischen uralten Scherben liegt plötzlich eine Gummiente. Und ein Walkman. Prof. Albrecht ist ratlos – sammle alle Kuriositäten!",
+      "start": "2027-07-12",
+      "end": "2027-07-25"
+    },
+    {
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ],
+      "id": "faelschung2027",
+      "title": "Die Fälschungswoche",
+      "icon": "🤨",
+      "item": "Gutachten",
+      "text": "Ein Händler bietet „echte“ Mammutzähne aus Plastik an. Mira prüft jeden Fund – jeder Auftrag bringt ein Gutachten!",
+      "start": "2027-09-06",
+      "end": "2027-09-19"
     },
     {
       "id": "herbst2027",
