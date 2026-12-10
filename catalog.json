@@ -360,5 +360,288 @@
       }
     ]
   },
-  "events": []
+  "events": [
+    {
+      "id": "advent2026",
+      "title": "Advent im Basecamp",
+      "icon": "🎄",
+      "item": "Lebkuchen",
+      "text": "Tom backt Lebkuchen für das ganze Team – jeder erfüllte Auftrag bringt welche, und jeden Tag öffnet sich ein Türchen!",
+      "start": "2026-12-01",
+      "end": "2026-12-26",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ],
+      "calendar": {
+        "start": "2026-12-01",
+        "coins": [
+          20,
+          20,
+          25,
+          25,
+          25,
+          30,
+          20,
+          25,
+          25,
+          30,
+          30,
+          35,
+          25,
+          25,
+          30,
+          30,
+          35,
+          40,
+          30,
+          30,
+          35,
+          40,
+          50,
+          200
+        ],
+        "gems": {
+          "6": 1,
+          "12": 1,
+          "18": 1,
+          "24": 3
+        },
+        "energy": {
+          "3": 15,
+          "9": 20,
+          "15": 20,
+          "20": 25,
+          "22": 25
+        }
+      }
+    },
+    {
+      "id": "silvester2026",
+      "title": "Silvester im Lager",
+      "icon": "🎆",
+      "item": "Wunderkerzen",
+      "text": "Das Team feiert ins neue Jahr – sammle Wunderkerzen für das Feuerwerk!",
+      "start": "2026-12-27",
+      "end": "2027-01-06",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ]
+    },
+    {
+      "id": "karneval2027",
+      "title": "Maskenfest",
+      "icon": "🎭",
+      "item": "Masken",
+      "text": "Mira hat bunte Masken gebastelt – jeder Auftrag bringt eine neue!",
+      "start": "2027-02-01",
+      "end": "2027-02-14",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ]
+    },
+    {
+      "id": "ostern2027",
+      "title": "Ostereiersuche",
+      "icon": "🥚",
+      "item": "Ostereier",
+      "text": "Prof. Albrecht hat im Lager Eier versteckt – findest du sie alle?",
+      "start": "2027-03-22",
+      "end": "2027-04-05",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ]
+    },
+    {
+      "id": "sommer2027",
+      "title": "Sommerfest am Strand",
+      "icon": "🐚",
+      "item": "Muscheln",
+      "text": "Sonne, Sand und Meer – sammle Muscheln für eine Kette!",
+      "start": "2027-06-14",
+      "end": "2027-06-28",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ]
+    },
+    {
+      "id": "herbst2027",
+      "title": "Herbstfest",
+      "icon": "🌰",
+      "item": "Kastanien",
+      "text": "Lena sammelt Kastanien für das Lagerfeuer – hilf ihr dabei!",
+      "start": "2027-10-01",
+      "end": "2027-10-14",
+      "points": {
+        "order": 3,
+        "task": 2
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50,
+          "energy": 10
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "gems": 1
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "energy": 20
+        },
+        {
+          "at": 250,
+          "coins": 200,
+          "gems": 2
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "gems": 3
+        }
+      ]
+    }
+  ]
 }
