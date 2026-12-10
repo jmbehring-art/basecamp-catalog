@@ -1150,6 +1150,10 @@
       ]
     }
   ],
+  "people": {
+    "viktor": "Viktor",
+    "helene": "Helene"
+  },
   "album": [
     {
       "id": "team",

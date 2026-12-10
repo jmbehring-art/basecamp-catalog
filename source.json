@@ -544,6 +544,696 @@
       "artifact": "art_summit",
       "museum": "Das Sternenastrolabium aus der Klostersternwarte. Mit ihm fanden die Mönche jeden Stern am Himmel.",
       "minApp": "0.14.0"
+    },
+    {
+      "id": "harbor",
+      "title": "Forschungshafen",
+      "intro": "Ein kleiner Hafen am Ende der Welt. Hier beginnt die Reise unter das Meer.",
+      "outro": "Das Forschungsschiff ist startklar! Ein Funksignal ruft aus der Tiefe.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_harbor"
+      ],
+      "tasks": [
+        {
+          "id": "quay",
+          "title": "Kaimauer ausbessern",
+          "cost": 88,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "crane",
+          "title": "Hafenkran aufstellen",
+          "cost": 96,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "warehouse",
+          "title": "Lagerhalle einrichten",
+          "cost": 104,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "ship",
+          "title": "Forschungsschiff ausrüsten",
+          "cost": 112,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "lighthouse",
+          "title": "Leuchtturm reparieren",
+          "cost": 120,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "radio",
+          "title": "Funkstation aufbauen",
+          "cost": 128,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_harbor",
+      "museum": "Der goldene Anker aus dem alten Hafenbecken. Er gehörte dem ersten Schiff, das hier je ablegte.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "wreck",
+      "title": "Schiffswrack",
+      "intro": "Auf dem Meeresgrund liegt ein altes Segelschiff. Das Signal kam aus seiner Nähe.",
+      "outro": "Im Wrack lag Helenes Tagebuch. Es führt in die Tangwälder.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_wreck"
+      ],
+      "tasks": [
+        {
+          "id": "buoy",
+          "title": "Bojen setzen",
+          "cost": 92,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "divebase",
+          "title": "Tauchbasis verankern",
+          "cost": 100,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "floodlights",
+          "title": "Unterwasserlampen aufstellen",
+          "cost": 108,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "hull",
+          "title": "Rumpf sichern",
+          "cost": 116,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "cargo",
+          "title": "Ladung bergen",
+          "cost": 124,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "cabin",
+          "title": "Kapitänskajüte öffnen",
+          "cost": 132,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_wreck",
+      "museum": "Der Degen des Kapitäns aus dem alten Segelwrack. Auf der Klinge ist ein Stern eingraviert – ein Morgenstern.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "kelp",
+      "title": "Tangwald",
+      "intro": "Riesige Tangpflanzen wiegen sich wie ein Wald unter Wasser. Irgendwo darin liegt Helenes Spur.",
+      "outro": "Ein alter Messpfahl im Tang zeigt nach Süden, ins Eis.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_kelp"
+      ],
+      "tasks": [
+        {
+          "id": "divepath",
+          "title": "Tauchpfad markieren",
+          "cost": 96,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "glassdome",
+          "title": "Glaskuppel errichten",
+          "cost": 104,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "seagarden",
+          "title": "Seegarten anlegen",
+          "cost": 112,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "otters",
+          "title": "Otterstation bauen",
+          "cost": 120,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "cameras",
+          "title": "Unterwasserkameras aufstellen",
+          "cost": 128,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "pillar",
+          "title": "Messpfahl freilegen",
+          "cost": 136,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_kelp",
+      "museum": "Die Smaragdkrone aus dem Tangwald. Die Otter haben sie jahrelang in ihrem Bau versteckt.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "icesea",
+      "title": "Eismeer",
+      "intro": "Eisberge treiben im dunklen Wasser. Unter dem Eis leuchtet etwas.",
+      "outro": "Im Eisdepot lag Helenes Lampe. Sie leuchtet nur in einer bestimmten Bucht.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_icesea"
+      ],
+      "tasks": [
+        {
+          "id": "icehut",
+          "title": "Eishütte aufstellen",
+          "cost": 100,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "divehole",
+          "title": "Tauchloch bohren",
+          "cost": 108,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "dogsled",
+          "title": "Hundeschlitten bereitmachen",
+          "cost": 116,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "weather",
+          "title": "Wetterstation bauen",
+          "cost": 124,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "icebreaker",
+          "title": "Eisbrecher anlegen",
+          "cost": 132,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "depot",
+          "title": "Eisdepot öffnen",
+          "cost": 140,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_icesea",
+      "museum": "Die Polarsternkrone aus dem Eisdepot. Sie leuchtet in der Nacht wie das Nordlicht.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "glowbay",
+      "title": "Bucht der Lichter",
+      "intro": "In dieser Bucht leuchtet das Meer nachts blau. Helenes Lampe flackert, sobald wir ankommen.",
+      "outro": "Die Lampe zeigt den Weg in eine Grotte unter den Klippen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_glowbay"
+      ],
+      "tasks": [
+        {
+          "id": "jetty",
+          "title": "Holzsteg bauen",
+          "cost": 104,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "campfire",
+          "title": "Lagerfeuer am Strand",
+          "cost": 112,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "kayaks",
+          "title": "Kajaks bereitlegen",
+          "cost": 120,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "glowlab",
+          "title": "Leuchtlabor einrichten",
+          "cost": 128,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "nets",
+          "title": "Schutznetze spannen",
+          "cost": 136,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "lamp",
+          "title": "Helenes Lampe aufstellen",
+          "cost": 144,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_glowbay",
+      "museum": "Die Krone der Lichter. In der Dunkelheit leuchtet sie so blau wie die Bucht.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "grotto",
+      "title": "Unterwassergrotten",
+      "intro": "Unter den Klippen beginnt ein Labyrinth aus Grotten. Die Wände sind voller Zeichen.",
+      "outro": "Am Ende der Grotte führt ein warmer Strom zu einem Vulkan unter dem Meer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_grotto"
+      ],
+      "tasks": [
+        {
+          "id": "airpocket",
+          "title": "Luftblase sichern",
+          "cost": 108,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "guideline",
+          "title": "Führungsleine spannen",
+          "cost": 116,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "torches",
+          "title": "Unterwasserfackeln setzen",
+          "cost": 124,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "minisub",
+          "title": "Mini-U-Boot einsetzen",
+          "cost": 132,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "mural",
+          "title": "Wandbilder kopieren",
+          "cost": 140,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "grottogate",
+          "title": "Grottentor öffnen",
+          "cost": 148,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_grotto",
+      "museum": "Die Krone des Meeres aus der tiefsten Grotte. Auf ihr ist dieselbe Stadt abgebildet wie auf Viktors Seite.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "seavolcano",
+      "title": "Unterwasservulkan",
+      "intro": "Ein Vulkan am Meeresgrund, aus dem warmes Wasser sprudelt. Hier wird es eng mit den Geiern.",
+      "outro": "Die Geier sind abgezogen. Und hinter dem Vulkan schimmern weiße Türme.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_seavolcano"
+      ],
+      "tasks": [
+        {
+          "id": "vents",
+          "title": "Heiße Quellen messen",
+          "cost": 112,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "shieldwall",
+          "title": "Schutzschild bauen",
+          "cost": 120,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "deepdome",
+          "title": "Tiefseekuppel verankern",
+          "cost": 128,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "cables",
+          "title": "Stromkabel verlegen",
+          "cost": 136,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "sonar",
+          "title": "Sonar aufbauen",
+          "cost": 144,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "cratergate",
+          "title": "Kratertor erforschen",
+          "cost": 152,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_seavolcano",
+      "museum": "Das Herz der Tiefe, ein warmer roter Stein aus dem Krater. Er pocht wie ein Herz.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "thalassa",
+      "title": "Versunkene Stadt",
+      "intro": "Thalassa! Weiße Türme, Säulen und Treppen, seit Jahrtausenden unter dem Meer.",
+      "outro": "Auf dem Thron lag eine Nachricht von Helene. Sie wartet im Graben.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_thalassa"
+      ],
+      "tasks": [
+        {
+          "id": "market",
+          "title": "Marktplatz freiräumen",
+          "cost": 116,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "fountain2",
+          "title": "Brunnen reinigen",
+          "cost": 124,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "columns",
+          "title": "Säulen aufrichten",
+          "cost": 132,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "archive",
+          "title": "Archiv betreten",
+          "cost": 140,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "statue2",
+          "title": "Statue bergen",
+          "cost": 148,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "palace",
+          "title": "Palast öffnen",
+          "cost": 156,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_thalassa",
+      "museum": "Die Krone von Thalassa aus dem Palast der versunkenen Stadt. Helene hat sie zuerst gesehen – und an ihrem Platz gelassen.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "trench",
+      "title": "Tiefseegraben",
+      "intro": "Der tiefste Ort, den das Team je gesehen hat. Hier unten ist es dunkel, kalt und still.",
+      "outro": "Ganz unten leuchtet ein Licht – aus einer Station, die auf keiner Karte steht.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_trench"
+      ],
+      "tasks": [
+        {
+          "id": "deeplift",
+          "title": "Tiefenaufzug bauen",
+          "cost": 120,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "beacons",
+          "title": "Leuchtbojen setzen",
+          "cost": 128,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "pressure",
+          "title": "Druckkammer einrichten",
+          "cost": 136,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "rover",
+          "title": "Tiefseerover starten",
+          "cost": 144,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "relay",
+          "title": "Funkrelais verankern",
+          "cost": 152,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "ledge",
+          "title": "Felsvorsprung erreichen",
+          "cost": 160,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_trench",
+      "museum": "Der Stern der Tiefe, ein Kristall vom Grund des Grabens. Er funkelt ganz ohne Licht.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "helene",
+      "title": "Helenes Station",
+      "intro": "Eine Forschungsstation am Grund des Meeres. Dreißig Jahre lang hat hier jemand gewartet.",
+      "outro": "Helene ist wieder bei ihrem Bruder. Und sie hat eine Karte von Orten, die noch niemand gesehen hat.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_helene"
+      ],
+      "tasks": [
+        {
+          "id": "airlock",
+          "title": "Andockschleuse öffnen",
+          "cost": 124,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "greenhouse",
+          "title": "Gewächshaus reparieren",
+          "cost": 132,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "notebooks",
+          "title": "Bibliothek ordnen",
+          "cost": 140,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "galley",
+          "title": "Kombüse einrichten",
+          "cost": 148,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "panorama",
+          "title": "Panoramafenster reinigen",
+          "cost": 156,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "reunion",
+          "title": "Helene begrüßen",
+          "cost": 164,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_helene",
+      "museum": "Der Kompass der Geschwister. Albrecht und Helene haben ihn als Kinder gefunden – jetzt zeigt er wieder nach Hause.",
+      "minApp": "0.20.0",
+      "season": 2
     }
   ],
   "story": {
@@ -1165,6 +1855,774 @@
       {
         "who": "lena",
         "text": "Von der Sternwarte aus sieht man jeden Ort, an dem wir je waren. Was für eine Reise."
+      }
+    ],
+    "start:harbor": [
+      {
+        "who": "albrecht",
+        "text": "Viktors Seite zeigt eine Stadt unter dem Meer. Und am Rand steht in alter Handschrift ein Name: Helene."
+      },
+      {
+        "who": "lena",
+        "text": "Wer ist Helene, Professor?"
+      },
+      {
+        "who": "albrecht",
+        "text": "Das … erzähle ich euch später. Erst brauchen wir ein Schiff."
+      }
+    ],
+    "quay": [
+      {
+        "who": "tom",
+        "text": "Die Kaimauer hält wieder. Jetzt kann hier auch ein großes Schiff anlegen."
+      },
+      {
+        "who": "mira",
+        "text": "Die Möwen finden das auch gut. Sie sitzen schon in Reihe."
+      }
+    ],
+    "crane": [
+      {
+        "who": "tom",
+        "text": "Der Kran läuft! Damit heben wir sogar das Tauchboot an Bord."
+      },
+      {
+        "who": "lena",
+        "text": "Langsam, Tom. Ganz langsam."
+      }
+    ],
+    "warehouse": [
+      {
+        "who": "mira",
+        "text": "Die Lagerhalle ist voll: Taucheranzüge, Lampen, Proviant für Wochen."
+      },
+      {
+        "who": "viktor",
+        "text": "Und Kekse. Ich habe extra viele mitgebracht. Für Tom."
+      }
+    ],
+    "ship": [
+      {
+        "who": "lena",
+        "text": "Das Forschungsschiff ist ausgerüstet. Es heißt „Morgenstern“."
+      },
+      {
+        "who": "albrecht",
+        "text": "Morgenstern … so hieß auch Helenes Schiff."
+      }
+    ],
+    "lighthouse": [
+      {
+        "who": "mira",
+        "text": "Der Leuchtturm leuchtet wieder. Der alte Wärter hat vor Freude geweint."
+      },
+      {
+        "who": "tom",
+        "text": "Er sagt, vor dreißig Jahren war schon einmal eine Forscherin hier. Mit rotem Schal."
+      }
+    ],
+    "radio": [
+      {
+        "who": "tom",
+        "text": "Die Funkstation läuft. Moment … da kommt ein Signal. Sehr alt, sehr schwach."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das ist Morsecode. Ein einziger Buchstabe, immer wieder: H."
+      }
+    ],
+    "visit:harbor": [
+      {
+        "who": "albrecht",
+        "text": "Von diesem Hafen aus ist Helene damals aufgebrochen. Jetzt verstehe ich, warum ich so lange nicht hierher wollte."
+      }
+    ],
+    "start:wreck": [
+      {
+        "who": "mira",
+        "text": "Ein echtes Segelschiff auf dem Meeresgrund! Ich gehe als Erste runter."
+      },
+      {
+        "who": "viktor",
+        "text": "Vorsicht. Die Geier haben auch Tauchboote. Und sie hören den Funk mit."
+      }
+    ],
+    "buoy": [
+      {
+        "who": "tom",
+        "text": "Die Bojen schwimmen. Jetzt weiß jedes Schiff, dass hier getaucht wird."
+      },
+      {
+        "who": "lena",
+        "text": "Und jedes Schiff weiß, wo wir sind. Auch die Geier."
+      }
+    ],
+    "divebase": [
+      {
+        "who": "lena",
+        "text": "Die Tauchbasis ist verankert. Von hier aus sind wir in einer Minute am Wrack."
+      },
+      {
+        "who": "mira",
+        "text": "Ein Schwarm silberner Fische wohnt schon darin."
+      }
+    ],
+    "floodlights": [
+      {
+        "who": "tom",
+        "text": "Die Lampen leuchten. Jetzt sieht man das ganze Wrack."
+      },
+      {
+        "who": "mira",
+        "text": "Am Bug steht ein Name: „Morgenstern“."
+      }
+    ],
+    "hull": [
+      {
+        "who": "viktor",
+        "text": "Der Rumpf ist gesichert. Wir können hinein."
+      },
+      {
+        "who": "lena",
+        "text": "Gut gemacht, Viktor."
+      }
+    ],
+    "cargo": [
+      {
+        "who": "mira",
+        "text": "Die Ladung ist geborgen: Kisten mit alten Messgeräten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das sind Helenes Instrumente. Ich erkenne ihre Beschriftung."
+      }
+    ],
+    "cabin": [
+      {
+        "who": "lena",
+        "text": "Die Kajüte ist offen. Ein Tagebuch, ganz trocken in einer Blechdose."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helenes letzter Eintrag: „Ich folge den Tangwäldern nach Süden. Niemand darf die Stadt finden, bevor ich sie verstehe.“"
+      }
+    ],
+    "visit:wreck": [
+      {
+        "who": "mira",
+        "text": "Die silbernen Fische wohnen immer noch im Wrack. Sie kennen uns schon."
+      }
+    ],
+    "start:kelp": [
+      {
+        "who": "albrecht",
+        "text": "Helene schrieb, dass sie den Tangwäldern nach Süden folgt. Also folgen wir auch."
+      },
+      {
+        "who": "tom",
+        "text": "Ein Wald unter Wasser. Ich wusste gar nicht, dass es so etwas gibt."
+      }
+    ],
+    "divepath": [
+      {
+        "who": "lena",
+        "text": "Der Tauchpfad ist markiert. Ohne ihn verirrt man sich hier sofort."
+      },
+      {
+        "who": "mira",
+        "text": "Und die Fische schwimmen jetzt auch brav die Leinen entlang."
+      }
+    ],
+    "glassdome": [
+      {
+        "who": "tom",
+        "text": "Die Glaskuppel steht! Drinnen arbeiten wir ohne Taucherhelm."
+      },
+      {
+        "who": "viktor",
+        "text": "Sehr gemütlich. Fast wie ein Wohnzimmer unter Wasser."
+      }
+    ],
+    "seagarden": [
+      {
+        "who": "mira",
+        "text": "Der Seegarten wächst. Die Muscheln filtern das Wasser ganz klar."
+      },
+      {
+        "who": "lena",
+        "text": "Und wir haben frisches Seegras zum Essen. Na ja, Tom vielleicht nicht."
+      }
+    ],
+    "otters": [
+      {
+        "who": "mira",
+        "text": "Die Otter besuchen uns jeden Morgen. Einer hat mir einen Stein geschenkt!"
+      },
+      {
+        "who": "tom",
+        "text": "Der Stein hat eingeritzte Zeichen. Wie auf Helenes Instrumenten."
+      }
+    ],
+    "cameras": [
+      {
+        "who": "tom",
+        "text": "Die Kameras laufen. Heute Nacht ist ein dunkles U-Boot vorbeigefahren. Ohne Licht."
+      },
+      {
+        "who": "viktor",
+        "text": "Die Geier. Sie suchen dasselbe wie wir."
+      }
+    ],
+    "pillar": [
+      {
+        "who": "lena",
+        "text": "Der Messpfahl ist freigelegt. Er misst seit dreißig Jahren!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Helene hat ihn gebaut. Seine letzten Daten zeigen nach Süden – zum Eismeer."
+      }
+    ],
+    "visit:kelp": [
+      {
+        "who": "mira",
+        "text": "Die Otter erkennen uns wieder. Der kleine mit dem hellen Fleck bringt mir immer noch Steine."
+      }
+    ],
+    "start:icesea": [
+      {
+        "who": "tom",
+        "text": "Eisberge! Und ich dachte, der Gletscher war kalt."
+      },
+      {
+        "who": "lena",
+        "text": "Helenes Daten führen unter das Eis. Wir brauchen ein Lager auf der Scholle."
+      }
+    ],
+    "icehut": [
+      {
+        "who": "lena",
+        "text": "Die Eishütte steht. Drinnen ist es warm, draußen pfeift der Wind."
+      },
+      {
+        "who": "viktor",
+        "text": "Ich habe Tee gekocht. Sogar Buttertee, wie im Kloster."
+      }
+    ],
+    "divehole": [
+      {
+        "who": "tom",
+        "text": "Das Tauchloch ist gebohrt. Das Wasser ist eiskalt und glasklar."
+      },
+      {
+        "who": "mira",
+        "text": "Unter uns schwimmen Robben. Sie schauen ganz neugierig."
+      }
+    ],
+    "dogsled": [
+      {
+        "who": "mira",
+        "text": "Die Schlittenhunde sind startklar. Der Leithund heißt Kompass."
+      },
+      {
+        "who": "tom",
+        "text": "Kompass mag mich. Endlich ein Tier, das mich mag!"
+      }
+    ],
+    "weather": [
+      {
+        "who": "tom",
+        "text": "Die Wetterstation läuft. Morgen kommt ein Sturm."
+      },
+      {
+        "who": "lena",
+        "text": "Dann tauchen wir heute noch."
+      }
+    ],
+    "icebreaker": [
+      {
+        "who": "lena",
+        "text": "Der Eisbrecher hat angelegt. Jetzt können wir notfalls schnell weg."
+      },
+      {
+        "who": "viktor",
+        "text": "Gut so. Die Geier haben ihr U-Boot ganz in der Nähe versteckt."
+      }
+    ],
+    "depot": [
+      {
+        "who": "mira",
+        "text": "Ein Depot im Eis! Mit Helenes Namen auf der Kiste."
+      },
+      {
+        "who": "albrecht",
+        "text": "Darin liegt eine Lampe und ein Zettel: „Sie leuchtet nur in der Bucht der Lichter.“"
+      }
+    ],
+    "visit:icesea": [
+      {
+        "who": "tom",
+        "text": "Kompass der Schlittenhund wedelt immer noch, wenn er mich sieht. Wenigstens einer."
+      }
+    ],
+    "start:glowbay": [
+      {
+        "who": "mira",
+        "text": "Das Meer leuchtet! Jede Welle glitzert blau."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helene hat davon erzählt, als wir Kinder waren. Ich habe ihr nie geglaubt."
+      }
+    ],
+    "jetty": [
+      {
+        "who": "tom",
+        "text": "Der Holzsteg steht. Nachts leuchtet das Wasser unter jedem Schritt."
+      },
+      {
+        "who": "mira",
+        "text": "Ich gehe nie wieder schlafen."
+      }
+    ],
+    "campfire": [
+      {
+        "who": "lena",
+        "text": "Das Lagerfeuer brennt. Zeit für Geschichten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Dann erzähle ich euch von Helene. Sie ist meine große Schwester. Vor dreißig Jahren ist sie nicht zurückgekommen."
+      }
+    ],
+    "kayaks": [
+      {
+        "who": "viktor",
+        "text": "Die Kajaks liegen bereit. Ich paddle mit Tom."
+      },
+      {
+        "who": "tom",
+        "text": "Diesmal paddelst du, Viktor."
+      }
+    ],
+    "glowlab": [
+      {
+        "who": "mira",
+        "text": "Im Leuchtlabor untersuche ich die leuchtenden Algen. Sie sind wunderschön."
+      },
+      {
+        "who": "lena",
+        "text": "Und harmlos, hoffe ich."
+      }
+    ],
+    "nets": [
+      {
+        "who": "lena",
+        "text": "Die Schutznetze hängen. Die Geier kommen nicht unbemerkt in die Bucht."
+      },
+      {
+        "who": "tom",
+        "text": "Ein Netz hat schon etwas gefangen: eine Mütze mit einem Geier darauf."
+      }
+    ],
+    "lamp": [
+      {
+        "who": "albrecht",
+        "text": "Helenes Lampe leuchtet! Ihr Licht zeigt auf die Klippen."
+      },
+      {
+        "who": "mira",
+        "text": "Unter den Klippen ist eine Öffnung. Eine Grotte – unter Wasser."
+      }
+    ],
+    "visit:glowbay": [
+      {
+        "who": "albrecht",
+        "text": "Hier am Feuer habe ich euch zum ersten Mal von Helene erzählt. Die Bucht leuchtet immer noch für sie."
+      }
+    ],
+    "start:grotto": [
+      {
+        "who": "lena",
+        "text": "Ein Labyrinth unter Wasser. Wir arbeiten nur mit Leine und zu zweit."
+      },
+      {
+        "who": "viktor",
+        "text": "Und wir lassen nichts liegen. Die Geier folgen uns."
+      }
+    ],
+    "airpocket": [
+      {
+        "who": "tom",
+        "text": "In der Grotte ist eine Luftblase! Man kann sogar den Helm abnehmen."
+      },
+      {
+        "who": "mira",
+        "text": "Und an der Decke sind Zeichnungen. Von einer Stadt mit Türmen."
+      }
+    ],
+    "guideline": [
+      {
+        "who": "lena",
+        "text": "Die Führungsleine ist gespannt. Jetzt findet jeder zurück."
+      },
+      {
+        "who": "tom",
+        "text": "Ich halte mich trotzdem an Viktor fest."
+      }
+    ],
+    "torches": [
+      {
+        "who": "mira",
+        "text": "Die Fackeln brennen unter Wasser! Ein alter Tauchertrick."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helene hat diesen Trick erfunden. Ihr seid auf dem richtigen Weg."
+      }
+    ],
+    "minisub": [
+      {
+        "who": "tom",
+        "text": "Das Mini-U-Boot passt genau durch die Gänge."
+      },
+      {
+        "who": "lena",
+        "text": "Gut. Dann sieht es sich die engen Stellen zuerst an."
+      }
+    ],
+    "mural": [
+      {
+        "who": "mira",
+        "text": "Die Wandbilder sind kopiert. Sie erzählen von einer Stadt, die vor langer Zeit versank."
+      },
+      {
+        "who": "albrecht",
+        "text": "Thalassa. Helene hat ihr ganzes Leben nach ihr gesucht."
+      }
+    ],
+    "grottogate": [
+      {
+        "who": "lena",
+        "text": "Das Grottentor ist offen. Dahinter fließt warmes Wasser."
+      },
+      {
+        "who": "viktor",
+        "text": "Warmes Wasser in der Tiefe bedeutet nur eines: ein Vulkan."
+      }
+    ],
+    "visit:grotto": [
+      {
+        "who": "lena",
+        "text": "Die Führungsleine hängt noch. Ohne sie wären wir hier nie wieder herausgekommen."
+      }
+    ],
+    "start:seavolcano": [
+      {
+        "who": "tom",
+        "text": "Ein Vulkan unter Wasser. Natürlich. Was auch sonst."
+      },
+      {
+        "who": "lena",
+        "text": "Ruhig bleiben, Tom. Wir messen zuerst."
+      }
+    ],
+    "vents": [
+      {
+        "who": "mira",
+        "text": "Die heißen Quellen sind gemessen. Hier leben Krebse, die es nirgendwo sonst gibt."
+      },
+      {
+        "who": "tom",
+        "text": "Die sind wirklich hübsch. Für Krebse."
+      }
+    ],
+    "shieldwall": [
+      {
+        "who": "lena",
+        "text": "Der Schutzschild steht. Falls der Vulkan unruhig wird, sind wir sicher."
+      },
+      {
+        "who": "viktor",
+        "text": "Und die Geier sind hier nicht willkommen."
+      }
+    ],
+    "deepdome": [
+      {
+        "who": "tom",
+        "text": "Die Tiefseekuppel ist verankert. Wir wohnen jetzt auf dem Meeresgrund!"
+      },
+      {
+        "who": "mira",
+        "text": "Die Aussicht ist unglaublich."
+      }
+    ],
+    "cables": [
+      {
+        "who": "tom",
+        "text": "Die Kabel liegen. Der Vulkan liefert Strom für das ganze Lager."
+      },
+      {
+        "who": "lena",
+        "text": "Saubere Energie aus der Tiefe. Helene hätte das gefallen."
+      }
+    ],
+    "sonar": [
+      {
+        "who": "mira",
+        "text": "Das Sonar zeigt ein großes U-Boot direkt neben uns."
+      },
+      {
+        "who": "viktor",
+        "text": "Die Geier. Ich rede mit ihnen. Ich kenne ihren Anführer noch von früher."
+      }
+    ],
+    "cratergate": [
+      {
+        "who": "viktor",
+        "text": "Ich habe ihnen gesagt, die Stadt liegt im Norden. Sie ziehen ab."
+      },
+      {
+        "who": "lena",
+        "text": "Und in Wahrheit? … Hinter dem Krater schimmern weiße Türme. Thalassa."
+      }
+    ],
+    "visit:seavolcano": [
+      {
+        "who": "viktor",
+        "text": "Hier habe ich den Geiern den falschen Weg gezeigt. Mein bester Schwindel – und mein letzter."
+      }
+    ],
+    "start:thalassa": [
+      {
+        "who": "albrecht",
+        "text": "Thalassa. Ich kann es nicht glauben. Helene hatte recht."
+      },
+      {
+        "who": "mira",
+        "text": "Weiße Türme, Treppen, Mosaike … alles unter Wasser!"
+      }
+    ],
+    "market": [
+      {
+        "who": "lena",
+        "text": "Der Marktplatz ist freigeräumt. Hier haben früher tausende Menschen gelebt."
+      },
+      {
+        "who": "tom",
+        "text": "Und jetzt wohnen hier Seepferdchen."
+      }
+    ],
+    "fountain2": [
+      {
+        "who": "mira",
+        "text": "Der Brunnen ist gereinigt. Sein Mosaik zeigt eine Frau mit rotem Schal."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das Mosaik ist ganz neu. Jemand hat es nachträglich eingesetzt."
+      }
+    ],
+    "columns": [
+      {
+        "who": "viktor",
+        "text": "Die Säulen stehen wieder. Mit Toms Kran wäre es leichter gewesen."
+      },
+      {
+        "who": "tom",
+        "text": "Den hast du doch versteckt!"
+      }
+    ],
+    "archive": [
+      {
+        "who": "mira",
+        "text": "Im Archiv liegen zwischen alten Tafeln moderne Notizbücher."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helenes Handschrift. Die letzte Seite ist erst fünf Jahre alt."
+      }
+    ],
+    "statue2": [
+      {
+        "who": "lena",
+        "text": "Die Statue ist geborgen. Sie zeigt auf den tiefen Graben hinter der Stadt."
+      },
+      {
+        "who": "viktor",
+        "text": "Fünf Jahre alt, die Notiz? Dann könnte sie …"
+      }
+    ],
+    "palace": [
+      {
+        "who": "albrecht",
+        "text": "Der Palast ist offen. Auf dem Thron liegt eine Nachricht, für mich."
+      },
+      {
+        "who": "mira",
+        "text": "„Lieber Bruder. Wenn du das liest, komm in den Graben. Ich warte auf dich. H.“"
+      }
+    ],
+    "visit:thalassa": [
+      {
+        "who": "albrecht",
+        "text": "Thalassa. Jedes Mal hier denke ich an Helene als Kind, wie sie mir von dieser Stadt erzählte."
+      }
+    ],
+    "start:trench": [
+      {
+        "who": "lena",
+        "text": "Der Graben ist tiefer als jeder Berg hoch. Wir gehen Schritt für Schritt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich komme mit hinunter. Diesmal bleibe ich nicht im Funkraum."
+      }
+    ],
+    "deeplift": [
+      {
+        "who": "tom",
+        "text": "Der Tiefenaufzug läuft. Langsam, aber sicher."
+      },
+      {
+        "who": "albrecht",
+        "text": "Je tiefer wir kommen, desto ruhiger werde ich. Seltsam, oder?"
+      }
+    ],
+    "beacons": [
+      {
+        "who": "mira",
+        "text": "Die Leuchtbojen zeigen den Weg nach unten, wie eine Lichterkette."
+      },
+      {
+        "who": "tom",
+        "text": "Und ein Fisch mit eigener Laterne schwimmt neben uns her!"
+      }
+    ],
+    "pressure": [
+      {
+        "who": "lena",
+        "text": "Die Druckkammer ist fertig. Ohne sie könnten wir hier nicht arbeiten."
+      },
+      {
+        "who": "viktor",
+        "text": "Ich habe sie dreimal geprüft. Für den Professor."
+      }
+    ],
+    "rover": [
+      {
+        "who": "tom",
+        "text": "Der Rover findet … Fußspuren von Tauchstiefeln!"
+      },
+      {
+        "who": "mira",
+        "text": "Ganz frische. Hier unten war heute schon jemand."
+      }
+    ],
+    "relay": [
+      {
+        "who": "tom",
+        "text": "Das Funkrelais steht. Und da ist es wieder: H. H. H."
+      },
+      {
+        "who": "albrecht",
+        "text": "Diesmal antworte ich. „Helene. Ich bin da.“"
+      }
+    ],
+    "ledge": [
+      {
+        "who": "lena",
+        "text": "Wir sind am Vorsprung. Unter uns liegt ein Licht."
+      },
+      {
+        "who": "mira",
+        "text": "Eine Station mit hellen Fenstern! Und hinter einem Fenster winkt jemand mit einem roten Schal."
+      }
+    ],
+    "visit:trench": [
+      {
+        "who": "mira",
+        "text": "Der kleine Laternenfisch schwimmt immer noch neben dem Aufzug her. Er wartet wohl auf uns."
+      }
+    ],
+    "start:helene": [
+      {
+        "who": "albrecht",
+        "text": "Dreißig Jahre. Ich weiß gar nicht, was ich sagen soll."
+      },
+      {
+        "who": "lena",
+        "text": "Sie müssen nichts sagen, Professor. Wir öffnen erst einmal die Schleuse."
+      }
+    ],
+    "airlock": [
+      {
+        "who": "tom",
+        "text": "Die Schleuse ist offen. Drinnen riecht es nach Tee!"
+      },
+      {
+        "who": "mira",
+        "text": "Und nach frischem Brot? Hier unten?"
+      }
+    ],
+    "greenhouse": [
+      {
+        "who": "mira",
+        "text": "Das Gewächshaus ist repariert. Tomaten, Kräuter, sogar Erdbeeren – am Meeresgrund!"
+      },
+      {
+        "who": "helene",
+        "text": "Dreißig Jahre Übung. Und viel Geduld."
+      }
+    ],
+    "notebooks": [
+      {
+        "who": "lena",
+        "text": "Die Bibliothek ist geordnet. Dreißig Jahre Notizbücher über das Meer."
+      },
+      {
+        "who": "helene",
+        "text": "Ich habe alles aufgeschrieben. Für den Tag, an dem jemand kommt."
+      }
+    ],
+    "galley": [
+      {
+        "who": "tom",
+        "text": "Die Kombüse ist eingerichtet. Heute koche ich für alle."
+      },
+      {
+        "who": "helene",
+        "text": "Endlich kocht mal jemand anderes. Danke, Tom."
+      }
+    ],
+    "panorama": [
+      {
+        "who": "mira",
+        "text": "Das Panoramafenster ist sauber. Draußen schwimmen Laternenfische wie Sterne."
+      },
+      {
+        "who": "helene",
+        "text": "Deshalb bin ich so lange geblieben. Aber jetzt ist es Zeit, wieder hinaufzufahren."
+      }
+    ],
+    "reunion": [
+      {
+        "who": "albrecht",
+        "text": "Helene. Du bist es wirklich."
+      },
+      {
+        "who": "helene",
+        "text": "Hallo, kleiner Bruder. Du hast lange gebraucht."
+      },
+      {
+        "who": "lena",
+        "text": "Helene hat uns ihre Karte gezeigt: Orte über dem Meer und in den Wolken, die noch niemand gesehen hat. Unsere nächste Reise beginnt."
+      }
+    ],
+    "visit:helene": [
+      {
+        "who": "helene",
+        "text": "Mein Gewächshaus wächst immer noch. Kommt, ich habe Erdbeeren für euch."
       }
     ]
   },
@@ -1884,6 +3342,396 @@
           "icon": "✨"
         }
       ]
+    },
+    {
+      "id": "art_harbor",
+      "title": "Hafenfunde",
+      "color": "#3d7fa8",
+      "items": [
+        {
+          "name": "Alte Glasflasche",
+          "icon": "🍾"
+        },
+        {
+          "name": "Messingschraube",
+          "icon": "🔩"
+        },
+        {
+          "name": "Schiffsglocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Fernrohr",
+          "icon": "🔭"
+        },
+        {
+          "name": "Sextant",
+          "icon": "🧭"
+        },
+        {
+          "name": "Logbuch",
+          "icon": "📔"
+        },
+        {
+          "name": "Buddelschiff",
+          "icon": "⛵"
+        },
+        {
+          "name": "Goldener Anker",
+          "icon": "⚓"
+        }
+      ]
+    },
+    {
+      "id": "art_wreck",
+      "title": "Wrackfunde",
+      "color": "#6b8fa3",
+      "items": [
+        {
+          "name": "Rostiger Nagel",
+          "icon": "📌"
+        },
+        {
+          "name": "Kanonenkugel",
+          "icon": "⚫"
+        },
+        {
+          "name": "Silbermünze",
+          "icon": "🪙"
+        },
+        {
+          "name": "Kompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Taschenuhr",
+          "icon": "⏱️"
+        },
+        {
+          "name": "Schatztruhe",
+          "icon": "🧰"
+        },
+        {
+          "name": "Galionsfigur",
+          "icon": "🧜"
+        },
+        {
+          "name": "Kapitänsdegen",
+          "icon": "⚔️"
+        }
+      ]
+    },
+    {
+      "id": "art_kelp",
+      "title": "Tangfunde",
+      "color": "#3f9a6e",
+      "items": [
+        {
+          "name": "Tangblatt",
+          "icon": "🌿"
+        },
+        {
+          "name": "Seeigel",
+          "icon": "🦔"
+        },
+        {
+          "name": "Seestern",
+          "icon": "⭐"
+        },
+        {
+          "name": "Perlmuttscheibe",
+          "icon": "🐚"
+        },
+        {
+          "name": "Messingboje",
+          "icon": "🛟"
+        },
+        {
+          "name": "Tangkorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Otterfigur",
+          "icon": "🦦"
+        },
+        {
+          "name": "Smaragdkrone",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_icesea",
+      "title": "Eismeerfunde",
+      "color": "#8fc3e0",
+      "items": [
+        {
+          "name": "Eissplitter",
+          "icon": "🧊"
+        },
+        {
+          "name": "Walrosszahn",
+          "icon": "🦷"
+        },
+        {
+          "name": "Robbenschnitzerei",
+          "icon": "🦭"
+        },
+        {
+          "name": "Silberne Schneeflocke",
+          "icon": "❄️"
+        },
+        {
+          "name": "Polarlichtstein",
+          "icon": "🌌"
+        },
+        {
+          "name": "Kompass aus Bein",
+          "icon": "🧭"
+        },
+        {
+          "name": "Narwalhorn",
+          "icon": "🦄"
+        },
+        {
+          "name": "Polarsternkrone",
+          "icon": "✨"
+        }
+      ]
+    },
+    {
+      "id": "art_glowbay",
+      "title": "Leuchtfunde",
+      "color": "#4fd1c5",
+      "items": [
+        {
+          "name": "Leuchtalge",
+          "icon": "💧"
+        },
+        {
+          "name": "Glühschnecke",
+          "icon": "🐌"
+        },
+        {
+          "name": "Leuchtqualle",
+          "icon": "🪼"
+        },
+        {
+          "name": "Mondmuschel",
+          "icon": "🌙"
+        },
+        {
+          "name": "Lichtperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Glaslaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Sternenfisch aus Glas",
+          "icon": "🐠"
+        },
+        {
+          "name": "Krone der Lichter",
+          "icon": "💫"
+        }
+      ]
+    },
+    {
+      "id": "art_grotto",
+      "title": "Grottenfunde",
+      "color": "#2f6f8f",
+      "items": [
+        {
+          "name": "Tropfstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Grottenperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Muschelkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Steinfisch",
+          "icon": "🐟"
+        },
+        {
+          "name": "Schildkrötenfigur",
+          "icon": "🐢"
+        },
+        {
+          "name": "Bronzespiegel",
+          "icon": "🪞"
+        },
+        {
+          "name": "Delfinamulett",
+          "icon": "🐬"
+        },
+        {
+          "name": "Krone des Meeres",
+          "icon": "🔱"
+        }
+      ]
+    },
+    {
+      "id": "art_seavolcano",
+      "title": "Vulkanmeerfunde",
+      "color": "#c2553a",
+      "items": [
+        {
+          "name": "Lavakiesel",
+          "icon": "🪨"
+        },
+        {
+          "name": "Schwefelkristall",
+          "icon": "💛"
+        },
+        {
+          "name": "Röhrenwurm-Figur",
+          "icon": "🪱"
+        },
+        {
+          "name": "Basaltkugel",
+          "icon": "⚫"
+        },
+        {
+          "name": "Glühender Stein",
+          "icon": "🔥"
+        },
+        {
+          "name": "Bronzekessel",
+          "icon": "🫕"
+        },
+        {
+          "name": "Feuerkoralle",
+          "icon": "🪸"
+        },
+        {
+          "name": "Herz der Tiefe",
+          "icon": "❤️‍🔥"
+        }
+      ]
+    },
+    {
+      "id": "art_thalassa",
+      "title": "Thalassa-Funde",
+      "color": "#d9b65a",
+      "items": [
+        {
+          "name": "Marmorsplitter",
+          "icon": "🪨"
+        },
+        {
+          "name": "Mosaikstein",
+          "icon": "🟦"
+        },
+        {
+          "name": "Tonamphore",
+          "icon": "🏺"
+        },
+        {
+          "name": "Goldmünze",
+          "icon": "🪙"
+        },
+        {
+          "name": "Wachstafel",
+          "icon": "📜"
+        },
+        {
+          "name": "Marmorbüste",
+          "icon": "🗿"
+        },
+        {
+          "name": "Goldener Dreizack",
+          "icon": "🔱"
+        },
+        {
+          "name": "Krone von Thalassa",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_trench",
+      "title": "Tiefseefunde",
+      "color": "#5a4fb0",
+      "items": [
+        {
+          "name": "Manganknolle",
+          "icon": "⚫"
+        },
+        {
+          "name": "Tiefseeschwamm",
+          "icon": "🧽"
+        },
+        {
+          "name": "Laternenfisch-Figur",
+          "icon": "🐟"
+        },
+        {
+          "name": "Glasschwamm",
+          "icon": "🔮"
+        },
+        {
+          "name": "Leuchtkoralle",
+          "icon": "🪸"
+        },
+        {
+          "name": "Tiefseeperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Kristallqualle",
+          "icon": "🪼"
+        },
+        {
+          "name": "Stern der Tiefe",
+          "icon": "🌟"
+        }
+      ]
+    },
+    {
+      "id": "art_helene",
+      "title": "Stationsfunde",
+      "color": "#e07a8a",
+      "items": [
+        {
+          "name": "Messbecher",
+          "icon": "🧪"
+        },
+        {
+          "name": "Tagebuchseite",
+          "icon": "📄"
+        },
+        {
+          "name": "Rotes Garnknäuel",
+          "icon": "🧶"
+        },
+        {
+          "name": "Teekanne",
+          "icon": "🫖"
+        },
+        {
+          "name": "Muschelsammlung",
+          "icon": "🐚"
+        },
+        {
+          "name": "Fotoalbum",
+          "icon": "📔"
+        },
+        {
+          "name": "Roter Schal",
+          "icon": "🧣"
+        },
+        {
+          "name": "Kompass der Geschwister",
+          "icon": "🧭"
+        }
+      ]
     }
   ],
   "album": [
@@ -2111,5 +3959,9 @@
         }
       ]
     }
-  ]
+  ],
+  "people": {
+    "viktor": "Viktor",
+    "helene": "Helene"
+  }
 }
