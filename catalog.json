@@ -367,7 +367,7 @@
       "id": "cave",
       "title": "Tropfsteinhöhle",
       "intro": "Tropfsteine, unterirdische Seen und ein Licht, das von ganz unten kommt.",
-      "outro": "Die Halle des Lichts ist gefunden! Die Reise beginnt von vorn – mit neuen Spuren.",
+      "outro": "Die Halle des Lichts ist gefunden! Auf einer Wandkarte ist eine Savanne zu sehen.",
       "chains": [
         "power",
         "rope",
@@ -710,7 +710,7 @@
       },
       {
         "who": "albrecht",
-        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und ich habe schon die nächste Karte gefunden …"
+        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und seht nur: An der Wand ist eine Karte mit einem riesigen Baum in der Savanne …"
       }
     ]
   },

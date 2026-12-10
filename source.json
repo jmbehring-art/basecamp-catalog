@@ -209,7 +209,7 @@
       "id": "cave",
       "title": "Tropfsteinhöhle",
       "intro": "Tropfsteine, unterirdische Seen und ein Licht, das von ganz unten kommt.",
-      "outro": "Die Halle des Lichts ist gefunden! Die Reise beginnt von vorn – mit neuen Spuren.",
+      "outro": "Die Halle des Lichts ist gefunden! Auf einer Wandkarte ist eine Savanne zu sehen.",
       "chains": [
         "power",
         "rope",
@@ -272,6 +272,278 @@
       "minApp": "0.14.0",
       "artifact": "art_cave",
       "museum": "Der Kristall des Lichts aus der großen Halle. Er sammelt jeden Lichtstrahl und strahlt ihn verstärkt zurück."
+    },
+    {
+      "id": "savanna",
+      "title": "Savanne",
+      "intro": "Goldenes Gras bis zum Horizont, ein riesiger Affenbrotbaum – und an den Felsen uralte Malereien.",
+      "outro": "Die Felsmalereien sind entschlüsselt! Sie zeigen einen Fluss voller Mangroven.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_savanna"
+      ],
+      "tasks": [
+        {
+          "id": "lodge",
+          "title": "Safarizelt aufbauen",
+          "cost": 30,
+          "x": 0.26,
+          "y": 0.8,
+          "w": 0.34
+        },
+        {
+          "id": "waterhole",
+          "title": "Wasserstelle sichern",
+          "cost": 34,
+          "x": 0.6,
+          "y": 0.86,
+          "w": 0.3
+        },
+        {
+          "id": "lookout",
+          "title": "Aussichtsturm errichten",
+          "cost": 38,
+          "x": 0.84,
+          "y": 0.7,
+          "w": 0.2
+        },
+        {
+          "id": "truck",
+          "title": "Geländelaster beladen",
+          "cost": 42,
+          "x": 0.78,
+          "y": 0.95,
+          "w": 0.34
+        },
+        {
+          "id": "baobab",
+          "title": "Baumhaus im Affenbrotbaum",
+          "cost": 46,
+          "x": 0.36,
+          "y": 0.6,
+          "w": 0.3
+        },
+        {
+          "id": "rockart",
+          "title": "Felsmalereien freilegen",
+          "cost": 50,
+          "x": 0.62,
+          "y": 0.56,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_savanna",
+      "museum": "Der goldene Löwenkopf aus der Savanne. Er stand einst über dem Eingang einer Felsenhöhle voller Malereien.",
+      "minApp": "0.14.0"
+    },
+    {
+      "id": "mangrove",
+      "title": "Mangroven",
+      "intro": "Wurzeln wie Stelzen, Wasser so weit man sieht – und irgendwo im Delta ein versunkenes Pfahldorf.",
+      "outro": "Das Pfahldorf ist kartiert! Eine Steintafel zeigt eine Stadt, die in den Fels gehauen ist.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_mangrove"
+      ],
+      "tasks": [
+        {
+          "id": "stilts",
+          "title": "Plattform auf Stelzen bauen",
+          "cost": 34,
+          "x": 0.28,
+          "y": 0.74,
+          "w": 0.34
+        },
+        {
+          "id": "canoe",
+          "title": "Kanu flottmachen",
+          "cost": 38,
+          "x": 0.66,
+          "y": 0.9,
+          "w": 0.32
+        },
+        {
+          "id": "net",
+          "title": "Moskitonetze spannen",
+          "cost": 42,
+          "x": 0.5,
+          "y": 0.8,
+          "w": 0.24
+        },
+        {
+          "id": "boardwalk",
+          "title": "Holzsteg durchs Delta",
+          "cost": 46,
+          "x": 0.6,
+          "y": 0.64,
+          "w": 0.38
+        },
+        {
+          "id": "station",
+          "title": "Messstation am Wasser",
+          "cost": 50,
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.2
+        },
+        {
+          "id": "village",
+          "title": "Pfahldorf freilegen",
+          "cost": 54,
+          "x": 0.4,
+          "y": 0.54,
+          "w": 0.32
+        }
+      ],
+      "artifact": "art_mangrove",
+      "museum": "Das Mondamulett aus dem versunkenen Pfahldorf. Sein Silber glänzt nach all den Jahren im Wasser noch immer.",
+      "minApp": "0.14.0"
+    },
+    {
+      "id": "canyon",
+      "title": "Felsenschlucht",
+      "intro": "Rote Felswände, schmale Pfade – und Fassaden, die direkt in den Stein gemeißelt sind.",
+      "outro": "Das Schatzhaus ist offen! Darin liegt eine Karte zu einem Kloster hoch in den Bergen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_canyon"
+      ],
+      "tasks": [
+        {
+          "id": "tents2",
+          "title": "Zeltlager in der Schlucht",
+          "cost": 38,
+          "x": 0.26,
+          "y": 0.8,
+          "w": 0.34
+        },
+        {
+          "id": "rope2",
+          "title": "Abseilstation montieren",
+          "cost": 42,
+          "x": 0.82,
+          "y": 0.7,
+          "w": 0.2
+        },
+        {
+          "id": "cistern",
+          "title": "Zisterne reinigen",
+          "cost": 46,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.28
+        },
+        {
+          "id": "camels",
+          "title": "Kamelstation einrichten",
+          "cost": 50,
+          "x": 0.76,
+          "y": 0.94,
+          "w": 0.32
+        },
+        {
+          "id": "bridge2",
+          "title": "Hängebrücke über die Schlucht",
+          "cost": 54,
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.4
+        },
+        {
+          "id": "treasury",
+          "title": "Schatzhaus öffnen",
+          "cost": 58,
+          "x": 0.4,
+          "y": 0.46,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_canyon",
+      "museum": "Der Sandsteinkelch aus dem Schatzhaus der Felsenstadt. Jede Rille darin ist von Hand gemeißelt.",
+      "minApp": "0.14.0"
+    },
+    {
+      "id": "summit",
+      "title": "Bergkloster",
+      "intro": "Ein Kloster über den Wolken, Gebetsfahnen im Wind – und ganz oben eine alte Sternwarte.",
+      "outro": "Die Sternwarte leuchtet wieder! Die Sterne zeigen den Weg zu neuen Abenteuern.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_summit"
+      ],
+      "tasks": [
+        {
+          "id": "flags",
+          "title": "Gebetsfahnen spannen",
+          "cost": 42,
+          "x": 0.3,
+          "y": 0.72,
+          "w": 0.34
+        },
+        {
+          "id": "yaks",
+          "title": "Yakstall einrichten",
+          "cost": 46,
+          "x": 0.24,
+          "y": 0.92,
+          "w": 0.34
+        },
+        {
+          "id": "tea",
+          "title": "Teehaus aufbauen",
+          "cost": 50,
+          "x": 0.62,
+          "y": 0.86,
+          "w": 0.3
+        },
+        {
+          "id": "gondola",
+          "title": "Lastenseilbahn bauen",
+          "cost": 54,
+          "x": 0.8,
+          "y": 0.66,
+          "w": 0.3
+        },
+        {
+          "id": "library",
+          "title": "Bibliothek restaurieren",
+          "cost": 58,
+          "x": 0.52,
+          "y": 0.6,
+          "w": 0.3
+        },
+        {
+          "id": "observatory",
+          "title": "Sternwarte öffnen",
+          "cost": 62,
+          "x": 0.58,
+          "y": 0.4,
+          "w": 0.28
+        }
+      ],
+      "artifact": "art_summit",
+      "museum": "Das Sternenastrolabium aus der Klostersternwarte. Mit ihm fanden die Mönche jeden Stern am Himmel.",
+      "minApp": "0.14.0"
     }
   ],
   "story": {
@@ -552,7 +824,287 @@
       },
       {
         "who": "albrecht",
-        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und ich habe schon die nächste Karte gefunden …"
+        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und seht nur: An der Wand ist eine Karte mit einem riesigen Baum in der Savanne …"
+      }
+    ],
+    "start:savanna": [
+      {
+        "who": "albrecht",
+        "text": "Die Kristallhalle hatte eine Wandkarte. Sie zeigt eine Savanne mit einem riesigen Baum. Ich habe schon Flüge gebucht!"
+      },
+      {
+        "who": "mira",
+        "text": "Giraffen! Ich wollte schon immer Giraffen sehen."
+      }
+    ],
+    "lodge": [
+      {
+        "who": "lena",
+        "text": "Das Safarizelt steht. Nachts hören wir die Löwen, aber das Netz ist dicht."
+      },
+      {
+        "who": "tom",
+        "text": "Sagt das bitte noch einmal ganz langsam. Löwen?"
+      }
+    ],
+    "waterhole": [
+      {
+        "who": "mira",
+        "text": "Die Wasserstelle ist gesichert. Gestern kamen drei Elefanten zum Trinken."
+      },
+      {
+        "who": "lena",
+        "text": "Wir halten Abstand. Die Tiere waren zuerst hier."
+      }
+    ],
+    "lookout": [
+      {
+        "who": "tom",
+        "text": "Vom Turm aus sieht man kilometerweit. Und meine Drohne landet hier oben perfekt."
+      },
+      {
+        "who": "mira",
+        "text": "Ich sehe Felsen am Horizont. Da ist etwas aufgemalt!"
+      }
+    ],
+    "truck": [
+      {
+        "who": "tom",
+        "text": "Der Laster ist beladen und läuft. Fast ohne Klappern."
+      },
+      {
+        "who": "lena",
+        "text": "Dann fahren wir morgen früh zu den Felsen."
+      }
+    ],
+    "baobab": [
+      {
+        "who": "mira",
+        "text": "Ein Baumhaus im Affenbrotbaum! Der Baum ist über tausend Jahre alt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Bitte macht Fotos. Ich bin ein wenig neidisch."
+      }
+    ],
+    "rockart": [
+      {
+        "who": "mira",
+        "text": "Die Felsmalereien zeigen Jäger, Tiere – und einen Fluss mit Bäumen auf Stelzen."
+      },
+      {
+        "who": "lena",
+        "text": "Mangroven. Unsere nächste Spur führt ins Delta."
+      }
+    ],
+    "start:mangrove": [
+      {
+        "who": "albrecht",
+        "text": "Im Delta soll ein Pfahldorf liegen, das vor langer Zeit im Wasser versank."
+      },
+      {
+        "who": "tom",
+        "text": "Wasser, Mücken, Schlamm. Ich packe schon mal das Mückenspray aus."
+      }
+    ],
+    "stilts": [
+      {
+        "who": "lena",
+        "text": "Die Plattform steht auf Stelzen. Bei Flut bleiben wir trocken."
+      },
+      {
+        "who": "mira",
+        "text": "Und die Krebse winken uns von unten zu."
+      }
+    ],
+    "canoe": [
+      {
+        "who": "tom",
+        "text": "Das Kanu ist dicht. Wer paddelt?"
+      },
+      {
+        "who": "lena",
+        "text": "Du, Tom. Du wolltest doch mehr Bewegung."
+      }
+    ],
+    "net": [
+      {
+        "who": "mira",
+        "text": "Die Moskitonetze hängen. Endlich schlafen ohne Summen."
+      },
+      {
+        "who": "tom",
+        "text": "Mein Mückenspray war trotzdem eine gute Idee."
+      }
+    ],
+    "boardwalk": [
+      {
+        "who": "lena",
+        "text": "Der Steg führt quer durchs Delta. Jetzt erreichen wir jede Stelle trockenen Fußes."
+      },
+      {
+        "who": "mira",
+        "text": "Fast trockenen Fußes."
+      }
+    ],
+    "station": [
+      {
+        "who": "tom",
+        "text": "Die Messstation zeigt Ebbe und Flut an. Bei Niedrigwasser sieht man alte Pfähle."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das muss das Dorf sein! Wartet auf Ebbe."
+      }
+    ],
+    "village": [
+      {
+        "who": "mira",
+        "text": "Das Pfahldorf ist freigelegt. Auf einer Steintafel ist eine Stadt im Fels eingeritzt."
+      },
+      {
+        "who": "lena",
+        "text": "Eine Felsenstadt. Packt die Kletterseile ein."
+      }
+    ],
+    "start:canyon": [
+      {
+        "who": "albrecht",
+        "text": "Die Felsenstadt liegt in einer tiefen Schlucht. Seit Jahrhunderten war dort niemand mehr."
+      },
+      {
+        "who": "lena",
+        "text": "Schmale Pfade, steile Wände. Wir arbeiten nur gesichert."
+      }
+    ],
+    "tents2": [
+      {
+        "who": "tom",
+        "text": "Die Zelte stehen im Schatten der Felswand. Mittags ist es hier trotzdem heiß."
+      },
+      {
+        "who": "mira",
+        "text": "Dafür leuchten die Felsen abends rot wie Feuer."
+      }
+    ],
+    "rope2": [
+      {
+        "who": "lena",
+        "text": "Die Abseilstation hält. Damit kommen wir an die oberen Fassaden."
+      },
+      {
+        "who": "tom",
+        "text": "Ich bleibe unten und halte das Seil. Sehr gut fest."
+      }
+    ],
+    "cistern": [
+      {
+        "who": "mira",
+        "text": "Die alte Zisterne ist gereinigt. Sie sammelt immer noch Regenwasser – nach all den Jahren!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Die Baumeister damals waren sehr klug."
+      }
+    ],
+    "camels": [
+      {
+        "who": "tom",
+        "text": "Die Kamelstation ist fertig. Mein Kamel heißt Kurt und mag mich nicht."
+      },
+      {
+        "who": "lena",
+        "text": "Kurt mag niemanden, Tom. Nimm es nicht persönlich."
+      }
+    ],
+    "bridge2": [
+      {
+        "who": "lena",
+        "text": "Die Hängebrücke verbindet beide Seiten der Schlucht."
+      },
+      {
+        "who": "mira",
+        "text": "Auf der anderen Seite ist eine riesige Fassade mit Säulen!"
+      }
+    ],
+    "treasury": [
+      {
+        "who": "albrecht",
+        "text": "Das Schatzhaus! Ich habe Bilder davon nur in alten Büchern gesehen."
+      },
+      {
+        "who": "mira",
+        "text": "Darin liegt eine Karte zu einem Kloster in den Bergen. Hoch über den Wolken."
+      }
+    ],
+    "start:summit": [
+      {
+        "who": "albrecht",
+        "text": "Das Kloster hat eine alte Sternwarte. Dort endet die Spur, die im Regenwald begann."
+      },
+      {
+        "who": "tom",
+        "text": "Wie viele Treppenstufen sind das bitte?"
+      }
+    ],
+    "flags": [
+      {
+        "who": "mira",
+        "text": "Die Gebetsfahnen flattern im Wind. Die Farben sind wunderschön."
+      },
+      {
+        "who": "lena",
+        "text": "Und sie zeigen uns, woher der Wind weht."
+      }
+    ],
+    "yaks": [
+      {
+        "who": "tom",
+        "text": "Der Yakstall ist fertig. Die Yaks tragen jetzt unser Gepäck."
+      },
+      {
+        "who": "mira",
+        "text": "Und sie sind viel freundlicher als Kurt."
+      }
+    ],
+    "tea": [
+      {
+        "who": "lena",
+        "text": "Im Teehaus gibt es Buttertee. Er wärmt von innen."
+      },
+      {
+        "who": "tom",
+        "text": "Er schmeckt … interessant. Ich nehme noch einen."
+      }
+    ],
+    "gondola": [
+      {
+        "who": "tom",
+        "text": "Die Lastenseilbahn läuft. Keine Treppen mehr für die schweren Kisten!"
+      },
+      {
+        "who": "lena",
+        "text": "Gute Arbeit, Tom. Das spart uns Tage."
+      }
+    ],
+    "library": [
+      {
+        "who": "mira",
+        "text": "Die Bibliothek ist restauriert. Hier liegen Sternkarten, die keiner mehr lesen konnte."
+      },
+      {
+        "who": "albrecht",
+        "text": "Bis heute. Ihr habt alle Zeichen dafür gefunden."
+      }
+    ],
+    "observatory": [
+      {
+        "who": "albrecht",
+        "text": "Die Sternwarte ist offen! Durch das alte Fernrohr sieht man die Sterne, die auf allen unseren Funden abgebildet sind."
+      },
+      {
+        "who": "lena",
+        "text": "Dann war es eine einzige große Reise. Und ich glaube, sie ist noch nicht zu Ende."
       }
     ]
   },
@@ -1114,6 +1666,162 @@
         {
           "name": "Kristall des Lichts",
           "icon": "🔮"
+        }
+      ]
+    },
+    {
+      "id": "art_savanna",
+      "title": "Savannenfunde",
+      "color": "#e0a33a",
+      "items": [
+        {
+          "name": "Pfeilspitze",
+          "icon": "🪨"
+        },
+        {
+          "name": "Perlenkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Holzmaske",
+          "icon": "🎭"
+        },
+        {
+          "name": "Trommel",
+          "icon": "🥁"
+        },
+        {
+          "name": "Elfenbeinkamm",
+          "icon": "🪮"
+        },
+        {
+          "name": "Bronzespeer",
+          "icon": "🗡️"
+        },
+        {
+          "name": "Goldene Giraffe",
+          "icon": "🦒"
+        },
+        {
+          "name": "Goldener Löwenkopf",
+          "icon": "🦁"
+        }
+      ]
+    },
+    {
+      "id": "art_mangrove",
+      "title": "Mangrovenfunde",
+      "color": "#4fa37a",
+      "items": [
+        {
+          "name": "Netzgewicht",
+          "icon": "🪨"
+        },
+        {
+          "name": "Fischhaken",
+          "icon": "🪝"
+        },
+        {
+          "name": "Muschelschmuck",
+          "icon": "🐚"
+        },
+        {
+          "name": "Holzpaddel",
+          "icon": "🛶"
+        },
+        {
+          "name": "Schildkrötenpanzer",
+          "icon": "🐢"
+        },
+        {
+          "name": "Bootsmodell",
+          "icon": "⛵"
+        },
+        {
+          "name": "Silberreif",
+          "icon": "💍"
+        },
+        {
+          "name": "Mondamulett",
+          "icon": "🌙"
+        }
+      ]
+    },
+    {
+      "id": "art_canyon",
+      "title": "Schluchtfunde",
+      "color": "#c8553d",
+      "items": [
+        {
+          "name": "Sandsteinbrocken",
+          "icon": "🪨"
+        },
+        {
+          "name": "Öllampe",
+          "icon": "🪔"
+        },
+        {
+          "name": "Tonkrug",
+          "icon": "🏺"
+        },
+        {
+          "name": "Bronzemünze",
+          "icon": "🪙"
+        },
+        {
+          "name": "Siegelring",
+          "icon": "💍"
+        },
+        {
+          "name": "Steinrelief",
+          "icon": "🗿"
+        },
+        {
+          "name": "Säulenkapitell",
+          "icon": "🏛️"
+        },
+        {
+          "name": "Sandsteinkelch",
+          "icon": "🏆"
+        }
+      ]
+    },
+    {
+      "id": "art_summit",
+      "title": "Klosterfunde",
+      "color": "#8c6bd1",
+      "items": [
+        {
+          "name": "Gebetsperle",
+          "icon": "📿"
+        },
+        {
+          "name": "Butterlampe",
+          "icon": "🪔"
+        },
+        {
+          "name": "Klangschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Schriftrolle",
+          "icon": "📜"
+        },
+        {
+          "name": "Gebetsmühle",
+          "icon": "☸️"
+        },
+        {
+          "name": "Sternkarte",
+          "icon": "🗺️"
+        },
+        {
+          "name": "Goldene Glocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Sternenastrolabium",
+          "icon": "✨"
         }
       ]
     }
