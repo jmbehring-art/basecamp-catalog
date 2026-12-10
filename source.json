@@ -156,33 +156,33 @@
           "id": "shelter",
           "title": "Schutzhütte errichten",
           "cost": 22,
-          "x": 0.26,
-          "y": 0.78,
-          "w": 0.34
+          "x": 0.27,
+          "y": 0.77,
+          "w": 0.32
         },
         {
           "id": "sensor",
           "title": "Messstation aufbauen",
           "cost": 26,
-          "x": 0.78,
-          "y": 0.74,
-          "w": 0.22
+          "x": 0.8,
+          "y": 0.7,
+          "w": 0.2
         },
         {
           "id": "cable",
           "title": "Seilbahn zum Kraterrand",
           "cost": 30,
-          "x": 0.58,
-          "y": 0.6,
-          "w": 0.4
+          "x": 0.72,
+          "y": 0.46,
+          "w": 0.34
         },
         {
           "id": "cool",
           "title": "Kühlbecken anlegen",
           "cost": 34,
-          "x": 0.5,
-          "y": 0.88,
-          "w": 0.3
+          "x": 0.52,
+          "y": 0.86,
+          "w": 0.28
         },
         {
           "id": "heli",
@@ -190,15 +190,15 @@
           "cost": 38,
           "x": 0.82,
           "y": 0.95,
-          "w": 0.3
+          "w": 0.28
         },
         {
           "id": "sungate",
           "title": "Sonnentor freilegen",
           "cost": 42,
-          "x": 0.4,
-          "y": 0.52,
-          "w": 0.3
+          "x": 0.64,
+          "y": 0.135,
+          "w": 0.17
         }
       ],
       "minApp": "0.14.0",

@@ -78,6 +78,45 @@
           "icon": "👑"
         }
       ]
+    },
+    {
+      "id": "art_volcano",
+      "title": "Vulkanfunde",
+      "color": "#e0572b",
+      "items": [
+        {
+          "name": "Obsidian",
+          "icon": "⬛"
+        },
+        {
+          "name": "Feuerstein",
+          "icon": "🔥"
+        },
+        {
+          "name": "Lavaperle",
+          "icon": "🔴"
+        },
+        {
+          "name": "Sonnenscheibe",
+          "icon": "🌞"
+        },
+        {
+          "name": "Feuervogel",
+          "icon": "🐦‍🔥"
+        },
+        {
+          "name": "Steinmaske",
+          "icon": "🗿"
+        },
+        {
+          "name": "Goldener Kelch",
+          "icon": "🏆"
+        },
+        {
+          "name": "Herz des Vulkans",
+          "icon": "❤️‍🔥"
+        }
+      ]
     }
   ],
   "regions": [
@@ -216,6 +255,74 @@
       "minApp": "0.14.0",
       "artifact": "art_coral",
       "museum": "Die Perlenkrone aus dem versunkenen Riff. Taucher hatten jahrhundertelang nach ihr gesucht."
+    },
+    {
+      "id": "volcano",
+      "title": "Vulkan",
+      "intro": "Heiße Erde, Dampf aus allen Ritzen. Am Kraterrand steht ein uraltes Tor.",
+      "outro": "Das Sonnentor leuchtet! Ein letzter Hinweis zeigt tief unter die Erde.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_volcano"
+      ],
+      "tasks": [
+        {
+          "id": "shelter",
+          "title": "Schutzhütte errichten",
+          "cost": 22,
+          "x": 0.27,
+          "y": 0.77,
+          "w": 0.32
+        },
+        {
+          "id": "sensor",
+          "title": "Messstation aufbauen",
+          "cost": 26,
+          "x": 0.8,
+          "y": 0.7,
+          "w": 0.2
+        },
+        {
+          "id": "cable",
+          "title": "Seilbahn zum Kraterrand",
+          "cost": 30,
+          "x": 0.72,
+          "y": 0.46,
+          "w": 0.34
+        },
+        {
+          "id": "cool",
+          "title": "Kühlbecken anlegen",
+          "cost": 34,
+          "x": 0.52,
+          "y": 0.86,
+          "w": 0.28
+        },
+        {
+          "id": "heli",
+          "title": "Hubschrauberlandeplatz",
+          "cost": 38,
+          "x": 0.82,
+          "y": 0.95,
+          "w": 0.28
+        },
+        {
+          "id": "sungate",
+          "title": "Sonnentor freilegen",
+          "cost": 42,
+          "x": 0.64,
+          "y": 0.135,
+          "w": 0.17
+        }
+      ],
+      "minApp": "0.14.0",
+      "artifact": "art_volcano",
+      "museum": "Das Herz des Vulkans, ein glühender Edelstein aus dem Sonnentor. Er leuchtet noch immer leise."
     }
   ],
   "story": {
@@ -357,6 +464,76 @@
       {
         "who": "lena",
         "text": "Und sie zeigt auf einen Berg, der raucht. Ein Vulkan."
+      }
+    ],
+    "start:volcano": [
+      {
+        "who": "albrecht",
+        "text": "Am Kraterrand dieses Vulkans steht ein Steintor. Die Leute hier nennen es das Sonnentor."
+      },
+      {
+        "who": "lena",
+        "text": "Wir bleiben vorsichtig. Erst die Hütte, dann die Messgeräte."
+      }
+    ],
+    "shelter": [
+      {
+        "who": "lena",
+        "text": "Die Schutzhütte steht. Falls der Berg grummelt, sind wir hier sicher."
+      },
+      {
+        "who": "tom",
+        "text": "Grummelt er öfter?"
+      }
+    ],
+    "sensor": [
+      {
+        "who": "mira",
+        "text": "Die Messstation zeigt alles ruhig. Der Vulkan schläft."
+      },
+      {
+        "who": "tom",
+        "text": "Dann flüstern wir ab jetzt."
+      }
+    ],
+    "cable": [
+      {
+        "who": "tom",
+        "text": "Die Seilbahn läuft bis zum Kraterrand. Bitte nicht schaukeln!"
+      },
+      {
+        "who": "mira",
+        "text": "Was für eine Aussicht!"
+      }
+    ],
+    "cool": [
+      {
+        "who": "lena",
+        "text": "Im Kühlbecken lassen sich die Funde abkühlen. Die Steine hier sind richtig heiß."
+      },
+      {
+        "who": "tom",
+        "text": "Meine Wasserflasche auch."
+      }
+    ],
+    "heli": [
+      {
+        "who": "tom",
+        "text": "Der Landeplatz ist fertig. Der Hubschrauber bringt Nachschub."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und mich! Ich komme morgen vorbei."
+      }
+    ],
+    "sungate": [
+      {
+        "who": "albrecht",
+        "text": "Das Sonnentor! Seht nur, wie die Morgensonne durch die Öffnung fällt."
+      },
+      {
+        "who": "mira",
+        "text": "Der Lichtstrahl zeigt auf einen Spalt im Fels. Dahinter geht es tief hinunter."
       }
     ]
   },
