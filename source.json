@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "regions": [
+    {
+      "id": "glacier",
+      "title": "Gletscher",
+      "intro": "Eis, Wind und eine Stille, die man hören kann. Irgendwo im Gletscher liegt die nächste Spur.",
+      "outro": "Die Eishöhle ist offen! Die Spur führt hinaus aufs Meer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "finds"
+      ],
+      "tasks": [
+        {
+          "id": "igloo",
+          "title": "Kuppelzelte verankern",
+          "cost": 14,
+          "x": 0.28,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "stove",
+          "title": "Heizofen anheizen",
+          "cost": 18,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.22
+        },
+        {
+          "id": "wind",
+          "title": "Windrad aufstellen",
+          "cost": 22,
+          "x": 0.82,
+          "y": 0.7,
+          "w": 0.22
+        },
+        {
+          "id": "ladder",
+          "title": "Leiterbrücke über die Spalte",
+          "cost": 26,
+          "x": 0.62,
+          "y": 0.6,
+          "w": 0.34
+        },
+        {
+          "id": "sled",
+          "title": "Motorschlitten flottmachen",
+          "cost": 30,
+          "x": 0.24,
+          "y": 0.95,
+          "w": 0.34
+        },
+        {
+          "id": "icecave",
+          "title": "Eishöhle freilegen",
+          "cost": 34,
+          "x": 0.4,
+          "y": 0.56,
+          "w": 0.3
+        }
+      ],
+      "minApp": "0.13.0"
+    },
+    {
+      "id": "coral",
+      "title": "Koralleninsel",
+      "intro": "Türkises Wasser, weißer Sand – und unter den Wellen ein versunkenes Riff mit Mauern.",
+      "outro": "Das Riff ist erforscht! Auf der Karte glüht jetzt ein Vulkan.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "finds"
+      ],
+      "tasks": [
+        {
+          "id": "hut",
+          "title": "Pfahlhütte bauen",
+          "cost": 18,
+          "x": 0.26,
+          "y": 0.74,
+          "w": 0.34
+        },
+        {
+          "id": "pier",
+          "title": "Steg ins Wasser legen",
+          "cost": 22,
+          "x": 0.66,
+          "y": 0.86,
+          "w": 0.4
+        },
+        {
+          "id": "boat",
+          "title": "Tauchboot startklar machen",
+          "cost": 26,
+          "x": 0.82,
+          "y": 0.7,
+          "w": 0.28
+        },
+        {
+          "id": "tank",
+          "title": "Druckluftstation aufbauen",
+          "cost": 30,
+          "x": 0.5,
+          "y": 0.8,
+          "w": 0.22
+        },
+        {
+          "id": "beacon",
+          "title": "Leuchtfeuer errichten",
+          "cost": 34,
+          "x": 0.14,
+          "y": 0.62,
+          "w": 0.18
+        },
+        {
+          "id": "reef",
+          "title": "Riffmauer kartieren",
+          "cost": 38,
+          "x": 0.6,
+          "y": 0.6,
+          "w": 0.32
+        }
+      ],
+      "minApp": "0.13.0"
+    },
+    {
+      "id": "volcano",
+      "title": "Vulkan",
+      "intro": "Heiße Erde, Dampf aus allen Ritzen. Am Kraterrand steht ein uraltes Tor.",
+      "outro": "Das Sonnentor leuchtet! Ein letzter Hinweis zeigt tief unter die Erde.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "finds"
+      ],
+      "tasks": [
+        {
+          "id": "shelter",
+          "title": "Schutzhütte errichten",
+          "cost": 22,
+          "x": 0.26,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "sensor",
+          "title": "Messstation aufbauen",
+          "cost": 26,
+          "x": 0.78,
+          "y": 0.74,
+          "w": 0.22
+        },
+        {
+          "id": "cable",
+          "title": "Seilbahn zum Kraterrand",
+          "cost": 30,
+          "x": 0.58,
+          "y": 0.6,
+          "w": 0.4
+        },
+        {
+          "id": "cool",
+          "title": "Kühlbecken anlegen",
+          "cost": 34,
+          "x": 0.5,
+          "y": 0.88,
+          "w": 0.3
+        },
+        {
+          "id": "heli",
+          "title": "Hubschrauberlandeplatz",
+          "cost": 38,
+          "x": 0.82,
+          "y": 0.95,
+          "w": 0.3
+        },
+        {
+          "id": "sungate",
+          "title": "Sonnentor freilegen",
+          "cost": 42,
+          "x": 0.4,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "minApp": "0.13.0"
+    },
+    {
+      "id": "cave",
+      "title": "Tropfsteinhöhle",
+      "intro": "Tropfsteine, unterirdische Seen und ein Licht, das von ganz unten kommt.",
+      "outro": "Die Halle des Lichts ist gefunden! Die Reise beginnt von vorn – mit neuen Spuren.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "finds"
+      ],
+      "tasks": [
+        {
+          "id": "lamps",
+          "title": "Lampenkette verlegen",
+          "cost": 26,
+          "x": 0.3,
+          "y": 0.76,
+          "w": 0.34
+        },
+        {
+          "id": "raft",
+          "title": "Floß bauen",
+          "cost": 30,
+          "x": 0.66,
+          "y": 0.86,
+          "w": 0.36
+        },
+        {
+          "id": "winch",
+          "title": "Seilwinde montieren",
+          "cost": 34,
+          "x": 0.82,
+          "y": 0.66,
+          "w": 0.22
+        },
+        {
+          "id": "camp2",
+          "title": "Höhlenlager einrichten",
+          "cost": 38,
+          "x": 0.22,
+          "y": 0.92,
+          "w": 0.34
+        },
+        {
+          "id": "stairs",
+          "title": "Steinstufen sichern",
+          "cost": 42,
+          "x": 0.56,
+          "y": 0.62,
+          "w": 0.3
+        },
+        {
+          "id": "hall",
+          "title": "Halle des Lichts öffnen",
+          "cost": 46,
+          "x": 0.45,
+          "y": 0.48,
+          "w": 0.34
+        }
+      ],
+      "minApp": "0.13.0"
+    }
+  ],
+  "story": {
+    "start:glacier": [
+      {
+        "who": "albrecht",
+        "text": "Die Steinkarte aus dem Tempel zeigt einen Gletscher im Norden. Dort soll eine Höhle mit denselben Zeichen sein."
+      },
+      {
+        "who": "tom",
+        "text": "Minus zwanzig Grad. Ich hätte die dicken Socken einpacken sollen."
+      }
+    ],
+    "igloo": [
+      {
+        "who": "lena",
+        "text": "Die Kuppelzelte halten dem Wind stand. Gut verankert ist halb gewonnen."
+      },
+      {
+        "who": "mira",
+        "text": "Und drinnen ist es fast gemütlich."
+      }
+    ],
+    "stove": [
+      {
+        "who": "tom",
+        "text": "Der Ofen glüht! Wer will Tee?"
+      },
+      {
+        "who": "mira",
+        "text": "Ich. Und meine Finger auch."
+      }
+    ],
+    "wind": [
+      {
+        "who": "tom",
+        "text": "Das Windrad dreht sich. Hier oben weht genug Strom für das ganze Lager."
+      },
+      {
+        "who": "lena",
+        "text": "Dann können wir die Bohrkerne nachts auswerten."
+      }
+    ],
+    "ladder": [
+      {
+        "who": "lena",
+        "text": "Die Leiterbrücke liegt über der Spalte. Langsam gehen und nicht nach unten schauen."
+      },
+      {
+        "who": "tom",
+        "text": "Zu spät."
+      }
+    ],
+    "sled": [
+      {
+        "who": "tom",
+        "text": "Der Motorschlitten springt an. Er klingt wie eine Kaffeemühle, aber er fährt."
+      },
+      {
+        "who": "mira",
+        "text": "Damit sind wir in zehn Minuten an der Eiswand."
+      }
+    ],
+    "icecave": [
+      {
+        "who": "mira",
+        "text": "In der Eishöhle sind die Zeichen ins Eis geritzt. Und eine Muschel, mitten im Gletscher!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Eine Muschel? Dann führt die Spur ans Meer. Sehr spannend."
+      }
+    ],
+    "start:coral": [
+      {
+        "who": "albrecht",
+        "text": "Die Muschel stammt von einer Insel im Süden. Taucher erzählen dort von Mauern unter Wasser."
+      },
+      {
+        "who": "mira",
+        "text": "Endlich warm! Ich gehe als Erste schnorcheln."
+      }
+    ],
+    "hut": [
+      {
+        "who": "lena",
+        "text": "Die Pfahlhütte steht. Bei Flut bleiben die Füße trocken."
+      },
+      {
+        "who": "tom",
+        "text": "Und die Krabben bleiben draußen. Theoretisch."
+      }
+    ],
+    "pier": [
+      {
+        "who": "tom",
+        "text": "Der Steg reicht bis ins tiefe Wasser. Perfekt für das Tauchboot."
+      },
+      {
+        "who": "mira",
+        "text": "Und zum Sonnenuntergang anschauen."
+      }
+    ],
+    "boat": [
+      {
+        "who": "tom",
+        "text": "Das Tauchboot ist startklar. Kurze Proberunde gefällig?"
+      },
+      {
+        "who": "lena",
+        "text": "Erst die Sicherheitsprüfung, Tom."
+      }
+    ],
+    "tank": [
+      {
+        "who": "mira",
+        "text": "Die Druckluftstation läuft. Jetzt können wir länger am Riff bleiben."
+      },
+      {
+        "who": "lena",
+        "text": "Wir tauchen immer zu zweit. Keine Ausnahmen."
+      }
+    ],
+    "beacon": [
+      {
+        "who": "tom",
+        "text": "Das Leuchtfeuer brennt. Die Fischer wissen jetzt, wo wir sind."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und ich sehe euch sogar auf der Satellitenkarte. Großartig."
+      }
+    ],
+    "reef": [
+      {
+        "who": "mira",
+        "text": "Die Riffmauer ist kartiert. In der Mitte ist eine Sonne eingemeißelt, genau wie am Wüstentempel."
+      },
+      {
+        "who": "lena",
+        "text": "Und sie zeigt auf einen Berg, der raucht. Ein Vulkan."
+      }
+    ],
+    "start:volcano": [
+      {
+        "who": "albrecht",
+        "text": "Am Kraterrand dieses Vulkans steht ein Steintor. Die Leute hier nennen es das Sonnentor."
+      },
+      {
+        "who": "lena",
+        "text": "Wir bleiben vorsichtig. Erst die Hütte, dann die Messgeräte."
+      }
+    ],
+    "shelter": [
+      {
+        "who": "lena",
+        "text": "Die Schutzhütte steht. Falls der Berg grummelt, sind wir hier sicher."
+      },
+      {
+        "who": "tom",
+        "text": "Grummelt er öfter?"
+      }
+    ],
+    "sensor": [
+      {
+        "who": "mira",
+        "text": "Die Messstation zeigt alles ruhig. Der Vulkan schläft."
+      },
+      {
+        "who": "tom",
+        "text": "Dann flüstern wir ab jetzt."
+      }
+    ],
+    "cable": [
+      {
+        "who": "tom",
+        "text": "Die Seilbahn läuft bis zum Kraterrand. Bitte nicht schaukeln!"
+      },
+      {
+        "who": "mira",
+        "text": "Was für eine Aussicht!"
+      }
+    ],
+    "cool": [
+      {
+        "who": "lena",
+        "text": "Im Kühlbecken lassen sich die Funde abkühlen. Die Steine hier sind richtig heiß."
+      },
+      {
+        "who": "tom",
+        "text": "Meine Wasserflasche auch."
+      }
+    ],
+    "heli": [
+      {
+        "who": "tom",
+        "text": "Der Landeplatz ist fertig. Der Hubschrauber bringt Nachschub."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und mich! Ich komme morgen vorbei."
+      }
+    ],
+    "sungate": [
+      {
+        "who": "albrecht",
+        "text": "Das Sonnentor! Seht nur, wie die Morgensonne durch die Öffnung fällt."
+      },
+      {
+        "who": "mira",
+        "text": "Der Lichtstrahl zeigt auf einen Spalt im Fels. Dahinter geht es tief hinunter."
+      }
+    ],
+    "start:cave": [
+      {
+        "who": "albrecht",
+        "text": "Unter dem Vulkan liegt eine riesige Tropfsteinhöhle. Ganz unten soll die Halle des Lichts sein."
+      },
+      {
+        "who": "lena",
+        "text": "Ohne Licht kommen wir nicht weit. Zuerst die Lampen."
+      }
+    ],
+    "lamps": [
+      {
+        "who": "tom",
+        "text": "Die Lampenkette leuchtet. Jetzt sieht man erst, wie groß die Höhle ist."
+      },
+      {
+        "who": "mira",
+        "text": "Die Tropfsteine glitzern wie Kristall."
+      }
+    ],
+    "raft": [
+      {
+        "who": "lena",
+        "text": "Das Floß trägt uns über den unterirdischen See."
+      },
+      {
+        "who": "tom",
+        "text": "Das Wasser ist so klar, man sieht bis zum Grund."
+      }
+    ],
+    "winch": [
+      {
+        "who": "tom",
+        "text": "Die Seilwinde hält. Damit bekommen wir auch schwere Kisten nach unten."
+      },
+      {
+        "who": "lena",
+        "text": "Gute Arbeit. Ohne die Winde wäre das hier unmöglich."
+      }
+    ],
+    "camp2": [
+      {
+        "who": "mira",
+        "text": "Das Höhlenlager steht. Hier unten ist es still und erstaunlich warm."
+      },
+      {
+        "who": "tom",
+        "text": "Ich vermisse trotzdem die Sonne."
+      }
+    ],
+    "stairs": [
+      {
+        "who": "lena",
+        "text": "Die Steinstufen sind gesichert. Sie führen genau zu dem Licht dort unten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich bin ganz aufgeregt. Erzählt mir alles!"
+      }
+    ],
+    "hall": [
+      {
+        "who": "mira",
+        "text": "Die Halle des Lichts! Kristalle werfen das Licht von oben bis in jeden Winkel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Alle Spuren führen hierher. Ihr habt es geschafft, Team. Und ich habe schon die nächste Karte gefunden …"
+      }
+    ]
+  },
+  "events": []
+}
