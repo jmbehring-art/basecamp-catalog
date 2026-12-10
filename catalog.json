@@ -1206,6 +1206,174 @@
           "rare": 3
         }
       ]
+    },
+    {
+      "id": "animals",
+      "title": "Tiere",
+      "unlock": 0,
+      "prize": {
+        "coins": 150,
+        "gems": 2
+      },
+      "stickers": [
+        {
+          "id": "animals1",
+          "name": "Tukan",
+          "rare": 1
+        },
+        {
+          "id": "animals2",
+          "name": "Faultier",
+          "rare": 2
+        },
+        {
+          "id": "animals3",
+          "name": "Kamel",
+          "rare": 1
+        },
+        {
+          "id": "animals4",
+          "name": "Wüstenfuchs",
+          "rare": 2
+        },
+        {
+          "id": "animals5",
+          "name": "Eisbär",
+          "rare": 3
+        },
+        {
+          "id": "animals6",
+          "name": "Meeresschildkröte",
+          "rare": 2
+        },
+        {
+          "id": "animals7",
+          "name": "Elefant",
+          "rare": 1
+        },
+        {
+          "id": "animals8",
+          "name": "Giraffe",
+          "rare": 1
+        },
+        {
+          "id": "animals9",
+          "name": "Schneeleopard",
+          "rare": 3
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Orte",
+      "unlock": 2,
+      "prize": {
+        "coins": 200,
+        "gems": 3
+      },
+      "stickers": [
+        {
+          "id": "places1",
+          "name": "Tempeltor",
+          "rare": 1
+        },
+        {
+          "id": "places2",
+          "name": "Wüstentempel",
+          "rare": 1
+        },
+        {
+          "id": "places3",
+          "name": "Eishöhle",
+          "rare": 2
+        },
+        {
+          "id": "places4",
+          "name": "Versunkenes Riff",
+          "rare": 2
+        },
+        {
+          "id": "places5",
+          "name": "Sonnentor",
+          "rare": 2
+        },
+        {
+          "id": "places6",
+          "name": "Halle des Lichts",
+          "rare": 3
+        },
+        {
+          "id": "places7",
+          "name": "Affenbrotbaum",
+          "rare": 1
+        },
+        {
+          "id": "places8",
+          "name": "Pfahldorf",
+          "rare": 2
+        },
+        {
+          "id": "places9",
+          "name": "Sternwarte",
+          "rare": 3
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "title": "Kuriositäten",
+      "unlock": 4,
+      "prize": {
+        "coins": 250,
+        "gems": 4
+      },
+      "stickers": [
+        {
+          "id": "odd1",
+          "name": "Gummiente",
+          "rare": 1
+        },
+        {
+          "id": "odd2",
+          "name": "Walkman",
+          "rare": 2
+        },
+        {
+          "id": "odd3",
+          "name": "Plastik-Mammutzahn",
+          "rare": 1
+        },
+        {
+          "id": "odd4",
+          "name": "Verlorener Stiefel",
+          "rare": 1
+        },
+        {
+          "id": "odd5",
+          "name": "Adler-Flagge",
+          "rare": 2
+        },
+        {
+          "id": "odd6",
+          "name": "Toms Mückenspray",
+          "rare": 1
+        },
+        {
+          "id": "odd7",
+          "name": "Geier-Mütze",
+          "rare": 2
+        },
+        {
+          "id": "odd8",
+          "name": "Halbe Steinkarte",
+          "rare": 3
+        },
+        {
+          "id": "odd9",
+          "name": "Flaschenpost",
+          "rare": 3
+        }
+      ]
     }
   ]
 }
