@@ -1,0 +1,49 @@
+# Basecamp – Seasons 1 bis 4
+
+Pro Camp gibt es 4 Bilder: Lagerszene, Spielbrett, Bauteile-Sheet und Fund-Sheet. Eine Season hat 10 Camps, also 40 Bilder. Dazu kommen gelegentlich Porträts neuer Figuren.
+
+## Season 1 – Die Sternwarte (fertig geschrieben)
+Viktor Krall wird vom Rivalen zum Freund, die Geier sind die Gegenspieler. Die Season endet mit einer herausgerissenen Seite: eine Stadt unter dem Meer.
+Camps: Regenwald, Wüste, Gletscher, Koralleninsel, Vulkan, Tropfsteinhöhle, Savanne, Mangroven, Felsenschlucht, Bergkloster.
+
+## Season 2 – Unter dem Meer (fertig geschrieben)
+Die Suche nach Helene, Albrechts verschollener Schwester. Die Geier kommen mit einem U-Boot zurück, die versunkene Stadt Thalassa wird gefunden. Am Ende steht das Wiedersehen in Helenes Station. Ihre Karte zeigt Orte „über dem Meer und in den Wolken“.
+Camps: Forschungshafen, Schiffswrack, Tangwald, Eismeer, Bucht der Lichter, Unterwassergrotten, Unterwasservulkan, Versunkene Stadt, Tiefseegraben, Helenes Station.
+Neue Figuren: Viktor und Helene (Porträts nötig).
+
+## Season 3 – Der Weg der Winde (Planung)
+Helenes Karte führt zu den „Windarchiven“: alte Wetterstationen eines vergessenen Volkes, die Wind und Wolken aufzeichneten. Neue Figur ist Juri, ein junger Ballonpilot. Auf ihn ist nicht immer Verlass, aber er hat ein großes Herz.
+Gegenspieler ist ein Wettermacher-Konzern, der die Archive für sich will. Er ist eher lächerlich als böse.
+1. Steppe der Jurten: Pferde, Adlerfalkner, das erste Windarchiv
+2. Salzwüste: Spiegelfläche, Salzhotel, Fata Morgana
+3. Geysirfeld: heiße Quellen, Schwefel, ein Archiv im Dampf
+4. Bambuswald: Pandas, Hängebrücken, Glockenklänge im Wind
+5. Reisterrassen: Wasserräder, Nebel, ein Bauerndorf
+6. Fjord: Wasserfälle, Stabkirche, Wikingerboot
+7. Tundra mit Nordlicht: Rentiere, Sami-Zelt, Polarlicht-Archiv
+8. Tafelberg: Wolkendecke, seltene Pflanzen, Seilbahn
+9. Kristallwüste: weiße Kalkfelsen, Sternenhimmel
+10. Wolkenhafen, das Finale: eine schwebende Ballonstation, das größte Windarchiv. Es zeigt eine Inselkette, „wo alle Karten entstanden“.
+
+## Season 4 – Der Ring der Inseln (Planung)
+Die letzte Frage: Wer hat all die Sternkarten, Steintafeln und Windarchive geschaffen? Eine Inselkette, Insel für Insel. Am Ende steht die Antwort, und alle Figuren sind wieder vereint.
+Neue Figur ist Kapitänin Ama, eine Inselseglerin mit einem frechen Papagei.
+1. Schildkrötenstrand: Brutplätze, Ranger-Station
+2. Gewürzinsel: Vanille, Zimt, Gewürzmarkt
+3. Piratenbucht: alte Festung, Kanonen, Schatzkarte
+4. Vogelinsel: Brutfelsen, Leuchtturm, Ornithologen-Hütte
+5. Lagune der Perlen: Pfahlbauten, Perlentaucher
+6. Kokoswald: Baumhausdorf, Hängematten
+7. Feuerinsel: aktiver Vulkan, Lavafelder aus sicherer Entfernung
+8. Insel der Musik: Trommeln, ein Fest, Steinpfeifen im Wind
+9. Atoll der Seefahrer: Sternkompass, Auslegerkanus
+10. Die Kartenwerkstatt, das Finale: Ein uraltes Volk von Seefahrern hat alles kartiert. Das Team hinterlässt seine eigene Karte, und eine neue Ära beginnt.
+
+## Bilder bis Ende Season 4
+| Season | Camps | Bilder | Stand |
+|---|---|---|---|
+| 1 | 10 | 40 | 24 fertig, 16 offen |
+| 2 | 10 | 40 + 2 Porträts | 42 offen |
+| 3 | 10 | 40 + 1 Porträt | 41 offen |
+| 4 | 10 | 40 + 1 Porträt | 41 offen |
+| Summe | 40 | 164 | 140 offen |
