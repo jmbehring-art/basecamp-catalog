@@ -47,3 +47,6 @@ Neue Figur ist Kapitänin Ama, eine Inselseglerin mit einem frechen Papagei.
 | 3 | 10 | 40 + 1 Porträt | 41 offen |
 | 4 | 10 | 40 + 1 Porträt | 41 offen |
 | Summe | 40 | 164 | 140 offen |
+
+## Kosten
+Season 1 steigt als Einstieg von 172 auf 624 Sterne pro Camp. Ab Season 2 bleibt es fast flach: etwa 520 bis 580 Sterne pro Camp, das sind rund 5 bis 6 Tage. Jede neue Season beginnt auf diesem Niveau und steigt nur um wenige Sterne.

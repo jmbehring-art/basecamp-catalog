@@ -563,7 +563,7 @@
         {
           "id": "quay",
           "title": "Kaimauer ausbessern",
-          "cost": 88,
+          "cost": 72,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -571,7 +571,7 @@
         {
           "id": "crane",
           "title": "Hafenkran aufstellen",
-          "cost": 96,
+          "cost": 78,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -579,7 +579,7 @@
         {
           "id": "warehouse",
           "title": "Lagerhalle einrichten",
-          "cost": 104,
+          "cost": 84,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -587,7 +587,7 @@
         {
           "id": "ship",
           "title": "Forschungsschiff ausrüsten",
-          "cost": 112,
+          "cost": 90,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -595,7 +595,7 @@
         {
           "id": "lighthouse",
           "title": "Leuchtturm reparieren",
-          "cost": 120,
+          "cost": 96,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -603,7 +603,7 @@
         {
           "id": "radio",
           "title": "Funkstation aufbauen",
-          "cost": 128,
+          "cost": 102,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -632,7 +632,7 @@
         {
           "id": "buoy",
           "title": "Bojen setzen",
-          "cost": 92,
+          "cost": 73,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -640,7 +640,7 @@
         {
           "id": "divebase",
           "title": "Tauchbasis verankern",
-          "cost": 100,
+          "cost": 79,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -648,7 +648,7 @@
         {
           "id": "floodlights",
           "title": "Unterwasserlampen aufstellen",
-          "cost": 108,
+          "cost": 85,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -656,7 +656,7 @@
         {
           "id": "hull",
           "title": "Rumpf sichern",
-          "cost": 116,
+          "cost": 91,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -664,7 +664,7 @@
         {
           "id": "cargo",
           "title": "Ladung bergen",
-          "cost": 124,
+          "cost": 97,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -672,7 +672,7 @@
         {
           "id": "cabin",
           "title": "Kapitänskajüte öffnen",
-          "cost": 132,
+          "cost": 103,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -701,7 +701,7 @@
         {
           "id": "divepath",
           "title": "Tauchpfad markieren",
-          "cost": 96,
+          "cost": 74,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -709,7 +709,7 @@
         {
           "id": "glassdome",
           "title": "Glaskuppel errichten",
-          "cost": 104,
+          "cost": 80,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -717,7 +717,7 @@
         {
           "id": "seagarden",
           "title": "Seegarten anlegen",
-          "cost": 112,
+          "cost": 86,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -725,7 +725,7 @@
         {
           "id": "otters",
           "title": "Otterstation bauen",
-          "cost": 120,
+          "cost": 92,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -733,7 +733,7 @@
         {
           "id": "cameras",
           "title": "Unterwasserkameras aufstellen",
-          "cost": 128,
+          "cost": 98,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -741,7 +741,7 @@
         {
           "id": "pillar",
           "title": "Messpfahl freilegen",
-          "cost": 136,
+          "cost": 104,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -770,7 +770,7 @@
         {
           "id": "icehut",
           "title": "Eishütte aufstellen",
-          "cost": 100,
+          "cost": 75,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -778,7 +778,7 @@
         {
           "id": "divehole",
           "title": "Tauchloch bohren",
-          "cost": 108,
+          "cost": 81,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -786,7 +786,7 @@
         {
           "id": "dogsled",
           "title": "Hundeschlitten bereitmachen",
-          "cost": 116,
+          "cost": 87,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -794,7 +794,7 @@
         {
           "id": "weather",
           "title": "Wetterstation bauen",
-          "cost": 124,
+          "cost": 93,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -802,7 +802,7 @@
         {
           "id": "icebreaker",
           "title": "Eisbrecher anlegen",
-          "cost": 132,
+          "cost": 99,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -810,7 +810,7 @@
         {
           "id": "depot",
           "title": "Eisdepot öffnen",
-          "cost": 140,
+          "cost": 105,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -839,7 +839,7 @@
         {
           "id": "jetty",
           "title": "Holzsteg bauen",
-          "cost": 104,
+          "cost": 76,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -847,7 +847,7 @@
         {
           "id": "campfire",
           "title": "Lagerfeuer am Strand",
-          "cost": 112,
+          "cost": 82,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -855,7 +855,7 @@
         {
           "id": "kayaks",
           "title": "Kajaks bereitlegen",
-          "cost": 120,
+          "cost": 88,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -863,7 +863,7 @@
         {
           "id": "glowlab",
           "title": "Leuchtlabor einrichten",
-          "cost": 128,
+          "cost": 94,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -871,7 +871,7 @@
         {
           "id": "nets",
           "title": "Schutznetze spannen",
-          "cost": 136,
+          "cost": 100,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -879,7 +879,7 @@
         {
           "id": "lamp",
           "title": "Helenes Lampe aufstellen",
-          "cost": 144,
+          "cost": 106,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -908,7 +908,7 @@
         {
           "id": "airpocket",
           "title": "Luftblase sichern",
-          "cost": 108,
+          "cost": 77,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -916,7 +916,7 @@
         {
           "id": "guideline",
           "title": "Führungsleine spannen",
-          "cost": 116,
+          "cost": 83,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -924,7 +924,7 @@
         {
           "id": "torches",
           "title": "Unterwasserfackeln setzen",
-          "cost": 124,
+          "cost": 89,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -932,7 +932,7 @@
         {
           "id": "minisub",
           "title": "Mini-U-Boot einsetzen",
-          "cost": 132,
+          "cost": 95,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -940,7 +940,7 @@
         {
           "id": "mural",
           "title": "Wandbilder kopieren",
-          "cost": 140,
+          "cost": 101,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -948,7 +948,7 @@
         {
           "id": "grottogate",
           "title": "Grottentor öffnen",
-          "cost": 148,
+          "cost": 107,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -977,7 +977,7 @@
         {
           "id": "vents",
           "title": "Heiße Quellen messen",
-          "cost": 112,
+          "cost": 78,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -985,7 +985,7 @@
         {
           "id": "shieldwall",
           "title": "Schutzschild bauen",
-          "cost": 120,
+          "cost": 84,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -993,7 +993,7 @@
         {
           "id": "deepdome",
           "title": "Tiefseekuppel verankern",
-          "cost": 128,
+          "cost": 90,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -1001,7 +1001,7 @@
         {
           "id": "cables",
           "title": "Stromkabel verlegen",
-          "cost": 136,
+          "cost": 96,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -1009,7 +1009,7 @@
         {
           "id": "sonar",
           "title": "Sonar aufbauen",
-          "cost": 144,
+          "cost": 102,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -1017,7 +1017,7 @@
         {
           "id": "cratergate",
           "title": "Kratertor erforschen",
-          "cost": 152,
+          "cost": 108,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -1046,7 +1046,7 @@
         {
           "id": "market",
           "title": "Marktplatz freiräumen",
-          "cost": 116,
+          "cost": 79,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -1054,7 +1054,7 @@
         {
           "id": "fountain2",
           "title": "Brunnen reinigen",
-          "cost": 124,
+          "cost": 85,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -1062,7 +1062,7 @@
         {
           "id": "columns",
           "title": "Säulen aufrichten",
-          "cost": 132,
+          "cost": 91,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -1070,7 +1070,7 @@
         {
           "id": "archive",
           "title": "Archiv betreten",
-          "cost": 140,
+          "cost": 97,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -1078,7 +1078,7 @@
         {
           "id": "statue2",
           "title": "Statue bergen",
-          "cost": 148,
+          "cost": 103,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -1086,7 +1086,7 @@
         {
           "id": "palace",
           "title": "Palast öffnen",
-          "cost": 156,
+          "cost": 109,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -1115,7 +1115,7 @@
         {
           "id": "deeplift",
           "title": "Tiefenaufzug bauen",
-          "cost": 120,
+          "cost": 80,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -1123,7 +1123,7 @@
         {
           "id": "beacons",
           "title": "Leuchtbojen setzen",
-          "cost": 128,
+          "cost": 86,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -1131,7 +1131,7 @@
         {
           "id": "pressure",
           "title": "Druckkammer einrichten",
-          "cost": 136,
+          "cost": 92,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -1139,7 +1139,7 @@
         {
           "id": "rover",
           "title": "Tiefseerover starten",
-          "cost": 144,
+          "cost": 98,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -1147,7 +1147,7 @@
         {
           "id": "relay",
           "title": "Funkrelais verankern",
-          "cost": 152,
+          "cost": 104,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -1155,7 +1155,7 @@
         {
           "id": "ledge",
           "title": "Felsvorsprung erreichen",
-          "cost": 160,
+          "cost": 110,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3
@@ -1184,7 +1184,7 @@
         {
           "id": "airlock",
           "title": "Andockschleuse öffnen",
-          "cost": 124,
+          "cost": 81,
           "x": 0.27,
           "y": 0.78,
           "w": 0.34
@@ -1192,7 +1192,7 @@
         {
           "id": "greenhouse",
           "title": "Gewächshaus reparieren",
-          "cost": 132,
+          "cost": 87,
           "x": 0.56,
           "y": 0.86,
           "w": 0.26
@@ -1200,7 +1200,7 @@
         {
           "id": "notebooks",
           "title": "Bibliothek ordnen",
-          "cost": 140,
+          "cost": 93,
           "x": 0.82,
           "y": 0.72,
           "w": 0.22
@@ -1208,7 +1208,7 @@
         {
           "id": "galley",
           "title": "Kombüse einrichten",
-          "cost": 148,
+          "cost": 99,
           "x": 0.62,
           "y": 0.62,
           "w": 0.34
@@ -1216,7 +1216,7 @@
         {
           "id": "panorama",
           "title": "Panoramafenster reinigen",
-          "cost": 156,
+          "cost": 105,
           "x": 0.2,
           "y": 0.94,
           "w": 0.3
@@ -1224,7 +1224,7 @@
         {
           "id": "reunion",
           "title": "Helene begrüßen",
-          "cost": 164,
+          "cost": 111,
           "x": 0.45,
           "y": 0.52,
           "w": 0.3

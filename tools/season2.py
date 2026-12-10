@@ -178,12 +178,12 @@ def main() -> None:
     for n, c in enumerate(CAMPS):
         if c['id'] in ids:
             continue
-        base = 88 + 4 * n
+        base = 72 + n
         tasks = []
         for i, (tid, title) in enumerate(c['tasks']):
             assert tid not in task_ids, tid
             x, y, w = POS[i]
-            tasks.append({'id': tid, 'title': title, 'cost': base + 8 * i, 'x': x, 'y': y, 'w': w})
+            tasks.append({'id': tid, 'title': title, 'cost': base + 6 * i, 'x': x, 'y': y, 'w': w})
         cid, ctitle, color, items = c['chain']
         d['regions'].append({'id': c['id'], 'title': c['title'], 'intro': c['intro'], 'outro': c['outro'], 'chains': CH + [cid], 'tasks': tasks, 'artifact': cid, 'museum': c['museum'], 'minApp': '0.20.0', 'season': 2})
         d['chains'].append({'id': cid, 'title': ctitle, 'color': color, 'items': [{'name': a, 'icon': b} for a, b in items]})
