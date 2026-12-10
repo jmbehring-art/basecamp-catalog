@@ -1150,5 +1150,62 @@
       ]
     }
   ],
-  "album": []
+  "album": [
+    {
+      "id": "team",
+      "title": "Das Team",
+      "unlock": 0,
+      "prize": {
+        "coins": 150,
+        "gems": 2
+      },
+      "stickers": [
+        {
+          "id": "team1",
+          "name": "Lena",
+          "rare": 1
+        },
+        {
+          "id": "team2",
+          "name": "Tom",
+          "rare": 1
+        },
+        {
+          "id": "team3",
+          "name": "Mira",
+          "rare": 1
+        },
+        {
+          "id": "team4",
+          "name": "Prof. Albrecht",
+          "rare": 2
+        },
+        {
+          "id": "team5",
+          "name": "Kurt das Kamel",
+          "rare": 2
+        },
+        {
+          "id": "team6",
+          "name": "Die Drohne",
+          "rare": 1
+        },
+        {
+          "id": "team7",
+          "name": "Toms Kochtopf",
+          "rare": 1
+        },
+        {
+          "id": "team8",
+          "name": "Viktor Krall",
+          "rare": 3
+        },
+        {
+          "id": "team9",
+          "name": "Team-Foto",
+          "rare": 3
+        }
+      ]
+    }
+  ]
 }
