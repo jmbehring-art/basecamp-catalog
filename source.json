@@ -2615,6 +2615,696 @@
       "museum": "Die Karte der Welt aus der Kartenwerkstatt. Sie zeigt jeden Ort, an dem das Team je war – und einen, an dem noch niemand war.",
       "minApp": "0.20.0",
       "season": 4
+    },
+    {
+      "id": "caravanserai",
+      "title": "Karawanserei",
+      "intro": "Ein alter Rasthof der Karawanen am Rand der Wüste. Hier beginnt die Straße zum unbekannten Ort auf der Karte.",
+      "outro": "Farid zeigt uns den Weg: Die erste Station ist eine Oase mit grünen Gärten.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_caravanserai"
+      ],
+      "tasks": [
+        {
+          "id": "courtyard",
+          "title": "Innenhof freiräumen",
+          "cost": 102,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "stable2",
+          "title": "Kamelstall einrichten",
+          "cost": 108,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "well2",
+          "title": "Brunnen säubern",
+          "cost": 114,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "guestrooms",
+          "title": "Gästezimmer herrichten",
+          "cost": 120,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "teagarden",
+          "title": "Teegarten anlegen",
+          "cost": 126,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "gatehouse",
+          "title": "Torhaus öffnen",
+          "cost": 132,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_caravanserai",
+      "museum": "Die goldene Karawane aus dem Torhaus. Fünf Kamele aus Gold, eines hinter dem anderen.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "oasis",
+      "title": "Oasenstadt",
+      "intro": "Mitten in der Wüste: Dattelpalmen, Gärten und Kanäle. Eine grüne Insel im Sand.",
+      "outro": "In der Oase wartet eine Nachricht: Der Weg führt über einen hohen Bergpass.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_oasis"
+      ],
+      "tasks": [
+        {
+          "id": "palmgarden",
+          "title": "Palmengarten pflegen",
+          "cost": 103,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "canals",
+          "title": "Wasserkanäle reinigen",
+          "cost": 109,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "datemarket",
+          "title": "Dattelmarkt aufbauen",
+          "cost": 115,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "dovetower",
+          "title": "Taubenturm reparieren",
+          "cost": 121,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "bathhouse",
+          "title": "Badehaus einrichten",
+          "cost": 127,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "oasisgate",
+          "title": "Stadttor öffnen",
+          "cost": 133,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_oasis",
+      "museum": "Die smaragdene Palme aus dem Stadttor der Oase. Ihre Blätter sind aus grünem Glas.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "mountainpass",
+      "title": "Bergpass",
+      "intro": "Ein schmaler Pass zwischen schneebedeckten Gipfeln. Hier oben weht der Wind eisig.",
+      "outro": "Hinter dem Pass liegt ein großer Markt, auf dem Seide gehandelt wird.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_mountainpass"
+      ],
+      "tasks": [
+        {
+          "id": "stonehut",
+          "title": "Steinhütte bauen",
+          "cost": 104,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "yakpath",
+          "title": "Pfad für Lasttiere sichern",
+          "cost": 110,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "cairns",
+          "title": "Steinmännchen aufstellen",
+          "cost": 116,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "shelter2",
+          "title": "Schutzunterstand errichten",
+          "cost": 122,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "lookout2",
+          "title": "Aussichtspunkt bauen",
+          "cost": 128,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "passgate",
+          "title": "Passtor öffnen",
+          "cost": 134,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_mountainpass",
+      "museum": "Die Krone der Gipfel vom Passtor. Ihre Zacken sehen aus wie die Berge ringsum.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "silkmarket",
+      "title": "Seidenmarkt",
+      "intro": "Ein riesiger Markt unter bunten Stoffbahnen. Seide, Gewürze und Geschichten aus aller Welt.",
+      "outro": "Ein Seidenhändler erkennt Farids Ring. Er zeigt uns den Weg zu einem See voller Schilf.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_silkmarket"
+      ],
+      "tasks": [
+        {
+          "id": "silkstall",
+          "title": "Seidenstand aufbauen",
+          "cost": 105,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "dyehouse",
+          "title": "Färberei einrichten",
+          "cost": 111,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "loom",
+          "title": "Webstuhl reparieren",
+          "cost": 117,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "storyteller",
+          "title": "Erzählerplatz bauen",
+          "cost": 123,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "fountain3",
+          "title": "Marktbrunnen säubern",
+          "cost": 129,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "merchanthall",
+          "title": "Händlerhalle öffnen",
+          "cost": 135,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_silkmarket",
+      "museum": "Der goldene Seidenspinner aus der Händlerhalle. Er ist so fein gearbeitet, dass seine Flügel durchscheinen.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "reedlake",
+      "title": "Schilfsee",
+      "intro": "Ein großer, stiller See mit Schilfinseln und Häusern aus Schilf. Vögel ziehen über das Wasser.",
+      "outro": "Am Ufer liegt eine Karte aus Schilf geflochten. Sie zeigt eine Wüste, die glitzert wie Glas.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_reedlake"
+      ],
+      "tasks": [
+        {
+          "id": "reedhouse",
+          "title": "Schilfhaus bauen",
+          "cost": 106,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "floatisle",
+          "title": "Schwimmende Insel flechten",
+          "cost": 112,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "reedboat",
+          "title": "Schilfboot bauen",
+          "cost": 118,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "birdwatch",
+          "title": "Vogelbeobachtungsturm errichten",
+          "cost": 124,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "fishnets",
+          "title": "Fischernetze knüpfen",
+          "cost": 130,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "reedshrine",
+          "title": "Schilfschrein öffnen",
+          "cost": 136,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_reedlake",
+      "museum": "Die Krone des Sees aus dem Schilfschrein. Sie ist aus goldenen Halmen geflochten.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "glassdesert",
+      "title": "Glaswüste",
+      "intro": "Eine Wüste, in der grüne Glasstücke im Sand liegen. Sie entstanden vor langer Zeit, als ein Stern vom Himmel fiel.",
+      "outro": "Unter dem Glas liegt eine Tafel: Hinter der Wüste wachsen Aprikosen in einem grünen Tal.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_glassdesert"
+      ],
+      "tasks": [
+        {
+          "id": "dunecamp",
+          "title": "Dünenlager aufbauen",
+          "cost": 107,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "glassfield",
+          "title": "Glasfeld kartieren",
+          "cost": 113,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "sunshade",
+          "title": "Sonnensegel spannen",
+          "cost": 119,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "solarstill",
+          "title": "Wassergewinnung bauen",
+          "cost": 125,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "meteorsite",
+          "title": "Einschlagstelle sichern",
+          "cost": 131,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "glasshall",
+          "title": "Gläsernen Saal freilegen",
+          "cost": 137,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_glassdesert",
+      "museum": "Der Stern aus Glas aus dem gläsernen Saal. Wenn die Sonne darauf scheint, malt er Regenbögen in den Sand.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "apricotvalley",
+      "title": "Aprikosental",
+      "intro": "Ein grünes Tal voller Aprikosenbäume, Bäche und lachender Kinder.",
+      "outro": "Im ältesten Baum hängt eine Glocke. Ihr Klang führt zu einer Hochebene mit Windmühlen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_apricotvalley"
+      ],
+      "tasks": [
+        {
+          "id": "orchard",
+          "title": "Obstgarten pflegen",
+          "cost": 108,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "drying",
+          "title": "Trockendächer bauen",
+          "cost": 114,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "mill3",
+          "title": "Wassermühle reparieren",
+          "cost": 120,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "school2",
+          "title": "Dorfschule einrichten",
+          "cost": 126,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "festival2",
+          "title": "Erntefest vorbereiten",
+          "cost": 132,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "oldtree",
+          "title": "Ältesten Baum ehren",
+          "cost": 138,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_apricotvalley",
+      "museum": "Die goldene Aprikose aus dem ältesten Baum des Tals. Man sagt, sie bringt jedem Reisenden Glück.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "windmills",
+      "title": "Windmühlenebene",
+      "intro": "Eine weite Hochebene mit uralten Windmühlen aus Lehm und Schilf. Sie drehen sich, seit es Menschen gibt.",
+      "outro": "Die größte Windmühle zeigt den Weg zu einer Stadt voller Pagoden.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_windmills"
+      ],
+      "tasks": [
+        {
+          "id": "millrepair",
+          "title": "Windmühle reparieren",
+          "cost": 109,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "granary",
+          "title": "Kornspeicher bauen",
+          "cost": 115,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "bakery",
+          "title": "Dorfbäckerei einrichten",
+          "cost": 121,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "kites",
+          "title": "Drachenwiese anlegen",
+          "cost": 127,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "windgauge",
+          "title": "Windmesser aufstellen",
+          "cost": 133,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "greatmill",
+          "title": "Größte Windmühle öffnen",
+          "cost": 139,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_windmills",
+      "museum": "Die goldene Windmühle aus der größten Mühle der Ebene. Ihre Flügel drehen sich beim kleinsten Hauch.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "pagodacity",
+      "title": "Pagodenstadt",
+      "intro": "Eine Stadt aus roten und goldenen Pagoden am Fluss. Hier endet die Straße der Karawanen fast.",
+      "outro": "Der Weise der Pagodenstadt öffnet das letzte Tor. Dahinter: die vergessene Bibliothek.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_pagodacity"
+      ],
+      "tasks": [
+        {
+          "id": "riverboat",
+          "title": "Flussboot anlegen",
+          "cost": 110,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "lanternstreet",
+          "title": "Laternenstraße schmücken",
+          "cost": 116,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "teahouse3",
+          "title": "Teehaus eröffnen",
+          "cost": 122,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "garden3",
+          "title": "Steingarten anlegen",
+          "cost": 128,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "bellower",
+          "title": "Glockenturm reparieren",
+          "cost": 134,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "greatpagoda",
+          "title": "Große Pagode öffnen",
+          "cost": 140,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_pagodacity",
+      "museum": "Die goldene Pagode aus dem Tempel der Stadt. In jedem ihrer neun Dächer hängt ein winziges Glöckchen.",
+      "minApp": "0.20.0",
+      "season": 5
+    },
+    {
+      "id": "library",
+      "title": "Die vergessene Bibliothek",
+      "intro": "Eine Bibliothek in den Bergen, in der Entdecker seit Jahrhunderten ihre Tagebücher aufbewahren.",
+      "outro": "Das Team stellt sein eigenes Tagebuch ins Regal. Und Lena übernimmt die Leitung der nächsten Expedition.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_library"
+      ],
+      "tasks": [
+        {
+          "id": "librarygate",
+          "title": "Bibliothekstor öffnen",
+          "cost": 111,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "readingroom",
+          "title": "Lesesaal einrichten",
+          "cost": 117,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "scriptorium",
+          "title": "Schreibstube herrichten",
+          "cost": 123,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "starladder",
+          "title": "Bibliotheksleitern reparieren",
+          "cost": 129,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "mapvault",
+          "title": "Kartengewölbe sichern",
+          "cost": 135,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "ourjournal",
+          "title": "Unser Tagebuch einstellen",
+          "cost": 141,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_library",
+      "museum": "Das Buch der Entdecker aus der vergessenen Bibliothek. Die letzten Seiten haben Lena, Tom, Mira und alle anderen geschrieben.",
+      "minApp": "0.20.0",
+      "season": 5
     }
   ],
   "story": {
@@ -5549,6 +6239,778 @@
         "who": "albrecht",
         "text": "Hier hängt unsere große Karte. Jedes Mal, wenn ich sie sehe, bin ich stolz auf euch alle."
       }
+    ],
+    "start:caravanserai": [
+      {
+        "who": "mira",
+        "text": "Der Ort am Rand der alten Karte. Hier beginnt eine Straße, die keiner kennt."
+      },
+      {
+        "who": "farid",
+        "text": "Ich kenne sie! Ich bin Farid. Meine Großmutter hat alle Karawanen dieser Straße gekannt."
+      }
+    ],
+    "courtyard": [
+      {
+        "who": "lena",
+        "text": "Der Innenhof ist freigeräumt. Hier haben früher hundert Kamele gerastet."
+      },
+      {
+        "who": "farid",
+        "text": "Und abends wurden Geschichten erzählt. Ich erzähle euch heute eine."
+      }
+    ],
+    "stable2": [
+      {
+        "who": "tom",
+        "text": "Der Kamelstall ist fertig. Die Kamele hier sind freundlich."
+      },
+      {
+        "who": "mira",
+        "text": "Kurt wäre neidisch."
+      }
+    ],
+    "well2": [
+      {
+        "who": "viktor",
+        "text": "Der Brunnen gibt wieder Wasser. Klar und kalt."
+      },
+      {
+        "who": "helene",
+        "text": "Ohne Wasser keine Karawane. So einfach ist das."
+      }
+    ],
+    "guestrooms": [
+      {
+        "who": "lena",
+        "text": "Die Gästezimmer sind hergerichtet. Mit Teppichen und Kissen."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko hat schon ein Kissen für sich erobert."
+      }
+    ],
+    "teagarden": [
+      {
+        "who": "farid",
+        "text": "Der Teegarten ist angelegt. Bei uns wird jeder Gast mit Tee begrüßt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und der Tee ist so süß, dass mir die Zähne klingen."
+      }
+    ],
+    "gatehouse": [
+      {
+        "who": "farid",
+        "text": "Im Torhaus hängt die Karte meiner Großmutter. Die Straße führt zu einer Bibliothek."
+      },
+      {
+        "who": "albrecht",
+        "text": "Eine Bibliothek am Ende der Welt? Dann müssen wir dorthin."
+      }
+    ],
+    "visit:caravanserai": [
+      {
+        "who": "farid",
+        "text": "Im Innenhof erzählen wir abends immer noch Geschichten. Kommt, setzt euch."
+      }
+    ],
+    "start:oasis": [
+      {
+        "who": "juri",
+        "text": "Von oben sieht die Oase aus wie ein grüner Fleck auf goldenem Papier."
+      },
+      {
+        "who": "farid",
+        "text": "Meine Großmutter ist hier geboren. Alle hier kennen ihren Namen."
+      }
+    ],
+    "palmgarden": [
+      {
+        "who": "mira",
+        "text": "Der Palmengarten wird gepflegt. Unter den Palmen wachsen Orangen und Granatäpfel."
+      },
+      {
+        "who": "helene",
+        "text": "Drei Stockwerke Garten. Ganz schön schlau."
+      }
+    ],
+    "canals": [
+      {
+        "who": "tom",
+        "text": "Die Kanäle sind gereinigt. Das Wasser fließt wieder in jeden Garten."
+      },
+      {
+        "who": "lena",
+        "text": "Ohne die Kanäle wäre hier nur Wüste."
+      }
+    ],
+    "datemarket": [
+      {
+        "who": "tom",
+        "text": "Der Dattelmarkt ist aufgebaut. Es gibt hundert Sorten Datteln!"
+      },
+      {
+        "who": "farid",
+        "text": "Und du willst alle probieren, Tom. Ich sehe es dir an."
+      }
+    ],
+    "dovetower": [
+      {
+        "who": "mira",
+        "text": "Der Taubenturm ist repariert. Die Tauben bringen hier noch Briefe."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko ist beleidigt. Er wollte auch Briefträger sein."
+      }
+    ],
+    "bathhouse": [
+      {
+        "who": "viktor",
+        "text": "Das Badehaus ist eingerichtet. Mit warmem Wasser und Kacheln."
+      },
+      {
+        "who": "juri",
+        "text": "Viktor findet immer das gemütlichste Plätzchen."
+      }
+    ],
+    "oasisgate": [
+      {
+        "who": "farid",
+        "text": "Am Stadttor wartet ein Brief für uns. Von meiner Großmutter, vor vielen Jahren geschrieben."
+      },
+      {
+        "who": "albrecht",
+        "text": "„Folgt der Straße über den Pass. Dort, wo der Schnee nie schmilzt.“"
+      }
+    ],
+    "visit:oasis": [
+      {
+        "who": "farid",
+        "text": "Jedes Mal, wenn ich hier bin, bekomme ich Datteln geschenkt. Die Leute kannten meine Großmutter."
+      }
+    ],
+    "start:mountainpass": [
+      {
+        "who": "lena",
+        "text": "Ein Pass auf über viertausend Metern. Langsam gehen, viel trinken."
+      },
+      {
+        "who": "tom",
+        "text": "Und dicke Socken. Diesmal habe ich daran gedacht!"
+      }
+    ],
+    "stonehut": [
+      {
+        "who": "viktor",
+        "text": "Die Steinhütte steht. Drinnen brennt ein Feuer."
+      },
+      {
+        "who": "helene",
+        "text": "Farids Großmutter hat hier übernachtet. Ihr Name steht in einen Balken geritzt."
+      }
+    ],
+    "yakpath": [
+      {
+        "who": "tom",
+        "text": "Der Pfad für die Lasttiere ist gesichert."
+      },
+      {
+        "who": "mira",
+        "text": "Die Yaks tragen alles. Und sie sind so geduldig."
+      }
+    ],
+    "cairns": [
+      {
+        "who": "farid",
+        "text": "Die Steinmännchen zeigen den Weg, wenn Nebel kommt."
+      },
+      {
+        "who": "lena",
+        "text": "Jeder Reisende legt einen Stein dazu. Wir auch."
+      }
+    ],
+    "shelter2": [
+      {
+        "who": "lena",
+        "text": "Der Unterstand schützt vor Schnee und Wind."
+      },
+      {
+        "who": "ama",
+        "text": "Ich bin eine Seefahrerin. Ich vermisse das Meer. Und die Wärme."
+      }
+    ],
+    "lookout2": [
+      {
+        "who": "juri",
+        "text": "Vom Aussichtspunkt sieht man auf beiden Seiten ins Tal!"
+      },
+      {
+        "who": "mira",
+        "text": "Und da oben auf dem Felsen – ein Schneeleopard!"
+      }
+    ],
+    "passgate": [
+      {
+        "who": "farid",
+        "text": "Das Passtor ist offen. Dahinter, im Tal, liegt der große Seidenmarkt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Meine Knie sind froh, dass es jetzt bergab geht."
+      }
+    ],
+    "visit:mountainpass": [
+      {
+        "who": "mira",
+        "text": "Der Schneeleopard sitzt manchmal noch auf seinem Felsen. Er beobachtet uns ganz ruhig."
+      }
+    ],
+    "start:silkmarket": [
+      {
+        "who": "farid",
+        "text": "Der große Seidenmarkt! Hier treffen sich Händler aus allen Himmelsrichtungen."
+      },
+      {
+        "who": "mira",
+        "text": "So viele Farben! Ich weiß gar nicht, wo ich hinschauen soll."
+      }
+    ],
+    "silkstall": [
+      {
+        "who": "lena",
+        "text": "Der Seidenstand ist aufgebaut. Die Stoffe glänzen im Licht."
+      },
+      {
+        "who": "ama",
+        "text": "Ich nehme ein Tuch für Kiko. Als Umhang."
+      }
+    ],
+    "dyehouse": [
+      {
+        "who": "mira",
+        "text": "In der Färberei wird Seide in großen Becken gefärbt."
+      },
+      {
+        "who": "tom",
+        "text": "Meine Hände sind jetzt blau. Für eine Woche, sagen sie."
+      }
+    ],
+    "loom": [
+      {
+        "who": "helene",
+        "text": "Der Webstuhl läuft wieder. Ein Muster aus tausend Fäden."
+      },
+      {
+        "who": "albrecht",
+        "text": "Wie unsere Reise. Viele Fäden, ein Bild."
+      }
+    ],
+    "storyteller": [
+      {
+        "who": "farid",
+        "text": "Am Erzählerplatz erzähle ich heute die Geschichte unserer Reise."
+      },
+      {
+        "who": "juri",
+        "text": "Mit mir als Held, hoffe ich."
+      },
+      {
+        "who": "farid",
+        "text": "Mit dir als Bruchpilot, Juri."
+      }
+    ],
+    "fountain3": [
+      {
+        "who": "tom",
+        "text": "Der Marktbrunnen sprudelt wieder."
+      },
+      {
+        "who": "viktor",
+        "text": "Die Kinder werfen Münzen hinein und wünschen sich etwas."
+      }
+    ],
+    "merchanthall": [
+      {
+        "who": "farid",
+        "text": "In der Händlerhalle erkennt ein alter Mann meinen Ring. Er gehörte meiner Großmutter."
+      },
+      {
+        "who": "helene",
+        "text": "Er sagt, die Bibliothek liegt hinter einem See voller Schilf. Und einer Wüste aus Glas."
+      }
+    ],
+    "visit:silkmarket": [
+      {
+        "who": "farid",
+        "text": "Am Erzählerplatz wollen die Kinder immer wieder die Geschichte vom Bruchpiloten Juri hören."
+      }
+    ],
+    "start:reedlake": [
+      {
+        "who": "ama",
+        "text": "Endlich wieder Wasser! Auch wenn es nur ein See ist."
+      },
+      {
+        "who": "mira",
+        "text": "Die Häuser hier sind ganz aus Schilf. Sogar die Inseln!"
+      }
+    ],
+    "reedhouse": [
+      {
+        "who": "lena",
+        "text": "Das Schilfhaus steht. Es riecht nach Sommer."
+      },
+      {
+        "who": "farid",
+        "text": "Und es ist kühl, auch wenn draußen die Sonne brennt."
+      }
+    ],
+    "floatisle": [
+      {
+        "who": "tom",
+        "text": "Die schwimmende Insel ist geflochten. Sie wackelt ein bisschen."
+      },
+      {
+        "who": "juri",
+        "text": "Ich lande nicht darauf. Ich lerne dazu."
+      }
+    ],
+    "reedboat": [
+      {
+        "who": "ama",
+        "text": "Das Schilfboot schwimmt! Es ist leichter als jedes Holzboot."
+      },
+      {
+        "who": "viktor",
+        "text": "Ama segelt es, als hätte sie nie etwas anderes getan."
+      }
+    ],
+    "birdwatch": [
+      {
+        "who": "mira",
+        "text": "Vom Turm sehe ich Pelikane, Reiher und Flamingos!"
+      },
+      {
+        "who": "helene",
+        "text": "Der See ist ein Rastplatz für Zugvögel. Seit Jahrtausenden."
+      }
+    ],
+    "fishnets": [
+      {
+        "who": "tom",
+        "text": "Die Fischernetze sind geknüpft. Heute gibt es Fisch vom Grill."
+      },
+      {
+        "who": "lena",
+        "text": "Tom, du bist unersetzlich."
+      }
+    ],
+    "reedshrine": [
+      {
+        "who": "farid",
+        "text": "Im Schilfschrein liegt eine Karte aus geflochtenem Schilf."
+      },
+      {
+        "who": "albrecht",
+        "text": "Sie zeigt eine Wüste, die glitzert. Eine Wüste aus Glas."
+      }
+    ],
+    "visit:reedlake": [
+      {
+        "who": "ama",
+        "text": "Das Schilfboot liegt immer noch am Ufer. Ich drehe jedes Mal eine Runde damit."
+      }
+    ],
+    "start:glassdesert": [
+      {
+        "who": "mira",
+        "text": "Grünes Glas im Sand, so weit man sieht!"
+      },
+      {
+        "who": "helene",
+        "text": "Vor sehr langer Zeit ist hier ein Stern eingeschlagen. Die Hitze hat den Sand zu Glas geschmolzen."
+      }
+    ],
+    "dunecamp": [
+      {
+        "who": "lena",
+        "text": "Das Dünenlager steht. Morgens und abends ist es kühl, mittags ruhen wir."
+      },
+      {
+        "who": "farid",
+        "text": "So haben es die Karawanen immer gemacht."
+      }
+    ],
+    "glassfield": [
+      {
+        "who": "mira",
+        "text": "Das Glasfeld ist kartiert. Jedes Stück hat eine andere Farbe."
+      },
+      {
+        "who": "tom",
+        "text": "Wir nehmen nichts mit. Nur Fotos."
+      }
+    ],
+    "sunshade": [
+      {
+        "who": "viktor",
+        "text": "Das Sonnensegel spendet Schatten."
+      },
+      {
+        "who": "juri",
+        "text": "Und mein Ballon auch. Er ist jetzt ein Sonnenschirm."
+      }
+    ],
+    "solarstill": [
+      {
+        "who": "tom",
+        "text": "Die Wassergewinnung läuft. Sie sammelt Wasser aus der Luft."
+      },
+      {
+        "who": "helene",
+        "text": "Ein paar Tropfen pro Nacht. Aber genug für die Pflanzen."
+      }
+    ],
+    "meteorsite": [
+      {
+        "who": "lena",
+        "text": "Die Einschlagstelle ist gesichert. Ein riesiger Krater, sanft wie eine Schüssel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und in der Mitte ein Stück vom Stern selbst. Schwarz und schwer."
+      }
+    ],
+    "glasshall": [
+      {
+        "who": "farid",
+        "text": "Unter dem Sand liegt ein Saal mit Wänden aus Glas!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Auf einer Tafel steht: „Hinter der Wüste wachsen Aprikosen.“ Ein grünes Tal."
+      }
+    ],
+    "visit:glassdesert": [
+      {
+        "who": "mira",
+        "text": "Wenn die Sonne tief steht, glitzert die ganze Wüste grün. Ich komme immer abends her."
+      }
+    ],
+    "start:apricotvalley": [
+      {
+        "who": "juri",
+        "text": "Nach der Wüste – ein grünes Tal! Ich lande freiwillig im Gras."
+      },
+      {
+        "who": "tom",
+        "text": "Und es riecht nach Aprikosen. Überall!"
+      }
+    ],
+    "orchard": [
+      {
+        "who": "mira",
+        "text": "Der Obstgarten ist gepflegt. Die Bäume hängen voller Früchte."
+      },
+      {
+        "who": "farid",
+        "text": "Die Bauern sagen, wir dürfen so viele essen, wie wir wollen."
+      }
+    ],
+    "drying": [
+      {
+        "who": "lena",
+        "text": "Auf den Dächern trocknen die Aprikosen in der Sonne."
+      },
+      {
+        "who": "helene",
+        "text": "Ganze Dächer in Orange. Wie Sonnenuntergang zum Anfassen."
+      }
+    ],
+    "mill3": [
+      {
+        "who": "tom",
+        "text": "Die Wassermühle läuft wieder. Sie mahlt Aprikosenkerne zu Öl."
+      },
+      {
+        "who": "viktor",
+        "text": "Und Tom backt damit Kuchen. Natürlich."
+      }
+    ],
+    "school2": [
+      {
+        "who": "lena",
+        "text": "Die Dorfschule ist eingerichtet. Die Kinder wollen alles über unsere Reise wissen."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko hat ihnen drei neue Wörter beigebracht. Keine guten."
+      }
+    ],
+    "festival2": [
+      {
+        "who": "farid",
+        "text": "Das Erntefest ist vorbereitet. Musik, Tanz und Aprikosenkuchen."
+      },
+      {
+        "who": "juri",
+        "text": "Ich tanze wieder. Diesmal mit Ama."
+      }
+    ],
+    "oldtree": [
+      {
+        "who": "albrecht",
+        "text": "Im ältesten Baum hängt eine kleine Glocke. Sie klingt im Wind."
+      },
+      {
+        "who": "farid",
+        "text": "Meine Großmutter hat davon erzählt. Ihr Klang zeigt den Weg zu den Windmühlen."
+      }
+    ],
+    "visit:apricotvalley": [
+      {
+        "who": "tom",
+        "text": "Die Bauern geben mir immer noch einen Korb Aprikosen mit. Ich backe dann für alle."
+      }
+    ],
+    "start:windmills": [
+      {
+        "who": "juri",
+        "text": "Windmühlen! Hunderte! Und alle drehen sich im selben Wind."
+      },
+      {
+        "who": "helene",
+        "text": "Manche sind über tausend Jahre alt. Die ältesten Maschinen der Welt."
+      }
+    ],
+    "millrepair": [
+      {
+        "who": "tom",
+        "text": "Die Windmühle ist repariert. Die Flügel aus Schilf drehen sich wieder."
+      },
+      {
+        "who": "viktor",
+        "text": "Tom hat geschwitzt, aber er hat es geschafft."
+      }
+    ],
+    "granary": [
+      {
+        "who": "lena",
+        "text": "Der Kornspeicher ist gebaut. Genug für das ganze Dorf im Winter."
+      },
+      {
+        "who": "farid",
+        "text": "Die Leute haben uns zum Dank Brot gebacken."
+      }
+    ],
+    "bakery": [
+      {
+        "who": "tom",
+        "text": "In der Dorfbäckerei backe ich Fladenbrot im Lehmofen."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das beste Brot meines Lebens. Sag es nicht weiter, Tom."
+      }
+    ],
+    "kites": [
+      {
+        "who": "mira",
+        "text": "Auf der Drachenwiese fliegen bunte Drachen!"
+      },
+      {
+        "who": "juri",
+        "text": "Mein Ballon und die Drachen fliegen zusammen. Wie eine Familie."
+      }
+    ],
+    "windgauge": [
+      {
+        "who": "helene",
+        "text": "Der Windmesser zeigt den stärksten Wind seit Wochen."
+      },
+      {
+        "who": "ama",
+        "text": "Ein guter Wind zum Segeln. Wenn hier nur ein Meer wäre."
+      }
+    ],
+    "greatmill": [
+      {
+        "who": "farid",
+        "text": "In der größten Mühle hängt eine Karte aus Holz."
+      },
+      {
+        "who": "albrecht",
+        "text": "Sie zeigt eine Stadt voller Pagoden. Die letzte Station vor der Bibliothek."
+      }
+    ],
+    "visit:windmills": [
+      {
+        "who": "juri",
+        "text": "Wenn ich hier mit dem Ballon lande, drehen sich alle Windmühlen zu mir. Ich bilde mir das ein, aber es ist schön."
+      }
+    ],
+    "start:pagodacity": [
+      {
+        "who": "farid",
+        "text": "Die Pagodenstadt! Meine Großmutter ist bis hierher gekommen. Weiter nicht."
+      },
+      {
+        "who": "lena",
+        "text": "Dann gehen wir für sie den letzten Schritt."
+      }
+    ],
+    "riverboat": [
+      {
+        "who": "ama",
+        "text": "Das Flussboot liegt am Steg. Ich bin wieder auf dem Wasser!"
+      },
+      {
+        "who": "mira",
+        "text": "Ama strahlt wie ein Kind."
+      }
+    ],
+    "lanternstreet": [
+      {
+        "who": "mira",
+        "text": "Die Laternenstraße leuchtet rot und golden."
+      },
+      {
+        "who": "juri",
+        "text": "Von oben sieht es aus wie ein Fluss aus Licht."
+      }
+    ],
+    "teahouse3": [
+      {
+        "who": "helene",
+        "text": "Im Teehaus wird Tee wie ein Kunstwerk zubereitet."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich trinke heute langsam. Ganz langsam."
+      }
+    ],
+    "garden3": [
+      {
+        "who": "lena",
+        "text": "Der Steingarten ist angelegt. Jeder Stein hat seinen Platz."
+      },
+      {
+        "who": "viktor",
+        "text": "Ich habe einen Stein falsch hingelegt. Der Gärtner hat ihn wortlos zurückgelegt."
+      }
+    ],
+    "bellower": [
+      {
+        "who": "tom",
+        "text": "Der Glockenturm läutet wieder. Man hört ihn in der ganzen Stadt."
+      },
+      {
+        "who": "farid",
+        "text": "Ein alter Weiser hat uns gerufen. Er wartet in der großen Pagode."
+      }
+    ],
+    "greatpagoda": [
+      {
+        "who": "farid",
+        "text": "Der Weise kannte meine Großmutter. Er gibt mir ihren Schlüssel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Der Schlüssel zur vergessenen Bibliothek. Das Ende der Straße."
+      }
+    ],
+    "visit:pagodacity": [
+      {
+        "who": "farid",
+        "text": "Der alte Weise lädt mich jedes Mal zum Tee ein. Er erzählt mir von meiner Großmutter."
+      }
+    ],
+    "start:library": [
+      {
+        "who": "farid",
+        "text": "Mit dem Schlüssel meiner Großmutter öffnet sich das Tor."
+      },
+      {
+        "who": "albrecht",
+        "text": "Die vergessene Bibliothek. Hier liegt alles, was Entdecker je aufgeschrieben haben."
+      }
+    ],
+    "librarygate": [
+      {
+        "who": "lena",
+        "text": "Das Bibliothekstor ist offen. Drinnen riecht es nach Papier und Holz."
+      },
+      {
+        "who": "mira",
+        "text": "Regale bis unter die Decke. Tausende Tagebücher!"
+      }
+    ],
+    "readingroom": [
+      {
+        "who": "helene",
+        "text": "Der Lesesaal ist eingerichtet. Ich habe ein Tagebuch aus meiner Jugend gefunden – mein eigenes!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Du hast es hierher geschickt, bevor du verschwunden bist?"
+      },
+      {
+        "who": "helene",
+        "text": "Ich wusste, dass du es eines Tages findest."
+      }
+    ],
+    "scriptorium": [
+      {
+        "who": "tom",
+        "text": "Die Schreibstube ist hergerichtet. Mit Tinte und Federn."
+      },
+      {
+        "who": "viktor",
+        "text": "Ich schreibe meine Geschichte auf. Die ehrliche Version."
+      }
+    ],
+    "starladder": [
+      {
+        "who": "juri",
+        "text": "Die Leitern sind repariert. Ich klettere bis ganz nach oben."
+      },
+      {
+        "who": "lena",
+        "text": "Ganz vorsichtig, Juri. Das ist kein Ballon."
+      }
+    ],
+    "mapvault": [
+      {
+        "who": "ama",
+        "text": "Im Kartengewölbe liegen die Karten der Seefahrer. Auch die von meinem Großvater!"
+      },
+      {
+        "who": "farid",
+        "text": "Und die Briefe meiner Großmutter. Alle Wege führen hierher."
+      }
+    ],
+    "ourjournal": [
+      {
+        "who": "albrecht",
+        "text": "Wir stellen unser Tagebuch ins Regal. Von der ersten Scherbe im Regenwald bis heute."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und ich habe eine Bitte, Lena. Die nächste Expedition leitest du."
+      },
+      {
+        "who": "lena",
+        "text": "Dann packen wir. Irgendwo da draußen wartet schon der nächste unbekannte Ort."
+      }
+    ],
+    "visit:library": [
+      {
+        "who": "albrecht",
+        "text": "Unser Tagebuch steht im Regal neben denen der großen Entdecker. Ich lese manchmal darin."
+      }
     ]
   },
   "events": [
@@ -7437,6 +8899,396 @@
           "icon": "🗺️"
         }
       ]
+    },
+    {
+      "id": "art_caravanserai",
+      "title": "Karawanenfunde",
+      "color": "#c48a4a",
+      "items": [
+        {
+          "name": "Kamelglocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Lederbeutel",
+          "icon": "👝"
+        },
+        {
+          "name": "Messinglampe",
+          "icon": "🪔"
+        },
+        {
+          "name": "Teeglas",
+          "icon": "🍵"
+        },
+        {
+          "name": "Gewebter Teppich",
+          "icon": "🧶"
+        },
+        {
+          "name": "Silberdose",
+          "icon": "🥫"
+        },
+        {
+          "name": "Reisetagebuch",
+          "icon": "📔"
+        },
+        {
+          "name": "Goldene Karawane",
+          "icon": "🐫"
+        }
+      ]
+    },
+    {
+      "id": "art_oasis",
+      "title": "Oasenfunde",
+      "color": "#7fa65a",
+      "items": [
+        {
+          "name": "Dattelkern",
+          "icon": "🟤"
+        },
+        {
+          "name": "Wasserkrug",
+          "icon": "🏺"
+        },
+        {
+          "name": "Palmblattkorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Brieftaube aus Ton",
+          "icon": "🕊️"
+        },
+        {
+          "name": "Bronzeschlüssel",
+          "icon": "🗝️"
+        },
+        {
+          "name": "Gartenkacheln",
+          "icon": "🟦"
+        },
+        {
+          "name": "Kristallkaraffe",
+          "icon": "🫗"
+        },
+        {
+          "name": "Smaragdene Palme",
+          "icon": "🌴"
+        }
+      ]
+    },
+    {
+      "id": "art_mountainpass",
+      "title": "Passfunde",
+      "color": "#9aa7b5",
+      "items": [
+        {
+          "name": "Bergkristall",
+          "icon": "💎"
+        },
+        {
+          "name": "Eisenhaken",
+          "icon": "🪝"
+        },
+        {
+          "name": "Wollmütze",
+          "icon": "🧢"
+        },
+        {
+          "name": "Steinmännchen",
+          "icon": "🪨"
+        },
+        {
+          "name": "Bergkompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Silberne Gebetsfahne",
+          "icon": "🎏"
+        },
+        {
+          "name": "Schneeleoparden-Figur",
+          "icon": "🐆"
+        },
+        {
+          "name": "Krone der Gipfel",
+          "icon": "🏔️"
+        }
+      ]
+    },
+    {
+      "id": "art_silkmarket",
+      "title": "Marktfunde",
+      "color": "#c45a8a",
+      "items": [
+        {
+          "name": "Seidenfaden",
+          "icon": "🧵"
+        },
+        {
+          "name": "Fingerhut",
+          "icon": "🪡"
+        },
+        {
+          "name": "Färbeschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Seidenrolle",
+          "icon": "🧣"
+        },
+        {
+          "name": "Bronzewaage",
+          "icon": "⚖️"
+        },
+        {
+          "name": "Seidenfächer",
+          "icon": "🪭"
+        },
+        {
+          "name": "Brokattuch",
+          "icon": "🎀"
+        },
+        {
+          "name": "Goldener Seidenspinner",
+          "icon": "🦋"
+        }
+      ]
+    },
+    {
+      "id": "art_reedlake",
+      "title": "Seefunde",
+      "color": "#8fb38a",
+      "items": [
+        {
+          "name": "Schilfhalm",
+          "icon": "🌾"
+        },
+        {
+          "name": "Geflochtener Ring",
+          "icon": "⭕"
+        },
+        {
+          "name": "Netzschwimmer",
+          "icon": "🛟"
+        },
+        {
+          "name": "Schilfboot-Modell",
+          "icon": "🛶"
+        },
+        {
+          "name": "Reiherfeder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Fischfigur aus Jade",
+          "icon": "🐟"
+        },
+        {
+          "name": "Silberner Reiher",
+          "icon": "🦩"
+        },
+        {
+          "name": "Krone des Sees",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_glassdesert",
+      "title": "Glasfunde",
+      "color": "#a8d08d",
+      "items": [
+        {
+          "name": "Glassplitter",
+          "icon": "🟢"
+        },
+        {
+          "name": "Sandglas",
+          "icon": "⏳"
+        },
+        {
+          "name": "Glasperle",
+          "icon": "🔵"
+        },
+        {
+          "name": "Meteoritenstück",
+          "icon": "☄️"
+        },
+        {
+          "name": "Glasskarabäus",
+          "icon": "🪲"
+        },
+        {
+          "name": "Glasprisma",
+          "icon": "🔺"
+        },
+        {
+          "name": "Glaslaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Stern aus Glas",
+          "icon": "🌟"
+        }
+      ]
+    },
+    {
+      "id": "art_apricotvalley",
+      "title": "Talfunde",
+      "color": "#f0a35e",
+      "items": [
+        {
+          "name": "Aprikosenkern",
+          "icon": "🟠"
+        },
+        {
+          "name": "Holzlöffel",
+          "icon": "🥄"
+        },
+        {
+          "name": "Erntekorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Tonkrug mit Honig",
+          "icon": "🍯"
+        },
+        {
+          "name": "Geschnitzter Vogel",
+          "icon": "🐦"
+        },
+        {
+          "name": "Bronzeglocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Silberner Zweig",
+          "icon": "🌿"
+        },
+        {
+          "name": "Goldene Aprikose",
+          "icon": "🍑"
+        }
+      ]
+    },
+    {
+      "id": "art_windmills",
+      "title": "Mühlenfunde",
+      "color": "#c8a978",
+      "items": [
+        {
+          "name": "Getreidekorn",
+          "icon": "🌾"
+        },
+        {
+          "name": "Mahlstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Mehlsack",
+          "icon": "🛍️"
+        },
+        {
+          "name": "Holzzahnrad",
+          "icon": "⚙️"
+        },
+        {
+          "name": "Papierdrachen",
+          "icon": "🪁"
+        },
+        {
+          "name": "Windmühlenmodell",
+          "icon": "🌬️"
+        },
+        {
+          "name": "Bronzerad",
+          "icon": "🛞"
+        },
+        {
+          "name": "Goldene Windmühle",
+          "icon": "✨"
+        }
+      ]
+    },
+    {
+      "id": "art_pagodacity",
+      "title": "Pagodenfunde",
+      "color": "#c94f4f",
+      "items": [
+        {
+          "name": "Rote Laterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Teeschale",
+          "icon": "🍵"
+        },
+        {
+          "name": "Jadeanhänger",
+          "icon": "🟢"
+        },
+        {
+          "name": "Papierschirm",
+          "icon": "⛱️"
+        },
+        {
+          "name": "Lackdose",
+          "icon": "🥫"
+        },
+        {
+          "name": "Porzellanvase",
+          "icon": "🏺"
+        },
+        {
+          "name": "Bronzedrache",
+          "icon": "🐉"
+        },
+        {
+          "name": "Goldene Pagode",
+          "icon": "🛕"
+        }
+      ]
+    },
+    {
+      "id": "art_library",
+      "title": "Bibliotheksfunde",
+      "color": "#7a5c3e",
+      "items": [
+        {
+          "name": "Lesezeichen",
+          "icon": "🔖"
+        },
+        {
+          "name": "Tintenfeder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Lupe",
+          "icon": "🔍"
+        },
+        {
+          "name": "Kerzenhalter",
+          "icon": "🕯️"
+        },
+        {
+          "name": "Altes Tagebuch",
+          "icon": "📔"
+        },
+        {
+          "name": "Messingschloss",
+          "icon": "🔒"
+        },
+        {
+          "name": "Goldener Globus",
+          "icon": "🌐"
+        },
+        {
+          "name": "Buch der Entdecker",
+          "icon": "📖"
+        }
+      ]
     }
   ],
   "album": [
@@ -7669,6 +9521,7 @@
     "viktor": "Viktor",
     "helene": "Helene",
     "juri": "Juri",
-    "ama": "Kapitänin Ama"
+    "ama": "Kapitänin Ama",
+    "farid": "Farid"
   }
 }
