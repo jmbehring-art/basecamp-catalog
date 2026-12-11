@@ -332,7 +332,8 @@
       ],
       "minApp": "0.14.0",
       "artifact": "art_coral",
-      "museum": "Die Perlenkrone aus dem versunkenen Riff. Taucher hatten jahrhundertelang nach ihr gesucht."
+      "museum": "Die Perlenkrone aus dem versunkenen Riff. Taucher hatten jahrhundertelang nach ihr gesucht.",
+      "art": 2
     },
     {
       "id": "volcano",
