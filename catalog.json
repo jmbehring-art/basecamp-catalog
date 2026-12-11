@@ -273,6 +273,45 @@
           "icon": "🏆"
         }
       ]
+    },
+    {
+      "id": "art_summit",
+      "title": "Klosterfunde",
+      "color": "#8c6bd1",
+      "items": [
+        {
+          "name": "Gebetsperle",
+          "icon": "📿"
+        },
+        {
+          "name": "Butterlampe",
+          "icon": "🪔"
+        },
+        {
+          "name": "Klangschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Schriftrolle",
+          "icon": "📜"
+        },
+        {
+          "name": "Gebetsmühle",
+          "icon": "☸️"
+        },
+        {
+          "name": "Sternkarte",
+          "icon": "🗺️"
+        },
+        {
+          "name": "Goldene Glocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Sternenastrolabium",
+          "icon": "✨"
+        }
+      ]
     }
   ],
   "regions": [
@@ -751,6 +790,74 @@
       ],
       "artifact": "art_canyon",
       "museum": "Der Sandsteinkelch aus dem Schatzhaus der Felsenstadt. Jede Rille darin ist von Hand gemeißelt.",
+      "minApp": "0.14.0"
+    },
+    {
+      "id": "summit",
+      "title": "Bergkloster",
+      "intro": "Ein Kloster über den Wolken, Gebetsfahnen im Wind – und ganz oben eine alte Sternwarte.",
+      "outro": "Die Sternwarte leuchtet wieder! Die Sterne zeigen den Weg zu neuen Abenteuern.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_summit"
+      ],
+      "tasks": [
+        {
+          "id": "flags",
+          "title": "Gebetsfahnen spannen",
+          "cost": 84,
+          "x": 0.3,
+          "y": 0.72,
+          "w": 0.34
+        },
+        {
+          "id": "yaks",
+          "title": "Yakstall einrichten",
+          "cost": 92,
+          "x": 0.24,
+          "y": 0.92,
+          "w": 0.34
+        },
+        {
+          "id": "tea",
+          "title": "Teehaus aufbauen",
+          "cost": 100,
+          "x": 0.62,
+          "y": 0.86,
+          "w": 0.3
+        },
+        {
+          "id": "gondola",
+          "title": "Lastenseilbahn bauen",
+          "cost": 108,
+          "x": 0.8,
+          "y": 0.66,
+          "w": 0.3
+        },
+        {
+          "id": "library",
+          "title": "Bibliothek restaurieren",
+          "cost": 116,
+          "x": 0.52,
+          "y": 0.6,
+          "w": 0.3
+        },
+        {
+          "id": "observatory",
+          "title": "Sternwarte öffnen",
+          "cost": 124,
+          "x": 0.465,
+          "y": 0.18,
+          "w": 0.11
+        }
+      ],
+      "artifact": "art_summit",
+      "museum": "Das Sternenastrolabium aus der Klostersternwarte. Mit ihm fanden die Mönche jeden Stern am Himmel.",
       "minApp": "0.14.0"
     }
   ],
@@ -1253,6 +1360,80 @@
         "text": "Darin liegt die letzte Karte: ein Kloster über den Wolken. Aber warum ist sie halb verbrannt?"
       }
     ],
+    "start:summit": [
+      {
+        "who": "albrecht",
+        "text": "Das Kloster hat eine alte Sternwarte. Dort endet die Spur, die im Regenwald begann."
+      },
+      {
+        "who": "tom",
+        "text": "Wie viele Treppenstufen sind das bitte?"
+      }
+    ],
+    "flags": [
+      {
+        "who": "mira",
+        "text": "Die Gebetsfahnen flattern im Wind."
+      },
+      {
+        "who": "lena",
+        "text": "Die Mönche sagen, gestern war jemand mit verbrannten Handschuhen hier."
+      }
+    ],
+    "yaks": [
+      {
+        "who": "tom",
+        "text": "Der Yakstall ist fertig. Die Yaks tragen jetzt unser Gepäck."
+      },
+      {
+        "who": "mira",
+        "text": "Und sie sind viel freundlicher als Kurt."
+      }
+    ],
+    "tea": [
+      {
+        "who": "lena",
+        "text": "Im Teehaus gibt es Buttertee. Er wärmt von innen."
+      },
+      {
+        "who": "tom",
+        "text": "Er schmeckt … interessant. Ich nehme noch einen."
+      }
+    ],
+    "gondola": [
+      {
+        "who": "tom",
+        "text": "Die Lastenseilbahn läuft. Keine Treppen mehr für die schweren Kisten!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Viktor meint, der Anführer der Geier ist uns gefolgt."
+      }
+    ],
+    "library": [
+      {
+        "who": "mira",
+        "text": "In der Bibliothek liegen alte Sternkarten. Eine Seite ist herausgerissen."
+      },
+      {
+        "who": "lena",
+        "text": "Die Geier wollen die Sternwarte zuerst erreichen."
+      }
+    ],
+    "observatory": [
+      {
+        "who": "albrecht",
+        "text": "Die Sternwarte ist offen! Und die Mönche haben die Geier höflich, aber bestimmt den Berg hinunter begleitet."
+      },
+      {
+        "who": "mira",
+        "text": "Durchs Fernrohr sieht man die Sterne, die auf all unseren Funden abgebildet sind."
+      },
+      {
+        "who": "lena",
+        "text": "Viktor hat die herausgerissene Seite gefunden. Sie zeigt einen Ort tief unter dem Meer. Ich glaube, unsere Reise fängt gerade erst an."
+      }
+    ],
     "visit:glacier": [
       {
         "who": "tom",
@@ -1293,6 +1474,12 @@
       {
         "who": "tom",
         "text": "Kurt das Kamel ist auch noch da. Er mag mich immer noch nicht."
+      }
+    ],
+    "visit:summit": [
+      {
+        "who": "lena",
+        "text": "Von der Sternwarte aus sieht man jeden Ort, an dem wir je waren. Was für eine Reise."
       }
     ]
   },
