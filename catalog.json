@@ -257,9 +257,9 @@
           "id": "icecave",
           "title": "Eishöhle freilegen",
           "cost": 68,
-          "x": 0.38,
-          "y": 0.5,
-          "w": 0.28
+          "x": 0.5,
+          "y": 0.42,
+          "w": 0.3
         }
       ],
       "minApp": "0.14.0",
