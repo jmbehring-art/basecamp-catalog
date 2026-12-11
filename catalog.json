@@ -468,6 +468,45 @@
           "icon": "✨"
         }
       ]
+    },
+    {
+      "id": "art_glowbay",
+      "title": "Leuchtfunde",
+      "color": "#4fd1c5",
+      "items": [
+        {
+          "name": "Leuchtalge",
+          "icon": "💧"
+        },
+        {
+          "name": "Glühschnecke",
+          "icon": "🐌"
+        },
+        {
+          "name": "Leuchtqualle",
+          "icon": "🪼"
+        },
+        {
+          "name": "Mondmuschel",
+          "icon": "🌙"
+        },
+        {
+          "name": "Lichtperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Glaslaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Sternenfisch aus Glas",
+          "icon": "🐠"
+        },
+        {
+          "name": "Krone der Lichter",
+          "icon": "💫"
+        }
+      ]
     }
   ],
   "regions": [
@@ -1289,6 +1328,75 @@
       ],
       "artifact": "art_icesea",
       "museum": "Die Polarsternkrone aus dem Eisdepot. Sie leuchtet in der Nacht wie das Nordlicht.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "glowbay",
+      "title": "Bucht der Lichter",
+      "intro": "In dieser Bucht leuchtet das Meer nachts blau. Helenes Lampe flackert, sobald wir ankommen.",
+      "outro": "Die Lampe zeigt den Weg in eine Grotte unter den Klippen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_glowbay"
+      ],
+      "tasks": [
+        {
+          "id": "jetty",
+          "title": "Holzsteg bauen",
+          "cost": 76,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "campfire",
+          "title": "Lagerfeuer am Strand",
+          "cost": 82,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "kayaks",
+          "title": "Kajaks bereitlegen",
+          "cost": 88,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "glowlab",
+          "title": "Leuchtlabor einrichten",
+          "cost": 94,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "nets",
+          "title": "Schutznetze spannen",
+          "cost": 100,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "lamp",
+          "title": "Helenes Lampe aufstellen",
+          "cost": 106,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_glowbay",
+      "museum": "Die Krone der Lichter. In der Dunkelheit leuchtet sie so blau wie die Bucht.",
       "minApp": "0.20.0",
       "season": 2
     }
@@ -2220,6 +2328,82 @@
       {
         "who": "tom",
         "text": "Kompass der Schlittenhund wedelt immer noch, wenn er mich sieht. Wenigstens einer."
+      }
+    ],
+    "start:glowbay": [
+      {
+        "who": "mira",
+        "text": "Das Meer leuchtet! Jede Welle glitzert blau."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helene hat davon erzählt, als wir Kinder waren. Ich habe ihr nie geglaubt."
+      }
+    ],
+    "jetty": [
+      {
+        "who": "tom",
+        "text": "Der Holzsteg steht. Nachts leuchtet das Wasser unter jedem Schritt."
+      },
+      {
+        "who": "mira",
+        "text": "Ich gehe nie wieder schlafen."
+      }
+    ],
+    "campfire": [
+      {
+        "who": "lena",
+        "text": "Das Lagerfeuer brennt. Zeit für Geschichten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Dann erzähle ich euch von Helene. Sie ist meine große Schwester. Vor dreißig Jahren ist sie nicht zurückgekommen."
+      }
+    ],
+    "kayaks": [
+      {
+        "who": "viktor",
+        "text": "Die Kajaks liegen bereit. Ich paddle mit Tom."
+      },
+      {
+        "who": "tom",
+        "text": "Diesmal paddelst du, Viktor."
+      }
+    ],
+    "glowlab": [
+      {
+        "who": "mira",
+        "text": "Im Leuchtlabor untersuche ich die leuchtenden Algen. Sie sind wunderschön."
+      },
+      {
+        "who": "lena",
+        "text": "Und harmlos, hoffe ich."
+      }
+    ],
+    "nets": [
+      {
+        "who": "lena",
+        "text": "Die Schutznetze hängen. Die Geier kommen nicht unbemerkt in die Bucht."
+      },
+      {
+        "who": "tom",
+        "text": "Ein Netz hat schon etwas gefangen: eine Mütze mit einem Geier darauf."
+      }
+    ],
+    "lamp": [
+      {
+        "who": "albrecht",
+        "text": "Helenes Lampe leuchtet! Ihr Licht zeigt auf die Klippen."
+      },
+      {
+        "who": "mira",
+        "text": "Unter den Klippen ist eine Öffnung. Eine Grotte – unter Wasser."
+      }
+    ],
+    "visit:glowbay": [
+      {
+        "who": "albrecht",
+        "text": "Hier am Feuer habe ich euch zum ersten Mal von Helene erzählt. Die Bucht leuchtet immer noch für sie."
       }
     ]
   },
