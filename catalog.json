@@ -514,9 +514,9 @@
           "id": "truck",
           "title": "Geländelaster beladen",
           "cost": 84,
-          "x": 0.82,
-          "y": 0.87,
-          "w": 0.3
+          "x": 0.6,
+          "y": 0.5,
+          "w": 0.24
         },
         {
           "id": "baobab",
