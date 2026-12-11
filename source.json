@@ -4591,13 +4591,25 @@
     "visit:cave": [
       {
         "who": "albrecht",
-        "text": "Hier unten haben wir Viktor gefunden. Manchmal führt eine Rettung zu einer Freundschaft."
+        "text": "Hier unten haben wir Viktor gefunden. Ohne uns wäre er nie wieder herausgekommen.",
+        "before": "treasury"
+      },
+      {
+        "who": "albrecht",
+        "text": "Hier unten haben wir Viktor gefunden. Manchmal führt eine Rettung zu einer Freundschaft.",
+        "after": "treasury"
       }
     ],
     "visit:savanna": [
       {
         "who": "mira",
-        "text": "Die Elefanten kommen immer noch an die Wasserstelle. Und Viktor schläft hier immer noch am liebsten draußen."
+        "text": "Die Elefanten kommen immer noch an die Wasserstelle. Nachts hört man hier die Löwen bis ins Zelt.",
+        "before": "bridge2"
+      },
+      {
+        "who": "mira",
+        "text": "Die Elefanten kommen immer noch an die Wasserstelle. Und Viktor schläft hier immer noch am liebsten draußen.",
+        "after": "bridge2"
       }
     ],
     "visit:mangrove": [
