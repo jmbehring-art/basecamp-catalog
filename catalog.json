@@ -438,7 +438,7 @@
           "title": "Seilwinde montieren",
           "cost": 68,
           "x": 0.82,
-          "y": 0.66,
+          "y": 0.74,
           "w": 0.22
         },
         {
@@ -453,7 +453,7 @@
           "id": "stairs",
           "title": "Steinstufen sichern",
           "cost": 84,
-          "x": 0.56,
+          "x": 0.64,
           "y": 0.62,
           "w": 0.3
         },
