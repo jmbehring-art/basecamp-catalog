@@ -45,7 +45,12 @@ Neue Figur ist Farid, ein Geschichtenerzähler. Seine Großmutter kannte jede Ka
 Am Ende stellt das Team sein eigenes Tagebuch ins Regal, und Albrecht übergibt die Leitung an Lena.
 Camps: Karawanserei, Oasenstadt, Bergpass, Seidenmarkt, Schilfsee, Glaswüste, Aprikosental, Windmühlenebene, Pagodenstadt, Die vergessene Bibliothek.
 
-## Bilder bis Ende Season 5
+## Season 6 – Der große Strom (fertig geschrieben)
+Lenas erste Expedition als Leiterin: mit dem Flussboot von der Quelle bis zur Mündung. Neue Figur ist Bo, eine junge Flusslotsin.
+Am Ende wird an der Mündung das Basecamp-Museum mit allen Funden aus sechs Seasons eröffnet. Eine Flaschenpost lässt Platz für weitere Abenteuer.
+Camps: Quellsee, Stromschnellen, Schlucht der Gärten, Bucht der Flussdelfine, Schwimmender Markt, Seerosensumpf, Wasserfall der Echos, Stadt der Brücken, Teegärten am Fluss, Die Mündung.
+
+## Bilder bis Ende Season 6
 | Season | Camps | Bilder | Stand |
 |---|---|---|---|
 | 1 | 10 | 40 | fertig |
@@ -53,7 +58,8 @@ Camps: Karawanserei, Oasenstadt, Bergpass, Seidenmarkt, Schilfsee, Glaswüste, A
 | 3 | 10 | 40 + 1 Porträt | 41 offen |
 | 4 | 10 | 40 + 1 Porträt | 41 offen |
 | 5 | 10 | 40 + 1 Porträt | 41 offen |
-| Summe | 50 | 205 | 125 offen |
+| 6 | 10 | 40 + 1 Porträt | 41 offen |
+| Summe | 60 | 246 | 166 offen |
 
 ## Kosten
 Season 1 steigt als Einstieg von 172 auf 624 Sterne pro Camp. Ab Season 2 bleibt es fast flach: etwa 520 bis 580 Sterne pro Camp, das sind rund 5 bis 6 Tage. Jede neue Season beginnt auf diesem Niveau und steigt nur um wenige Sterne.

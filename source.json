@@ -3305,6 +3305,696 @@
       "museum": "Das Buch der Entdecker aus der vergessenen Bibliothek. Die letzten Seiten haben Lena, Tom, Mira und alle anderen geschrieben.",
       "minApp": "0.20.0",
       "season": 5
+    },
+    {
+      "id": "sourcelake",
+      "title": "Quellsee",
+      "intro": "Ein klarer Bergsee, aus dem ein kleiner Bach fließt. Hier beginnt der große Strom – und Lenas erste Expedition als Leiterin.",
+      "outro": "Das Flussboot ist fertig. Bo, die Flusslotsin, zeigt den Weg flussabwärts.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_sourcelake"
+      ],
+      "tasks": [
+        {
+          "id": "lakehut",
+          "title": "Seehütte bauen",
+          "cost": 112,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "boatyard",
+          "title": "Bootswerft einrichten",
+          "cost": 118,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "springhouse",
+          "title": "Quellhaus säubern",
+          "cost": 124,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "fishpond",
+          "title": "Forellenteich anlegen",
+          "cost": 130,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "riverboat2",
+          "title": "Flussboot bauen",
+          "cost": 136,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "sourcestone",
+          "title": "Quellstein freilegen",
+          "cost": 142,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_sourcelake",
+      "museum": "Der Tropfen des Ursprungs vom Quellstein. Er ist so klar, dass man durch ihn den Grund des Sees sieht.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "rapids",
+      "title": "Stromschnellen",
+      "intro": "Weißes Wasser zwischen Felsen. Hier braucht man Mut, Seile und eine gute Lotsin.",
+      "outro": "Hinter den Stromschnellen wird der Fluss still und fließt in eine tiefe Schlucht.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_rapids"
+      ],
+      "tasks": [
+        {
+          "id": "raftstation",
+          "title": "Raftingstation bauen",
+          "cost": 113,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "ropeline",
+          "title": "Sicherungsseile spannen",
+          "cost": 119,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "portage",
+          "title": "Tragepfad anlegen",
+          "cost": 125,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "rescuepost",
+          "title": "Rettungsposten einrichten",
+          "cost": 131,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "rapidbridge",
+          "title": "Brücke über die Schnellen",
+          "cost": 137,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "rapidstone",
+          "title": "Stein der Schnellen bergen",
+          "cost": 143,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_rapids",
+      "museum": "Die Krone des Wildwassers, gefunden zwischen den Felsen. Sie ist glatt geschliffen von hundert Jahren Strömung.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "gorge",
+      "title": "Schlucht der Gärten",
+      "intro": "Eine tiefe Schlucht, an deren Wänden ganze Gärten hängen. Wasserfälle fallen wie Schleier.",
+      "outro": "Am Ende der Schlucht öffnet sich der Fluss zu einer Bucht, in der rosa Delfine schwimmen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_gorge"
+      ],
+      "tasks": [
+        {
+          "id": "cliffgarden",
+          "title": "Hängende Gärten pflegen",
+          "cost": 114,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "cliffstairs",
+          "title": "Felsentreppe bauen",
+          "cost": 120,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "mistpool",
+          "title": "Nebelbecken anlegen",
+          "cost": 126,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "orchids2",
+          "title": "Orchideenwand sichern",
+          "cost": 132,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "cliffhouse",
+          "title": "Felsenhaus einrichten",
+          "cost": 138,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "veilfall",
+          "title": "Schleierfall erforschen",
+          "cost": 144,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_gorge",
+      "museum": "Die Krone der Gärten aus der Schlucht. Sie ist aus silbernen Ranken geflochten, an denen Orchideen aus Glas blühen.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "dolphinbay",
+      "title": "Bucht der Flussdelfine",
+      "intro": "Eine breite, ruhige Flussbucht. Rosa Flussdelfine tauchen neben dem Boot auf.",
+      "outro": "Die Delfine führen das Boot zu einem Markt, der auf dem Wasser schwimmt.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_dolphinbay"
+      ],
+      "tasks": [
+        {
+          "id": "watchdeck",
+          "title": "Beobachtungsdeck bauen",
+          "cost": 115,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "dolphinstation",
+          "title": "Delfinstation einrichten",
+          "cost": 121,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "floatdock",
+          "title": "Schwimmenden Steg bauen",
+          "cost": 127,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "canoeschool",
+          "title": "Kanuschule eröffnen",
+          "cost": 133,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "clearwater",
+          "title": "Ufer säubern",
+          "cost": 139,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "dolphinrock",
+          "title": "Delfinfelsen erforschen",
+          "cost": 145,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_dolphinbay",
+      "museum": "Der Delfin des Stroms vom Delfinfelsen. Ein rosa Delfin aus Kristall, der im Licht zu schwimmen scheint.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "floatmarket",
+      "title": "Schwimmender Markt",
+      "intro": "Hunderte Boote voller Obst, Blumen und Garküchen. Der ganze Markt schwimmt auf dem Fluss.",
+      "outro": "Eine Händlerin verkauft eine Karte: Weiter unten wachsen Seerosen, so groß wie Boote.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_floatmarket"
+      ],
+      "tasks": [
+        {
+          "id": "fruitboat",
+          "title": "Obstboot beladen",
+          "cost": 116,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "noodleboat",
+          "title": "Garküchenboot einrichten",
+          "cost": 122,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "flowerboat",
+          "title": "Blumenboot schmücken",
+          "cost": 128,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "stilthouse2",
+          "title": "Händlerhaus auf Stelzen bauen",
+          "cost": 134,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "marketbridge",
+          "title": "Marktbrücke bauen",
+          "cost": 140,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "markettemple",
+          "title": "Markttempel öffnen",
+          "cost": 146,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_floatmarket",
+      "museum": "Das goldene Marktboot aus dem Markttempel. Es ist beladen mit winzigen Früchten aus Edelstein.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "lilyswamp",
+      "title": "Seerosensumpf",
+      "intro": "Ein stiller Sumpf mit Seerosen, so groß wie Boote. Kinder können auf ihnen sitzen.",
+      "outro": "Am Ende des Sumpfes hört man ein Donnern. Ein gewaltiger Wasserfall.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_lilyswamp"
+      ],
+      "tasks": [
+        {
+          "id": "lilyboard",
+          "title": "Holzsteg durch den Sumpf",
+          "cost": 117,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "frogpond",
+          "title": "Froschteich anlegen",
+          "cost": 123,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "reedhut2",
+          "title": "Schilfhütte bauen",
+          "cost": 129,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "lilylab",
+          "title": "Seerosenlabor einrichten",
+          "cost": 135,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "fireflies",
+          "title": "Glühwürmchen-Lichtung schützen",
+          "cost": 141,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "lilyshrine",
+          "title": "Seerosenschrein öffnen",
+          "cost": 147,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_lilyswamp",
+      "museum": "Die goldene Riesenseerose aus dem Schrein im Sumpf. Sie öffnet ihre Blätter, wenn es dunkel wird.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "echofalls",
+      "title": "Wasserfall der Echos",
+      "intro": "Ein gewaltiger Wasserfall, so breit wie eine Stadt. Sein Donnern hallt durch das ganze Tal.",
+      "outro": "Hinter dem Wasserfall liegt eine Stadt aus Brücken, die den Fluss überspannt.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_echofalls"
+      ],
+      "tasks": [
+        {
+          "id": "viewpoint",
+          "title": "Aussichtsplattform bauen",
+          "cost": 118,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "spraytrail",
+          "title": "Pfad durch den Sprühnebel",
+          "cost": 124,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "boatlift",
+          "title": "Bootsaufzug bauen",
+          "cost": 130,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "echocave",
+          "title": "Echohöhle sichern",
+          "cost": 136,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "rainbowdeck",
+          "title": "Regenbogendeck errichten",
+          "cost": 142,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "fallgate",
+          "title": "Tor hinter dem Wasserfall öffnen",
+          "cost": 148,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_echofalls",
+      "museum": "Das Herz des Wasserfalls hinter dem Donnern. Hält man es ans Ohr, hört man das Rauschen.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "bridgetown",
+      "title": "Stadt der Brücken",
+      "intro": "Eine Stadt, die über dem Fluss gebaut ist. Häuser stehen auf Brücken, und Brücken verbinden die Häuser.",
+      "outro": "Der Brückenmeister zeigt eine Karte: Am Unterlauf liegen Teegärten an sonnigen Hängen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_bridgetown"
+      ],
+      "tasks": [
+        {
+          "id": "arcbridge",
+          "title": "Bogenbrücke reparieren",
+          "cost": 119,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "bridgehouses",
+          "title": "Brückenhäuser herrichten",
+          "cost": 125,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "waterwheel2",
+          "title": "Wasserrad-Werkstatt einrichten",
+          "cost": 131,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "lanternfest",
+          "title": "Laternenfest vorbereiten",
+          "cost": 137,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "bridgemarket",
+          "title": "Brückenmarkt öffnen",
+          "cost": 143,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "masterbridge",
+          "title": "Brücke des Meisters freilegen",
+          "cost": 149,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_bridgetown",
+      "museum": "Die goldene Brücke des Brückenmeisters. Ein winziges Modell der schönsten Brücke der Stadt.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "teagardens",
+      "title": "Teegärten am Fluss",
+      "intro": "Grüne Teesträucher an sonnigen Hängen, Pflückerinnen mit Körben und Nebel am Morgen.",
+      "outro": "Im Teehaus erzählt Bo von der Mündung. Dort wartet ein Leuchtturm – und das Meer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_teagardens"
+      ],
+      "tasks": [
+        {
+          "id": "teaterrace",
+          "title": "Teeterrassen anlegen",
+          "cost": 120,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "pickerhut",
+          "title": "Pflückerhütte bauen",
+          "cost": 126,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "teafactory",
+          "title": "Teefabrik reparieren",
+          "cost": 132,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "teacable",
+          "title": "Teeseilbahn spannen",
+          "cost": 138,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "tasting",
+          "title": "Verkostungsraum einrichten",
+          "cost": 144,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "teapavilion",
+          "title": "Teepavillon öffnen",
+          "cost": 150,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_teagardens",
+      "museum": "Das goldene Teeblatt aus dem Teepavillon. Man sagt, es duftet nach Morgennebel.",
+      "minApp": "0.20.0",
+      "season": 6
+    },
+    {
+      "id": "rivermouth",
+      "title": "Die Mündung",
+      "intro": "Hier fließt der große Strom ins Meer. Am Leuchtturm feiert die ganze Expedition – und öffnet ihr eigenes Museum.",
+      "outro": "Das Basecamp-Museum ist eröffnet. Alle Funde sind zu Hause angekommen. Und am Horizont wartet schon das nächste Abenteuer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_rivermouth"
+      ],
+      "tasks": [
+        {
+          "id": "deltapier",
+          "title": "Steg im Delta bauen",
+          "cost": 121,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "lighthouse3",
+          "title": "Alten Leuchtturm reparieren",
+          "cost": 127,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "festtent",
+          "title": "Festzelt aufbauen",
+          "cost": 133,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "museumhall",
+          "title": "Museumshalle bauen",
+          "cost": 139,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "showcases",
+          "title": "Vitrinen aufstellen",
+          "cost": 145,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "museumopen",
+          "title": "Das Museum eröffnen",
+          "cost": 151,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_rivermouth",
+      "museum": "Das Herz des Basecamps. Ein kleiner goldener Kompass mit allen Namen des Teams – Lena, Tom, Mira, Albrecht, Viktor, Helene, Juri, Ama, Kiko, Farid und Bo.",
+      "minApp": "0.20.0",
+      "season": 6
     }
   ],
   "story": {
@@ -7011,6 +7701,786 @@
         "who": "albrecht",
         "text": "Unser Tagebuch steht im Regal neben denen der großen Entdecker. Ich lese manchmal darin."
       }
+    ],
+    "start:sourcelake": [
+      {
+        "who": "lena",
+        "text": "Meine erste Expedition als Leiterin. Ich bin ein bisschen aufgeregt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Du bist bereit, Lena. Ich bin nur noch als Gast dabei. Und als Koch-Assistent für Tom."
+      }
+    ],
+    "lakehut": [
+      {
+        "who": "tom",
+        "text": "Die Seehütte steht. Der See ist so klar, man sieht jeden Stein."
+      },
+      {
+        "who": "mira",
+        "text": "Und Forellen! Sie schwimmen direkt unter dem Steg."
+      }
+    ],
+    "boatyard": [
+      {
+        "who": "viktor",
+        "text": "Die Bootswerft ist eingerichtet. Holz, Werkzeug, alles da."
+      },
+      {
+        "who": "ama",
+        "text": "Ein Flussboot ist anders als ein Seeboot. Aber Boot ist Boot."
+      }
+    ],
+    "springhouse": [
+      {
+        "who": "helene",
+        "text": "Das Quellhaus ist gesäubert. Das Wasser kommt direkt aus dem Berg."
+      },
+      {
+        "who": "farid",
+        "text": "Meine Großmutter hätte gesagt: Das Wasser hier hat noch keine Geschichten. Es sammelt sie unterwegs."
+      }
+    ],
+    "fishpond": [
+      {
+        "who": "mira",
+        "text": "Der Forellenteich ist angelegt. Die Fische werden nicht gegessen, nur beobachtet!"
+      },
+      {
+        "who": "tom",
+        "text": "Nur beobachtet. Natürlich."
+      }
+    ],
+    "riverboat2": [
+      {
+        "who": "bo",
+        "text": "Hallo! Ich bin Bo, Flusslotsin. Ich kenne jede Kurve dieses Flusses."
+      },
+      {
+        "who": "lena",
+        "text": "Dann bist du genau die Richtige. Willkommen an Bord, Bo."
+      }
+    ],
+    "sourcestone": [
+      {
+        "who": "albrecht",
+        "text": "Am Quellstein sind Zeichen eingeritzt. Wellenlinien, die bis zum Meer führen."
+      },
+      {
+        "who": "bo",
+        "text": "Das ist der alte Flussweg. Und die erste Gefahr wartet gleich hinter der Biegung: Stromschnellen."
+      }
+    ],
+    "visit:sourcelake": [
+      {
+        "who": "lena",
+        "text": "Hier hat meine erste Expedition begonnen. Ich komme gern hierher, um durchzuatmen."
+      }
+    ],
+    "start:rapids": [
+      {
+        "who": "bo",
+        "text": "Festhalten! Wir fahren nicht durch, wir sichern erst."
+      },
+      {
+        "who": "tom",
+        "text": "Sehr gute Idee, Bo. Sehr, sehr gute Idee."
+      }
+    ],
+    "raftstation": [
+      {
+        "who": "lena",
+        "text": "Die Raftingstation steht. Helme und Westen für alle."
+      },
+      {
+        "who": "juri",
+        "text": "Ich trage zwei Westen. Sicher ist sicher."
+      }
+    ],
+    "ropeline": [
+      {
+        "who": "viktor",
+        "text": "Die Sicherungsseile sind gespannt. Jetzt kann keiner wegtreiben."
+      },
+      {
+        "who": "bo",
+        "text": "Gut gemacht. Ihr lernt schnell."
+      }
+    ],
+    "portage": [
+      {
+        "who": "tom",
+        "text": "Der Tragepfad führt um die gefährlichste Stelle herum."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich trage die leichten Kisten. Mein Rücken dankt euch."
+      }
+    ],
+    "rescuepost": [
+      {
+        "who": "mira",
+        "text": "Der Rettungsposten ist eingerichtet. Mit Seil, Ring und Erste-Hilfe-Kiste."
+      },
+      {
+        "who": "lena",
+        "text": "Als Leiterin ist mir das das Wichtigste."
+      }
+    ],
+    "rapidbridge": [
+      {
+        "who": "tom",
+        "text": "Die Brücke über die Schnellen steht!"
+      },
+      {
+        "who": "ama",
+        "text": "Unter uns tost das Wasser. Wunderschön und furchteinflößend."
+      }
+    ],
+    "rapidstone": [
+      {
+        "who": "bo",
+        "text": "Zwischen den Felsen glitzert etwas. Ein Stein mit Wellenlinien, wie am Quellstein."
+      },
+      {
+        "who": "helene",
+        "text": "Und er zeigt weiter flussabwärts. In eine Schlucht mit hängenden Gärten."
+      }
+    ],
+    "visit:rapids": [
+      {
+        "who": "bo",
+        "text": "Ich fahre die Schnellen immer noch jede Woche. Aber nur mit Helm."
+      }
+    ],
+    "start:gorge": [
+      {
+        "who": "mira",
+        "text": "Gärten an den Felswänden! Wer hat die gepflanzt?"
+      },
+      {
+        "who": "helene",
+        "text": "Die Natur selbst. Und vielleicht ein bisschen die Menschen, die hier vor langer Zeit lebten."
+      }
+    ],
+    "cliffgarden": [
+      {
+        "who": "mira",
+        "text": "Die hängenden Gärten sind gepflegt. Farne, Moose, Orchideen."
+      },
+      {
+        "who": "farid",
+        "text": "In meiner Heimat würde man das ein Wunder nennen."
+      }
+    ],
+    "cliffstairs": [
+      {
+        "who": "lena",
+        "text": "Die Felsentreppe ist gebaut. Mit Geländer, versteht sich."
+      },
+      {
+        "who": "tom",
+        "text": "Ich zähle die Stufen. Dreihundertzwölf."
+      }
+    ],
+    "mistpool": [
+      {
+        "who": "viktor",
+        "text": "Das Nebelbecken fängt das Wasser der Fälle."
+      },
+      {
+        "who": "juri",
+        "text": "Ich habe hineingeschaut und einen Regenbogen gesehen."
+      }
+    ],
+    "orchids2": [
+      {
+        "who": "mira",
+        "text": "Die Orchideenwand ist gesichert. Hier wachsen Arten, die noch niemand beschrieben hat."
+      },
+      {
+        "who": "lena",
+        "text": "Mira, du darfst sie benennen."
+      },
+      {
+        "who": "mira",
+        "text": "Dann heißt die erste „Lena“."
+      }
+    ],
+    "cliffhouse": [
+      {
+        "who": "lena",
+        "text": "Das Felsenhaus ist eingerichtet. Ein Zimmer in der Wand."
+      },
+      {
+        "who": "ama",
+        "text": "Ich schlafe lieber auf dem Boot. Aber die Aussicht ist toll."
+      }
+    ],
+    "veilfall": [
+      {
+        "who": "bo",
+        "text": "Hinter dem Schleierfall ist ein Durchgang."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und auf der anderen Seite – eine weite Bucht. Mit rosa Rückenflossen im Wasser!"
+      }
+    ],
+    "visit:gorge": [
+      {
+        "who": "mira",
+        "text": "Die Orchidee „Lena“ blüht immer noch an der Wand. Ich besuche sie jedes Mal."
+      }
+    ],
+    "start:dolphinbay": [
+      {
+        "who": "mira",
+        "text": "Rosa Delfine! Sie sind wirklich rosa!"
+      },
+      {
+        "who": "bo",
+        "text": "Die Leute am Fluss sagen, sie bringen Glück. Und sie sind neugierig wie Kinder."
+      }
+    ],
+    "watchdeck": [
+      {
+        "who": "lena",
+        "text": "Das Beobachtungsdeck steht. Von hier sieht man die ganze Bucht."
+      },
+      {
+        "who": "juri",
+        "text": "Ein Delfin hat mich nassgespritzt. Absichtlich, glaube ich."
+      }
+    ],
+    "dolphinstation": [
+      {
+        "who": "mira",
+        "text": "In der Delfinstation beobachten wir die Tiere, ohne sie zu stören."
+      },
+      {
+        "who": "helene",
+        "text": "Dreißig Jahre Meeresforschung, und jetzt Flussdelfine. Ich bin sehr glücklich."
+      }
+    ],
+    "floatdock": [
+      {
+        "who": "viktor",
+        "text": "Der schwimmende Steg steigt und sinkt mit dem Wasser."
+      },
+      {
+        "who": "ama",
+        "text": "Endlich ein Steg, der denkt wie ein Boot."
+      }
+    ],
+    "canoeschool": [
+      {
+        "who": "bo",
+        "text": "In der Kanuschule bringe ich den Kindern das Paddeln bei."
+      },
+      {
+        "who": "tom",
+        "text": "Und mir auch. Ich bin der älteste Schüler."
+      }
+    ],
+    "clearwater": [
+      {
+        "who": "lena",
+        "text": "Das Ufer ist gesäubert. Kein Müll mehr im Wasser."
+      },
+      {
+        "who": "farid",
+        "text": "Die Delfine kommen jetzt viel näher."
+      }
+    ],
+    "dolphinrock": [
+      {
+        "who": "bo",
+        "text": "Auf dem Delfinfelsen ist ein Delfin eingeritzt. Und Wellenlinien."
+      },
+      {
+        "who": "albrecht",
+        "text": "Sie zeigen zu einem Markt auf dem Wasser. Hört ihr die Händler rufen?"
+      }
+    ],
+    "visit:dolphinbay": [
+      {
+        "who": "mira",
+        "text": "Der neugierige Delfin mit dem hellen Fleck schwimmt immer noch neben dem Boot her."
+      }
+    ],
+    "start:floatmarket": [
+      {
+        "who": "tom",
+        "text": "Ein ganzer Markt auf Booten! Und überall wird gekocht!"
+      },
+      {
+        "who": "lena",
+        "text": "Tom, wir sind zum Arbeiten hier."
+      },
+      {
+        "who": "tom",
+        "text": "Ich arbeite. Ich teste."
+      }
+    ],
+    "fruitboat": [
+      {
+        "who": "farid",
+        "text": "Das Obstboot ist beladen. Mangos, Bananen, Früchte, die ich nicht mal kenne."
+      },
+      {
+        "who": "mira",
+        "text": "Die gelbe da schmeckt wie Vanille-Pudding!"
+      }
+    ],
+    "noodleboat": [
+      {
+        "who": "tom",
+        "text": "Das Garküchenboot ist eingerichtet. Ich koche Nudelsuppe auf dem Wasser!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich helfe. Ich schneide die Frühlingszwiebeln. Langsam."
+      }
+    ],
+    "flowerboat": [
+      {
+        "who": "mira",
+        "text": "Das Blumenboot ist geschmückt. Lotus, Jasmin, Orchideen."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko hat eine Blume gegessen. Er sagt, sie war lecker."
+      }
+    ],
+    "stilthouse2": [
+      {
+        "who": "viktor",
+        "text": "Das Händlerhaus auf Stelzen steht. Unten liegen die Boote."
+      },
+      {
+        "who": "bo",
+        "text": "Bei Hochwasser fährt man hier mit dem Boot bis in die Küche."
+      }
+    ],
+    "marketbridge": [
+      {
+        "who": "lena",
+        "text": "Die Marktbrücke verbindet beide Ufer."
+      },
+      {
+        "who": "juri",
+        "text": "Ich habe von der Brücke aus einen Fisch gefangen. Mit meinem Hut."
+      }
+    ],
+    "markettemple": [
+      {
+        "who": "bo",
+        "text": "Im Markttempel verkauft eine alte Händlerin eine Karte."
+      },
+      {
+        "who": "helene",
+        "text": "Sie zeigt Seerosen, so groß wie Boote. Und dahinter ein donnerndes Wasser."
+      }
+    ],
+    "visit:floatmarket": [
+      {
+        "who": "tom",
+        "text": "Die Nudelsuppen-Frau erkennt mich immer noch. Ich bekomme eine Extra-Portion."
+      }
+    ],
+    "start:lilyswamp": [
+      {
+        "who": "mira",
+        "text": "Seerosen so groß wie Boote! Kann man darauf stehen?"
+      },
+      {
+        "who": "bo",
+        "text": "Ein Kind kann darauf sitzen. Ein Tom eher nicht."
+      },
+      {
+        "who": "tom",
+        "text": "Danke, Bo."
+      }
+    ],
+    "lilyboard": [
+      {
+        "who": "lena",
+        "text": "Der Holzsteg führt sicher durch den Sumpf."
+      },
+      {
+        "who": "farid",
+        "text": "Unter jedem Schritt quakt ein anderer Frosch."
+      }
+    ],
+    "frogpond": [
+      {
+        "who": "mira",
+        "text": "Der Froschteich ist angelegt. Grüne, rote, sogar blaue Frösche!"
+      },
+      {
+        "who": "helene",
+        "text": "Die bunten sind giftig. Nur anschauen, nicht anfassen."
+      }
+    ],
+    "reedhut2": [
+      {
+        "who": "viktor",
+        "text": "Die Schilfhütte steht auf Pfählen."
+      },
+      {
+        "who": "ama",
+        "text": "Ich höre die Frösche bis in den Schlaf. Wie ein Orchester."
+      }
+    ],
+    "lilylab": [
+      {
+        "who": "mira",
+        "text": "Im Seerosenlabor messen wir, wie schnell die Blätter wachsen."
+      },
+      {
+        "who": "lena",
+        "text": "Über einen halben Meter pro Woche!"
+      }
+    ],
+    "fireflies": [
+      {
+        "who": "juri",
+        "text": "Die Glühwürmchen-Lichtung ist geschützt. Nachts leuchtet sie wie ein Sternenhimmel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich habe in meinem Leben viel gesehen. Das hier ist etwas vom Schönsten."
+      }
+    ],
+    "lilyshrine": [
+      {
+        "who": "bo",
+        "text": "Im Seerosenschrein liegt eine Tafel. Wellenlinien, die plötzlich abbrechen."
+      },
+      {
+        "who": "helene",
+        "text": "Sie brechen ab, weil der Fluss dort in die Tiefe stürzt. Hört ihr das Donnern?"
+      }
+    ],
+    "visit:lilyswamp": [
+      {
+        "who": "juri",
+        "text": "Die Glühwürmchen-Lichtung leuchtet jede Nacht. Ich lande extra abends hier."
+      }
+    ],
+    "start:echofalls": [
+      {
+        "who": "lena",
+        "text": "Der größte Wasserfall, den ich je gesehen habe."
+      },
+      {
+        "who": "tom",
+        "text": "Ich muss schreien, damit ihr mich hört! ICH MUSS SCHREIEN!"
+      }
+    ],
+    "viewpoint": [
+      {
+        "who": "lena",
+        "text": "Die Aussichtsplattform steht. Sicher und mit Geländer."
+      },
+      {
+        "who": "mira",
+        "text": "Überall Regenbögen. Ich zähle sieben."
+      }
+    ],
+    "spraytrail": [
+      {
+        "who": "viktor",
+        "text": "Der Pfad durch den Sprühnebel ist fertig. Wir werden alle nass."
+      },
+      {
+        "who": "farid",
+        "text": "In der Wüste hätte ich für so viel Wasser alles gegeben."
+      }
+    ],
+    "boatlift": [
+      {
+        "who": "bo",
+        "text": "Der Bootsaufzug hebt unser Boot sicher am Wasserfall vorbei."
+      },
+      {
+        "who": "ama",
+        "text": "Ein Boot, das fliegt. Juri wäre stolz."
+      },
+      {
+        "who": "juri",
+        "text": "Ich BIN stolz!"
+      }
+    ],
+    "echocave": [
+      {
+        "who": "helene",
+        "text": "In der Echohöhle hallt jedes Wort zehnmal wider."
+      },
+      {
+        "who": "tom",
+        "text": "Hallo! Hallo! Hallo! … Es macht süchtig."
+      }
+    ],
+    "rainbowdeck": [
+      {
+        "who": "mira",
+        "text": "Das Regenbogendeck ist errichtet. Hier steht man mitten im Regenbogen."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich glaube, ich muss mich setzen. Vor Glück."
+      }
+    ],
+    "fallgate": [
+      {
+        "who": "bo",
+        "text": "Hinter dem Wasserfall ist ein uraltes Tor. Wellenlinien und ein Zeichen: viele Brücken."
+      },
+      {
+        "who": "lena",
+        "text": "Eine Stadt aus Brücken. Flussabwärts, ganz in der Nähe."
+      }
+    ],
+    "visit:echofalls": [
+      {
+        "who": "tom",
+        "text": "Hier muss ich immer noch schreien, damit man mich hört. Aber ich mag das."
+      }
+    ],
+    "start:bridgetown": [
+      {
+        "who": "farid",
+        "text": "Eine Stadt aus Brücken! Die Häuser stehen über dem Wasser."
+      },
+      {
+        "who": "bo",
+        "text": "Hier wohnt meine Familie. Mein Großvater war Brückenmeister."
+      }
+    ],
+    "arcbridge": [
+      {
+        "who": "tom",
+        "text": "Die Bogenbrücke ist repariert. Stein für Stein."
+      },
+      {
+        "who": "viktor",
+        "text": "Tom kann inzwischen fast alles reparieren. Beeindruckend."
+      }
+    ],
+    "bridgehouses": [
+      {
+        "who": "lena",
+        "text": "Die Brückenhäuser sind hergerichtet. Aus jedem Fenster sieht man den Fluss."
+      },
+      {
+        "who": "ama",
+        "text": "Man wohnt auf einem Boot, das nie schaukelt."
+      }
+    ],
+    "waterwheel2": [
+      {
+        "who": "tom",
+        "text": "Die Wasserrad-Werkstatt läuft. Der Fluss treibt alle Maschinen an."
+      },
+      {
+        "who": "helene",
+        "text": "Kein Rauch, kein Lärm. Nur Wasser."
+      }
+    ],
+    "lanternfest": [
+      {
+        "who": "mira",
+        "text": "Das Laternenfest ist vorbereitet. Tausend Laternen auf dem Fluss!"
+      },
+      {
+        "who": "juri",
+        "text": "Ich lasse auch eine schwimmen. Für alle, die nicht dabei sein können."
+      }
+    ],
+    "bridgemarket": [
+      {
+        "who": "farid",
+        "text": "Der Brückenmarkt ist offen. Händler auf jeder Brücke."
+      },
+      {
+        "who": "tom",
+        "text": "Ich kaufe Gewürze. Für das große Fest am Meer."
+      }
+    ],
+    "masterbridge": [
+      {
+        "who": "bo",
+        "text": "Die Brücke des Meisters ist freigelegt. Mein Großvater hat sie gebaut!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Auf ihrem Schlussstein ist eine Karte. Sie zeigt Teegärten am Unterlauf."
+      }
+    ],
+    "visit:bridgetown": [
+      {
+        "who": "bo",
+        "text": "Hier wohnt meine Familie. Mein Großvater winkt jedes Mal von seiner Brücke."
+      }
+    ],
+    "start:teagardens": [
+      {
+        "who": "helene",
+        "text": "Teegärten! Ich habe dreißig Jahre lang nur Algentee getrunken."
+      },
+      {
+        "who": "albrecht",
+        "text": "Dann trinkst du heute den besten Tee deines Lebens, Schwester."
+      }
+    ],
+    "teaterrace": [
+      {
+        "who": "mira",
+        "text": "Die Teeterrassen sind angelegt. Die Sträucher stehen in langen grünen Reihen."
+      },
+      {
+        "who": "lena",
+        "text": "Wie Wellen auf dem Hang."
+      }
+    ],
+    "pickerhut": [
+      {
+        "who": "farid",
+        "text": "Die Pflückerhütte steht. Die Pflückerinnen singen bei der Arbeit."
+      },
+      {
+        "who": "mira",
+        "text": "Sie nehmen nur die zwei obersten Blätter. Das ist der beste Tee."
+      }
+    ],
+    "teafactory": [
+      {
+        "who": "tom",
+        "text": "Die Teefabrik läuft wieder. Es riecht nach Heu und Honig."
+      },
+      {
+        "who": "viktor",
+        "text": "Tom, du hast schon wieder Tee in den Kuchen getan."
+      }
+    ],
+    "teacable": [
+      {
+        "who": "juri",
+        "text": "Die Teeseilbahn bringt die Körbe ins Tal. Fast so gut wie ein Ballon."
+      },
+      {
+        "who": "bo",
+        "text": "Und sie stürzt nicht ab, Juri."
+      }
+    ],
+    "tasting": [
+      {
+        "who": "helene",
+        "text": "Im Verkostungsraum probieren wir zwölf Sorten."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko mag den grünen am liebsten. Er ist ein Papagei mit Geschmack."
+      }
+    ],
+    "teapavilion": [
+      {
+        "who": "bo",
+        "text": "Im Teepavillon erzähle ich euch von der Mündung. Dort steht ein alter Leuchtturm."
+      },
+      {
+        "who": "lena",
+        "text": "Und das Meer. Dann ist der Strom zu Ende – und unsere Reise auch."
+      }
+    ],
+    "visit:teagardens": [
+      {
+        "who": "helene",
+        "text": "Hier trinke ich jedes Mal den besten Tee meines Lebens. Und Albrecht schenkt mir nach."
+      }
+    ],
+    "start:rivermouth": [
+      {
+        "who": "bo",
+        "text": "Da ist sie: die Mündung. Hier wird der Strom zum Meer."
+      },
+      {
+        "who": "ama",
+        "text": "Das Meer! Ich bin zu Hause. Und ihr alle seid es jetzt auch."
+      }
+    ],
+    "deltapier": [
+      {
+        "who": "lena",
+        "text": "Der Steg im Delta ist gebaut. Alle Boote unserer Reise liegen hier."
+      },
+      {
+        "who": "juri",
+        "text": "Und mein Ballon schwebt darüber. Ich lande heute nicht. Ich feiere von oben."
+      }
+    ],
+    "lighthouse3": [
+      {
+        "who": "tom",
+        "text": "Der alte Leuchtturm leuchtet wieder. Man sieht ihn bis zum Horizont."
+      },
+      {
+        "who": "helene",
+        "text": "Wie der Leuchtturm im Forschungshafen. Damals hat alles angefangen."
+      }
+    ],
+    "festtent": [
+      {
+        "who": "farid",
+        "text": "Das Festzelt steht. Heute erzähle ich die ganze Geschichte. Vom Regenwald bis hierher."
+      },
+      {
+        "who": "tom",
+        "text": "Und ich koche für alle. Mit Gewürzen von jeder Insel, jedem Markt, jedem Tal."
+      }
+    ],
+    "museumhall": [
+      {
+        "who": "lena",
+        "text": "Die Museumshalle ist gebaut. Groß genug für alle Funde unserer Reisen."
+      },
+      {
+        "who": "viktor",
+        "text": "Früher hätte ich sie verkauft. Heute zeige ich sie her. Mit Stolz."
+      }
+    ],
+    "showcases": [
+      {
+        "who": "mira",
+        "text": "Die Vitrinen stehen. Die Goldene Statue, die Sonnenmaske, das Herz des Vulkans …"
+      },
+      {
+        "who": "albrecht",
+        "text": "Jedes Stück erzählt von einem Ort, an dem wir zusammen waren."
+      }
+    ],
+    "museumopen": [
+      {
+        "who": "lena",
+        "text": "Das Basecamp-Museum ist eröffnet! Die Kinder aus allen Dörfern sind gekommen."
+      },
+      {
+        "who": "albrecht",
+        "text": "Lena, du hast diese Expedition großartig geführt. Ich bin so stolz auf euch alle."
+      },
+      {
+        "who": "mira",
+        "text": "Und seht mal – da draußen auf dem Meer treibt eine Flaschenpost. Ich glaube, unser nächstes Abenteuer hat schon angefangen."
+      }
+    ],
+    "visit:rivermouth": [
+      {
+        "who": "lena",
+        "text": "Im Museum zeigen die Kinder immer auf die Goldene Statue. Damit hat alles angefangen."
+      }
     ]
   },
   "events": [
@@ -9289,6 +10759,396 @@
           "icon": "📖"
         }
       ]
+    },
+    {
+      "id": "art_sourcelake",
+      "title": "Quellfunde",
+      "color": "#5fa8c8",
+      "items": [
+        {
+          "name": "Flusskiesel",
+          "icon": "🪨"
+        },
+        {
+          "name": "Forellenfigur",
+          "icon": "🐟"
+        },
+        {
+          "name": "Holzschöpfkelle",
+          "icon": "🥄"
+        },
+        {
+          "name": "Quellkristall",
+          "icon": "💧"
+        },
+        {
+          "name": "Bootsmodell",
+          "icon": "⛵"
+        },
+        {
+          "name": "Messingkompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Silberne Quelle",
+          "icon": "⛲"
+        },
+        {
+          "name": "Tropfen des Ursprungs",
+          "icon": "💎"
+        }
+      ]
+    },
+    {
+      "id": "art_rapids",
+      "title": "Schnellenfunde",
+      "color": "#4a8db7",
+      "items": [
+        {
+          "name": "Polierter Stein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Paddelblatt",
+          "icon": "🛶"
+        },
+        {
+          "name": "Rettungsring",
+          "icon": "🛟"
+        },
+        {
+          "name": "Karabiner",
+          "icon": "🔗"
+        },
+        {
+          "name": "Flussperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Lachsfigur",
+          "icon": "🐟"
+        },
+        {
+          "name": "Silbernes Paddel",
+          "icon": "🏆"
+        },
+        {
+          "name": "Krone des Wildwassers",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_gorge",
+      "title": "Schluchtenfunde",
+      "color": "#6aa87a",
+      "items": [
+        {
+          "name": "Moosstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Farnblatt",
+          "icon": "🌿"
+        },
+        {
+          "name": "Orchideenblüte",
+          "icon": "🌸"
+        },
+        {
+          "name": "Tauperle",
+          "icon": "💧"
+        },
+        {
+          "name": "Kletterseil",
+          "icon": "🪢"
+        },
+        {
+          "name": "Smaragdfrosch",
+          "icon": "🐸"
+        },
+        {
+          "name": "Silberne Ranke",
+          "icon": "🌱"
+        },
+        {
+          "name": "Krone der Gärten",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_dolphinbay",
+      "title": "Buchtfunde",
+      "color": "#e48fae",
+      "items": [
+        {
+          "name": "Flussmuschel",
+          "icon": "🐚"
+        },
+        {
+          "name": "Treibholzpfeife",
+          "icon": "🪵"
+        },
+        {
+          "name": "Delfinzahn-Figur",
+          "icon": "🦷"
+        },
+        {
+          "name": "Blaue Feder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Holzdelfin",
+          "icon": "🐬"
+        },
+        {
+          "name": "Perlmuttanhänger",
+          "icon": "⚪"
+        },
+        {
+          "name": "Rosa Kristall",
+          "icon": "💗"
+        },
+        {
+          "name": "Delfin des Stroms",
+          "icon": "🐬"
+        }
+      ]
+    },
+    {
+      "id": "art_floatmarket",
+      "title": "Marktfunde",
+      "color": "#f0b84a",
+      "items": [
+        {
+          "name": "Bananenblatt",
+          "icon": "🍃"
+        },
+        {
+          "name": "Holzschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Strohhut",
+          "icon": "👒"
+        },
+        {
+          "name": "Bambuskorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Messinggong",
+          "icon": "🔔"
+        },
+        {
+          "name": "Lackierte Ruder",
+          "icon": "🛶"
+        },
+        {
+          "name": "Goldene Waage",
+          "icon": "⚖️"
+        },
+        {
+          "name": "Goldenes Marktboot",
+          "icon": "⛵"
+        }
+      ]
+    },
+    {
+      "id": "art_lilyswamp",
+      "title": "Sumpffunde",
+      "color": "#6fbf8f",
+      "items": [
+        {
+          "name": "Seerosenblatt",
+          "icon": "🍃"
+        },
+        {
+          "name": "Froschfigur",
+          "icon": "🐸"
+        },
+        {
+          "name": "Libellenflügel",
+          "icon": "🪰"
+        },
+        {
+          "name": "Lotussamen",
+          "icon": "🌰"
+        },
+        {
+          "name": "Glühwürmchenlaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Jadeseerose",
+          "icon": "🪷"
+        },
+        {
+          "name": "Silberne Libelle",
+          "icon": "🦋"
+        },
+        {
+          "name": "Goldene Riesenseerose",
+          "icon": "🌺"
+        }
+      ]
+    },
+    {
+      "id": "art_echofalls",
+      "title": "Wasserfallfunde",
+      "color": "#7ab8d6",
+      "items": [
+        {
+          "name": "Gischtstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Regenbogenfeder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Muschelhorn",
+          "icon": "🐚"
+        },
+        {
+          "name": "Echoschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Bronzeglocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Kristalltropfen",
+          "icon": "💧"
+        },
+        {
+          "name": "Silberne Gischt",
+          "icon": "🌊"
+        },
+        {
+          "name": "Herz des Wasserfalls",
+          "icon": "💙"
+        }
+      ]
+    },
+    {
+      "id": "art_bridgetown",
+      "title": "Brückenfunde",
+      "color": "#b88a5a",
+      "items": [
+        {
+          "name": "Brückenstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Eisenniete",
+          "icon": "🔩"
+        },
+        {
+          "name": "Holzmodell einer Brücke",
+          "icon": "🌉"
+        },
+        {
+          "name": "Laterne aus Papier",
+          "icon": "🏮"
+        },
+        {
+          "name": "Messingschlüssel",
+          "icon": "🗝️"
+        },
+        {
+          "name": "Zahnrad aus Bronze",
+          "icon": "⚙️"
+        },
+        {
+          "name": "Silberner Bogen",
+          "icon": "🌈"
+        },
+        {
+          "name": "Goldene Brücke",
+          "icon": "🌉"
+        }
+      ]
+    },
+    {
+      "id": "art_teagardens",
+      "title": "Teefunde",
+      "color": "#7aa860",
+      "items": [
+        {
+          "name": "Teeblatt",
+          "icon": "🍃"
+        },
+        {
+          "name": "Teesieb",
+          "icon": "🫖"
+        },
+        {
+          "name": "Pflückkorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Teedose",
+          "icon": "🥫"
+        },
+        {
+          "name": "Porzellantasse",
+          "icon": "☕"
+        },
+        {
+          "name": "Teewaage",
+          "icon": "⚖️"
+        },
+        {
+          "name": "Jadeteekanne",
+          "icon": "🫖"
+        },
+        {
+          "name": "Goldenes Teeblatt",
+          "icon": "🌿"
+        }
+      ]
+    },
+    {
+      "id": "art_rivermouth",
+      "title": "Mündungsfunde",
+      "color": "#e0b04a",
+      "items": [
+        {
+          "name": "Delta-Muschel",
+          "icon": "🐚"
+        },
+        {
+          "name": "Fischerknoten",
+          "icon": "🪢"
+        },
+        {
+          "name": "Leuchtturmglas",
+          "icon": "💡"
+        },
+        {
+          "name": "Flaschenpost",
+          "icon": "🍾"
+        },
+        {
+          "name": "Expeditionsfoto",
+          "icon": "🖼️"
+        },
+        {
+          "name": "Museumsschlüssel",
+          "icon": "🗝️"
+        },
+        {
+          "name": "Goldener Kompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Das Herz des Basecamps",
+          "icon": "❤️"
+        }
+      ]
     }
   ],
   "album": [
@@ -9522,6 +11382,7 @@
     "helene": "Helene",
     "juri": "Juri",
     "ama": "Kapitänin Ama",
-    "farid": "Farid"
+    "farid": "Farid",
+    "bo": "Bo"
   }
 }
