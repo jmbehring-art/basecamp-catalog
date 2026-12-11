@@ -429,49 +429,49 @@
           "id": "tents2",
           "title": "Zeltlager in der Schlucht",
           "cost": 76,
-          "x": 0.26,
-          "y": 0.8,
+          "x": 0.24,
+          "y": 0.74,
           "w": 0.34
         },
         {
           "id": "rope2",
           "title": "Abseilstation montieren",
           "cost": 84,
-          "x": 0.82,
-          "y": 0.7,
+          "x": 0.12,
+          "y": 0.54,
           "w": 0.2
         },
         {
           "id": "cistern",
           "title": "Zisterne reinigen",
           "cost": 92,
-          "x": 0.56,
-          "y": 0.86,
-          "w": 0.28
+          "x": 0.82,
+          "y": 0.66,
+          "w": 0.2
         },
         {
           "id": "camels",
           "title": "Kamelstation einrichten",
           "cost": 100,
-          "x": 0.76,
-          "y": 0.94,
-          "w": 0.32
+          "x": 0.72,
+          "y": 0.9,
+          "w": 0.3
         },
         {
           "id": "bridge2",
           "title": "Hängebrücke über die Schlucht",
           "cost": 108,
-          "x": 0.5,
-          "y": 0.58,
-          "w": 0.4
+          "x": 0.4,
+          "y": 0.52,
+          "w": 0.3
         },
         {
           "id": "treasury",
           "title": "Schatzhaus öffnen",
           "cost": 116,
-          "x": 0.4,
-          "y": 0.46,
-          "w": 0.3
+          "x": 0.5955,
+          "y": 0.3956,
+          "w": 0.1014
         }
       ],
       "artifact": "art_canyon",
