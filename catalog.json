@@ -195,6 +195,45 @@
           "icon": "🦁"
         }
       ]
+    },
+    {
+      "id": "art_mangrove",
+      "title": "Mangrovenfunde",
+      "color": "#4fa37a",
+      "items": [
+        {
+          "name": "Netzgewicht",
+          "icon": "🪨"
+        },
+        {
+          "name": "Fischhaken",
+          "icon": "🪝"
+        },
+        {
+          "name": "Muschelschmuck",
+          "icon": "🐚"
+        },
+        {
+          "name": "Holzpaddel",
+          "icon": "🛶"
+        },
+        {
+          "name": "Schildkrötenpanzer",
+          "icon": "🐢"
+        },
+        {
+          "name": "Bootsmodell",
+          "icon": "⛵"
+        },
+        {
+          "name": "Silberreif",
+          "icon": "💍"
+        },
+        {
+          "name": "Mondamulett",
+          "icon": "🌙"
+        }
+      ]
     }
   ],
   "regions": [
@@ -537,6 +576,74 @@
       ],
       "artifact": "art_savanna",
       "museum": "Der goldene Löwenkopf aus der Savanne. Er stand einst über dem Eingang einer Felsenhöhle voller Malereien.",
+      "minApp": "0.14.0"
+    },
+    {
+      "id": "mangrove",
+      "title": "Mangroven",
+      "intro": "Wurzeln wie Stelzen, Wasser so weit man sieht – und irgendwo im Delta ein versunkenes Pfahldorf.",
+      "outro": "Das Pfahldorf ist kartiert! Eine Steintafel zeigt eine Stadt, die in den Fels gehauen ist.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_mangrove"
+      ],
+      "tasks": [
+        {
+          "id": "stilts",
+          "title": "Plattform auf Stelzen bauen",
+          "cost": 68,
+          "x": 0.28,
+          "y": 0.74,
+          "w": 0.34
+        },
+        {
+          "id": "canoe",
+          "title": "Kanu flottmachen",
+          "cost": 76,
+          "x": 0.22,
+          "y": 0.45,
+          "w": 0.24
+        },
+        {
+          "id": "net",
+          "title": "Moskitonetze spannen",
+          "cost": 84,
+          "x": 0.5,
+          "y": 0.8,
+          "w": 0.24
+        },
+        {
+          "id": "boardwalk",
+          "title": "Holzsteg durchs Delta",
+          "cost": 92,
+          "x": 0.6,
+          "y": 0.64,
+          "w": 0.38
+        },
+        {
+          "id": "station",
+          "title": "Messstation am Wasser",
+          "cost": 100,
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.2
+        },
+        {
+          "id": "village",
+          "title": "Pfahldorf freilegen",
+          "cost": 108,
+          "x": 0.7,
+          "y": 0.42,
+          "w": 0.28
+        }
+      ],
+      "artifact": "art_mangrove",
+      "museum": "Das Mondamulett aus dem versunkenen Pfahldorf. Sein Silber glänzt nach all den Jahren im Wasser noch immer.",
       "minApp": "0.14.0"
     }
   ],
@@ -899,6 +1006,76 @@
         "text": "Und daneben sind frische Reifenspuren. Viktors alte Partner sind schon hier."
       }
     ],
+    "start:mangrove": [
+      {
+        "who": "albrecht",
+        "text": "Viktors frühere Partner nennen sich „die Geier“. Sie wollen das versunkene Pfahldorf plündern."
+      },
+      {
+        "who": "lena",
+        "text": "Dann sind wir diesmal ein Team. Alle fünf."
+      }
+    ],
+    "stilts": [
+      {
+        "who": "lena",
+        "text": "Die Plattform steht auf Stelzen. Bei Flut bleiben wir trocken."
+      },
+      {
+        "who": "mira",
+        "text": "Viktor hat sie fast allein gebaut. Er kann richtig zupacken."
+      }
+    ],
+    "canoe": [
+      {
+        "who": "tom",
+        "text": "Das Kanu ist dicht. Wer paddelt?"
+      },
+      {
+        "who": "lena",
+        "text": "Du, Tom. Und Viktor."
+      }
+    ],
+    "net": [
+      {
+        "who": "mira",
+        "text": "Die Moskitonetze hängen."
+      },
+      {
+        "who": "tom",
+        "text": "Viktor hat mir sein Mückenspray geliehen. Vielleicht ist er doch in Ordnung."
+      }
+    ],
+    "boardwalk": [
+      {
+        "who": "lena",
+        "text": "Der Steg führt quer durchs Delta."
+      },
+      {
+        "who": "mira",
+        "text": "In der Ferne fährt ein Motorboot ohne Licht. Die Geier."
+      }
+    ],
+    "station": [
+      {
+        "who": "tom",
+        "text": "Die Messstation zeigt Ebbe und Flut an."
+      },
+      {
+        "who": "albrecht",
+        "text": "Bei Niedrigwasser taucht das Dorf auf. Seid vor den Geiern dort!"
+      }
+    ],
+    "village": [
+      {
+        "who": "mira",
+        "text": "Das Pfahldorf ist freigelegt – vor den Geiern!"
+      },
+      {
+        "who": "lena",
+        "text": "Aber die Steintafel mit der Felsenstadt ist weg. Und Viktor auch."
+      }
+    ],
     "visit:glacier": [
       {
         "who": "tom",
@@ -927,6 +1104,12 @@
       {
         "who": "mira",
         "text": "Die Elefanten kommen immer noch an die Wasserstelle. Und Viktor schläft hier immer noch am liebsten draußen."
+      }
+    ],
+    "visit:mangrove": [
+      {
+        "who": "tom",
+        "text": "Das Mückenspray von Viktor habe ich immer noch. Man weiß ja nie."
       }
     ]
   },

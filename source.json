@@ -369,9 +369,9 @@
           "id": "canoe",
           "title": "Kanu flottmachen",
           "cost": 76,
-          "x": 0.66,
-          "y": 0.9,
-          "w": 0.32
+          "x": 0.22,
+          "y": 0.45,
+          "w": 0.24
         },
         {
           "id": "net",
@@ -401,9 +401,9 @@
           "id": "village",
           "title": "Pfahldorf freilegen",
           "cost": 108,
-          "x": 0.4,
-          "y": 0.54,
-          "w": 0.32
+          "x": 0.7,
+          "y": 0.42,
+          "w": 0.28
         }
       ],
       "artifact": "art_mangrove",
