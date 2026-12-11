@@ -96,7 +96,7 @@
           "id": "pier",
           "title": "Steg ins Wasser legen",
           "cost": 44,
-          "x": 0.44,
+          "x": 0.53,
           "y": 0.5,
           "w": 0.34
         },
@@ -128,9 +128,9 @@
           "id": "reef",
           "title": "Riffmauer kartieren",
           "cost": 76,
-          "x": 0.72,
-          "y": 0.62,
-          "w": 0.26
+          "x": 0.17,
+          "y": 0.47,
+          "w": 0.24
         }
       ],
       "minApp": "0.14.0",
