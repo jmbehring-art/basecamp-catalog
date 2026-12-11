@@ -393,9 +393,9 @@
           "id": "sungate",
           "title": "Sonnentor freilegen",
           "cost": 84,
-          "x": 0.64,
-          "y": 0.135,
-          "w": 0.17
+          "x": 0.42,
+          "y": 0.385,
+          "w": 0.24
         }
       ],
       "minApp": "0.14.0",
