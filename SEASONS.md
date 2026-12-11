@@ -11,7 +11,7 @@ Die Suche nach Helene, Albrechts verschollener Schwester. Die Geier kommen mit e
 Camps: Forschungshafen, Schiffswrack, Tangwald, Eismeer, Bucht der Lichter, Unterwassergrotten, Unterwasservulkan, Versunkene Stadt, Tiefseegraben, Helenes Station.
 Neue Figuren: Viktor und Helene (Porträts nötig).
 
-## Season 3 – Der Weg der Winde (Planung)
+## Season 3 – Der Weg der Winde (fertig geschrieben)
 Helenes Karte führt zu den „Windarchiven“: alte Wetterstationen eines vergessenen Volkes, die Wind und Wolken aufzeichneten. Neue Figur ist Juri, ein junger Ballonpilot. Auf ihn ist nicht immer Verlass, aber er hat ein großes Herz.
 Gegenspieler ist ein Wettermacher-Konzern, der die Archive für sich will. Er ist eher lächerlich als böse.
 1. Steppe der Jurten: Pferde, Adlerfalkner, das erste Windarchiv
@@ -25,7 +25,7 @@ Gegenspieler ist ein Wettermacher-Konzern, der die Archive für sich will. Er is
 9. Kristallwüste: weiße Kalkfelsen, Sternenhimmel
 10. Wolkenhafen, das Finale: eine schwebende Ballonstation, das größte Windarchiv. Es zeigt eine Inselkette, „wo alle Karten entstanden“.
 
-## Season 4 – Der Ring der Inseln (Planung)
+## Season 4 – Der Ring der Inseln (fertig geschrieben)
 Die letzte Frage: Wer hat all die Sternkarten, Steintafeln und Windarchive geschaffen? Eine Inselkette, Insel für Insel. Am Ende steht die Antwort, und alle Figuren sind wieder vereint.
 Neue Figur ist Kapitänin Ama, eine Inselseglerin mit einem frechen Papagei.
 1. Schildkrötenstrand: Brutplätze, Ranger-Station

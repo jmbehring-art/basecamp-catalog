@@ -1235,6 +1235,1386 @@
       "museum": "Der Kompass der Geschwister. Albrecht und Helene haben ihn als Kinder gefunden – jetzt zeigt er wieder nach Hause.",
       "minApp": "0.20.0",
       "season": 2
+    },
+    {
+      "id": "steppe",
+      "title": "Steppe der Jurten",
+      "intro": "Endloses Grasland, Pferde im Wind und weiße Jurten. Hier steht das erste Windarchiv.",
+      "outro": "Das erste Windarchiv spricht! Es zeigt den Weg zu einer Salzwüste.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_steppe"
+      ],
+      "tasks": [
+        {
+          "id": "yurt",
+          "title": "Jurte aufbauen",
+          "cost": 82,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "horses",
+          "title": "Pferdekoppel einzäunen",
+          "cost": 88,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "falcon",
+          "title": "Falknerplatz errichten",
+          "cost": 94,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "balloon",
+          "title": "Juris Ballon landen",
+          "cost": 100,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "windmast",
+          "title": "Windmast aufstellen",
+          "cost": 106,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "archive1",
+          "title": "Windarchiv öffnen",
+          "cost": 112,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_steppe",
+      "museum": "Der goldene Windvogel aus dem ersten Archiv. Wenn der Wind durch ihn streicht, singt er leise.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "saltflat",
+      "title": "Salzwüste",
+      "intro": "Eine weiße Ebene, glatt wie ein Spiegel. Der Himmel liegt hier auf dem Boden.",
+      "outro": "Die Fata Morgana zeigt dampfende Quellen. Das nächste Archiv liegt im Geysirfeld.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_saltflat"
+      ],
+      "tasks": [
+        {
+          "id": "salthotel",
+          "title": "Salzhaus bauen",
+          "cost": 83,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "mirrorpath",
+          "title": "Spiegelpfad markieren",
+          "cost": 89,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "saltcamels",
+          "title": "Kameltränke einrichten",
+          "cost": 95,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "weatherst",
+          "title": "Wetterstation aufstellen",
+          "cost": 101,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "saltmine",
+          "title": "Salzstollen sichern",
+          "cost": 107,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "mirage",
+          "title": "Fata Morgana vermessen",
+          "cost": 113,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_saltflat",
+      "museum": "Der Spiegel des Himmels, gefunden unter der Salzkruste. Er zeigt den Himmel auch bei Nacht.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "geysers",
+      "title": "Geysirfeld",
+      "intro": "Heiße Quellen, bunte Becken und Fontänen, die bis zum Himmel spritzen.",
+      "outro": "Das Dampfarchiv zeigt einen Wald, in dem der Wind singt – aus Bambus.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_geysers"
+      ],
+      "tasks": [
+        {
+          "id": "boardwalk2",
+          "title": "Holzstege über die Quellen",
+          "cost": 84,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "thermalhut",
+          "title": "Thermalhütte bauen",
+          "cost": 90,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "geyserclock",
+          "title": "Geysiruhr aufstellen",
+          "cost": 96,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "steamlab",
+          "title": "Dampflabor einrichten",
+          "cost": 102,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "balloondock",
+          "title": "Ballonmast errichten",
+          "cost": 108,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "steamarchive",
+          "title": "Dampfarchiv freilegen",
+          "cost": 114,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_geysers",
+      "museum": "Die Krone der Fontänen aus dem Dampfarchiv. Wenn sie warm wird, steigen kleine Dampfwölkchen auf.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "bamboo",
+      "title": "Bambuswald",
+      "intro": "Grüner Bambus, so hoch wie Häuser. Wenn der Wind weht, klingt der ganze Wald.",
+      "outro": "Die Windglocken spielen eine Melodie. Sie führt zu Reisterrassen im Nebel.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_bamboo"
+      ],
+      "tasks": [
+        {
+          "id": "bridgeb",
+          "title": "Hängebrücke knüpfen",
+          "cost": 85,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "teahouseb",
+          "title": "Bambus-Teehaus bauen",
+          "cost": 91,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "pandas",
+          "title": "Pandastation einrichten",
+          "cost": 97,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "chimes",
+          "title": "Windglocken aufhängen",
+          "cost": 103,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "watermill",
+          "title": "Wassermühle reparieren",
+          "cost": 109,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "windtemple",
+          "title": "Windtempel öffnen",
+          "cost": 115,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_bamboo",
+      "museum": "Die Glocke des Windes aus dem Tempel im Bambus. Sie klingt, ohne dass sie jemand berührt.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "terraces",
+      "title": "Reisterrassen",
+      "intro": "Grüne Stufen bis in die Wolken, Wasser glitzert auf jedem Feld.",
+      "outro": "Das Nebelarchiv zeigt einen Fjord im Norden mit einer Kirche aus Holz.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_terraces"
+      ],
+      "tasks": [
+        {
+          "id": "waterwheel",
+          "title": "Wasserrad bauen",
+          "cost": 86,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "stiltbarn",
+          "title": "Reisspeicher errichten",
+          "cost": 92,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "steps",
+          "title": "Steintreppen ausbessern",
+          "cost": 98,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "ducks",
+          "title": "Entenhof anlegen",
+          "cost": 104,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "mistcatcher",
+          "title": "Nebelfänger spannen",
+          "cost": 110,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "mistarchive",
+          "title": "Nebelarchiv öffnen",
+          "cost": 116,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_terraces",
+      "museum": "Die goldene Reisgarbe aus dem Nebelarchiv. Die Bauern sagen, sie bringt gute Ernte.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "fjord",
+      "title": "Fjord",
+      "intro": "Steile Felswände, Wasserfälle und tiefes, dunkles Wasser. Am Ufer steht eine alte Kirche aus Holz.",
+      "outro": "In der Stabkirche hängt ein Wikingersegel mit einer Karte: das Land des Nordlichts.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_fjord"
+      ],
+      "tasks": [
+        {
+          "id": "pier2",
+          "title": "Bootssteg bauen",
+          "cost": 87,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "turfhut",
+          "title": "Grassodenhaus errichten",
+          "cost": 93,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "longship",
+          "title": "Wikingerboot reparieren",
+          "cost": 99,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "fishrack",
+          "title": "Fischtrockengestell aufbauen",
+          "cost": 105,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "falls",
+          "title": "Wasserfall-Turbine montieren",
+          "cost": 111,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "stavechurch",
+          "title": "Stabkirche öffnen",
+          "cost": 117,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_fjord",
+      "museum": "Das goldene Wikingerschiff aus der Stabkirche. Es ist so klein, dass es in eine Hand passt.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "tundra",
+      "title": "Tundra im Nordlicht",
+      "intro": "Weite Ebene, Rentiere, und nachts tanzt grünes Licht am Himmel.",
+      "outro": "Das Nordlicht zeigt den Weg zu einem Berg mit flachem Gipfel, hoch über den Wolken.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_tundra"
+      ],
+      "tasks": [
+        {
+          "id": "lavvu",
+          "title": "Zelt der Rentierhirten aufbauen",
+          "cost": 88,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "reindeer",
+          "title": "Rentierkoppel einrichten",
+          "cost": 94,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "sauna2",
+          "title": "Holzsauna bauen",
+          "cost": 100,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "skytower",
+          "title": "Himmelsturm errichten",
+          "cost": 106,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "icebar",
+          "title": "Eisbar bauen",
+          "cost": 112,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "lightarchive",
+          "title": "Lichtarchiv öffnen",
+          "cost": 118,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_tundra",
+      "museum": "Die Krone des Nordlichts aus dem Lichtarchiv. In der Dunkelheit leuchtet sie grün und violett.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "tablemount",
+      "title": "Tafelberg",
+      "intro": "Ein Berg mit flachem Gipfel, über dem die Wolken wie ein Tischtuch liegen.",
+      "outro": "Auf dem Gipfel zeigen die Sterne eine weiße Wüste aus Kalkfelsen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_tablemount"
+      ],
+      "tasks": [
+        {
+          "id": "cablecar2",
+          "title": "Seilbahn zum Gipfel",
+          "cost": 89,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "cloudhut",
+          "title": "Wolkenhütte bauen",
+          "cost": 95,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "rareplants",
+          "title": "Garten seltener Pflanzen",
+          "cost": 101,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "weathervane",
+          "title": "Riesige Wetterfahne aufstellen",
+          "cost": 107,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "telescope2",
+          "title": "Fernrohr aufbauen",
+          "cost": 113,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "windheart",
+          "title": "Herz der Winde finden",
+          "cost": 119,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_tablemount",
+      "museum": "Das Herz der Winde vom Gipfel des Tafelbergs. In seinem Glas drehen sich kleine Wolken.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "chalkdesert",
+      "title": "Kristallwüste",
+      "intro": "Weiße Kalkfelsen wie Pilze und Wellen. Nachts leuchten hier mehr Sterne als irgendwo sonst.",
+      "outro": "Das Sternenarchiv zeigt eine Station, die in den Wolken schwebt.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_chalkdesert"
+      ],
+      "tasks": [
+        {
+          "id": "starcamp",
+          "title": "Sternenlager aufbauen",
+          "cost": 90,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "foxden",
+          "title": "Wüstenfuchs-Station einrichten",
+          "cost": 96,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "chalkarch",
+          "title": "Kalkbogen sichern",
+          "cost": 102,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "dunebuggy",
+          "title": "Wüstenbuggy reparieren",
+          "cost": 108,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "starmap",
+          "title": "Sternenkarte zeichnen",
+          "cost": 114,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "stararchive",
+          "title": "Sternenarchiv öffnen",
+          "cost": 120,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_chalkdesert",
+      "museum": "Die Krone der Sterne aus dem letzten Windarchiv. Jeder Kristall zeigt ein Sternbild.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "cloudport",
+      "title": "Wolkenhafen",
+      "intro": "Eine Station aus Ballons und Holzstegen, die hoch über den Wolken schwebt.",
+      "outro": "Das größte Windarchiv zeigt eine Kette aus Inseln – den Ort, an dem alle Karten entstanden.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_cloudport"
+      ],
+      "tasks": [
+        {
+          "id": "dock2",
+          "title": "Ballonhafen ausbauen",
+          "cost": 91,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "gondola2",
+          "title": "Gondelbrücke spannen",
+          "cost": 97,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "windgarden",
+          "title": "Windgarten anlegen",
+          "cost": 103,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "signalfire",
+          "title": "Signalfeuer entzünden",
+          "cost": 109,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "mapworkshop",
+          "title": "Kartenstube einrichten",
+          "cost": 115,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "greatarchive",
+          "title": "Großes Windarchiv öffnen",
+          "cost": 121,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_cloudport",
+      "museum": "Die Krone der Lüfte aus dem Großen Windarchiv. Sie ist so leicht, dass sie fast schwebt.",
+      "minApp": "0.20.0",
+      "season": 3
+    },
+    {
+      "id": "turtlebeach",
+      "title": "Schildkrötenstrand",
+      "intro": "Ein weißer Strand, auf dem nachts Schildkröten ihre Eier ablegen. Die erste Insel im Ring.",
+      "outro": "Die Schildkröten schlüpfen! Und Ama zeigt eine Insel, die nach Zimt duftet.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_turtlebeach"
+      ],
+      "tasks": [
+        {
+          "id": "ranger",
+          "title": "Ranger-Station bauen",
+          "cost": 92,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "nestfence",
+          "title": "Nester schützen",
+          "cost": 98,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "outrigger",
+          "title": "Auslegerboot anlegen",
+          "cost": 104,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "palmhut",
+          "title": "Palmenhütte errichten",
+          "cost": 110,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "lanterns2",
+          "title": "Strandlaternen aufstellen",
+          "cost": 116,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "shellgate",
+          "title": "Muscheltor freilegen",
+          "cost": 122,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_turtlebeach",
+      "museum": "Die goldene Schildkröte vom ersten Inselstrand. Sie trägt die ganze Inselkette auf ihrem Panzer.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "spiceisle",
+      "title": "Gewürzinsel",
+      "intro": "Vanille, Zimt und Muskat – die ganze Insel duftet. Auf dem Markt wird gehandelt und gelacht.",
+      "outro": "Ein Händler kauft eine alte Schatzkarte. Sie zeigt eine Bucht voller Piraten-Geschichten.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_spiceisle"
+      ],
+      "tasks": [
+        {
+          "id": "spicemarket",
+          "title": "Gewürzmarkt aufbauen",
+          "cost": 93,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "vanilla",
+          "title": "Vanillegarten anlegen",
+          "cost": 99,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "dryhouse",
+          "title": "Trockenhaus errichten",
+          "cost": 105,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "spicemill",
+          "title": "Gewürzmühle reparieren",
+          "cost": 111,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "dhow",
+          "title": "Handelsschiff beladen",
+          "cost": 117,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "spicetemple",
+          "title": "Gewürztempel öffnen",
+          "cost": 123,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_spiceisle",
+      "museum": "Der goldene Gewürzbaum aus dem Tempel der Gewürzinsel. An seinen Zweigen hängen winzige Muskatnüsse aus Bernstein.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "piratecove",
+      "title": "Piratenbucht",
+      "intro": "Eine versteckte Bucht mit einer alten Festung. Hier sollen Piraten ihre Karten versteckt haben.",
+      "outro": "Im Turm der Festung lag die Karte der Vogelinsel – mit einem Kreuz darauf.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_piratecove"
+      ],
+      "tasks": [
+        {
+          "id": "fortgate",
+          "title": "Festungstor reparieren",
+          "cost": 94,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "cannons",
+          "title": "Alte Kanonen putzen",
+          "cost": 100,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "jollyship",
+          "title": "Piratenschiff-Wrack sichern",
+          "cost": 106,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "tavern",
+          "title": "Hafentaverne einrichten",
+          "cost": 112,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "treasurecave",
+          "title": "Schatzhöhle sichern",
+          "cost": 118,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "fortower",
+          "title": "Festungsturm öffnen",
+          "cost": 124,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_piratecove",
+      "museum": "Der Kapitänshut mit Goldborte aus dem Festungsturm. Kiko trägt ihn manchmal heimlich.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "birdisle",
+      "title": "Vogelinsel",
+      "intro": "Tausende Seevögel auf steilen Felsen. Das Kreuz auf der Karte liegt genau hier.",
+      "outro": "Unter dem Leuchtturm lag kein Gold, sondern ein Kompass, der zur Perlenlagune zeigt.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_birdisle"
+      ],
+      "tasks": [
+        {
+          "id": "birdhut",
+          "title": "Vogelwarte bauen",
+          "cost": 95,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "cliffpath",
+          "title": "Klippenpfad sichern",
+          "cost": 101,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "puffins",
+          "title": "Papageitaucher-Nistkästen aufhängen",
+          "cost": 107,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "lighthouse2",
+          "title": "Leuchtturm reparieren",
+          "cost": 113,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "foghorn",
+          "title": "Nebelhorn aufstellen",
+          "cost": 119,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "xmark",
+          "title": "Kreuz auf der Karte ausgraben",
+          "cost": 125,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_birdisle",
+      "museum": "Der Kompass der Seefahrer, gefunden unter dem Kreuz auf der Karte. Seine Nadel zeigt nicht nach Norden, sondern zur nächsten Insel.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "pearllagoon",
+      "title": "Perlenlagune",
+      "intro": "Eine stille Lagune, Pfahlhäuser im Wasser und Perlentaucher, die lachen und singen.",
+      "outro": "Die schönste Perle trägt ein Zeichen: einen Kokoswald mit Häusern in den Bäumen.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_pearllagoon"
+      ],
+      "tasks": [
+        {
+          "id": "lagoonhut",
+          "title": "Pfahlhaus bauen",
+          "cost": 96,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "pearlfarm",
+          "title": "Perlenfarm anlegen",
+          "cost": 102,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "glassboat",
+          "title": "Glasbodenboot einsetzen",
+          "cost": 108,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "divers",
+          "title": "Taucherplattform bauen",
+          "cost": 114,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "canoerace",
+          "title": "Kanurennen ausrichten",
+          "cost": 120,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "pearlshrine",
+          "title": "Perlenschrein öffnen",
+          "cost": 126,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_pearllagoon",
+      "museum": "Die Perle des Ozeans aus dem Schrein der Lagune. In ihr schimmert die ganze Inselkette.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "coconutgrove",
+      "title": "Kokoswald",
+      "intro": "Ein Dorf in den Baumkronen eines Kokoswaldes, verbunden durch Hängebrücken.",
+      "outro": "Vom höchsten Baumhaus sieht man rauchende Gipfel: die Feuerinsel.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_coconutgrove"
+      ],
+      "tasks": [
+        {
+          "id": "treehouse2",
+          "title": "Baumhaus bauen",
+          "cost": 97,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "hammocks",
+          "title": "Hängematten aufhängen",
+          "cost": 103,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "coconutpress",
+          "title": "Kokospresse bauen",
+          "cost": 109,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "ropebridge",
+          "title": "Baumbrücke spannen",
+          "cost": 115,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "zipline",
+          "title": "Seilrutsche anlegen",
+          "cost": 121,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "treetop",
+          "title": "Höchstes Baumhaus erreichen",
+          "cost": 127,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_coconutgrove",
+      "museum": "Die Krone der Palmen aus dem höchsten Baumhaus. Sie ist aus goldenen Palmblättern geflochten.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "fireisle",
+      "title": "Feuerinsel",
+      "intro": "Ein aktiver Vulkan, schwarze Lavafelder und heiße Quellen. Hier gehen wir nur mit Abstand hin.",
+      "outro": "Am Rand des Lavafeldes klingt ein Lied aus Stein. Es kommt von der Insel der Musik.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_fireisle"
+      ],
+      "tasks": [
+        {
+          "id": "safehut",
+          "title": "Sichere Hütte bauen",
+          "cost": 98,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "lavawatch",
+          "title": "Lavawarte errichten",
+          "cost": 104,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "hotbath",
+          "title": "Heiße Quelle fassen",
+          "cost": 110,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "obsidian",
+          "title": "Obsidian-Werkstatt einrichten",
+          "cost": 116,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "helipad2",
+          "title": "Hubschrauberplatz anlegen",
+          "cost": 122,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "firegate",
+          "title": "Feuertor erforschen",
+          "cost": 128,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_fireisle",
+      "museum": "Das Herz des Feuers vom Rand des Lavafeldes. Es wurde aus Lava und Glas geformt – und ist immer warm.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "musicisle",
+      "title": "Insel der Musik",
+      "intro": "Auf dieser Insel pfeifen die Felsen im Wind, und jeden Abend wird getrommelt und getanzt.",
+      "outro": "Das Steinlied ist entschlüsselt. Es ist eine Wegbeschreibung zum Atoll der Seefahrer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_musicisle"
+      ],
+      "tasks": [
+        {
+          "id": "drums",
+          "title": "Trommelplatz bauen",
+          "cost": 99,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "stage2",
+          "title": "Festbühne errichten",
+          "cost": 105,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "windstones",
+          "title": "Pfeifsteine säubern",
+          "cost": 111,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "feasthall",
+          "title": "Festhalle aufbauen",
+          "cost": 117,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "lantern3",
+          "title": "Lampions aufhängen",
+          "cost": 123,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "stonesong",
+          "title": "Steinlied entschlüsseln",
+          "cost": 129,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_musicisle",
+      "museum": "Die Harfe des Windes von der Insel der Musik. Sie spielt das Steinlied, wenn der Wind vom Meer kommt.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "atoll",
+      "title": "Atoll der Seefahrer",
+      "intro": "Ein Ring aus Korallen mitten im Ozean. Hier lernten die alten Seefahrer, nach den Sternen zu segeln.",
+      "outro": "Der Sternenkompass zeigt die letzte Insel: die Kartenwerkstatt.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_atoll"
+      ],
+      "tasks": [
+        {
+          "id": "canoehouse",
+          "title": "Bootshaus bauen",
+          "cost": 100,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "starcompass",
+          "title": "Sternenkompass legen",
+          "cost": 106,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "navschool",
+          "title": "Seefahrerschule einrichten",
+          "cost": 112,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "weatherfish",
+          "title": "Fischwetter-Station aufstellen",
+          "cost": 118,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "voyagecanoe",
+          "title": "Reisekanu bauen",
+          "cost": 124,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "navigatorstone",
+          "title": "Stein der Seefahrer finden",
+          "cost": 130,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_atoll",
+      "museum": "Der Stern der Seefahrer vom Atoll. Mit ihm fanden die alten Seefahrer jede Insel – ganz ohne Kompass.",
+      "minApp": "0.20.0",
+      "season": 4
+    },
+    {
+      "id": "mapworkshop",
+      "title": "Die Kartenwerkstatt",
+      "intro": "Die letzte Insel. Hier haben die alten Seefahrer alle Karten der Welt gezeichnet.",
+      "outro": "Das Team hinterlässt seine eigene Karte. Und eine neue Reise wartet schon.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_mapworkshop"
+      ],
+      "tasks": [
+        {
+          "id": "harbor3",
+          "title": "Hafen der Werkstatt öffnen",
+          "cost": 101,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "papermill",
+          "title": "Papiermühle reparieren",
+          "cost": 107,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "inkhouse",
+          "title": "Tintenhaus einrichten",
+          "cost": 113,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "starhall",
+          "title": "Sternensaal freilegen",
+          "cost": 119,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "globe",
+          "title": "Riesigen Globus aufstellen",
+          "cost": 125,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "greatmap",
+          "title": "Die große Karte vollenden",
+          "cost": 131,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_mapworkshop",
+      "museum": "Die Karte der Welt aus der Kartenwerkstatt. Sie zeigt jeden Ort, an dem das Team je war – und einen, an dem noch niemand war.",
+      "minApp": "0.20.0",
+      "season": 4
     }
   ],
   "story": {
@@ -2625,6 +4005,1550 @@
         "who": "helene",
         "text": "Mein Gewächshaus wächst immer noch. Kommt, ich habe Erdbeeren für euch."
       }
+    ],
+    "start:steppe": [
+      {
+        "who": "helene",
+        "text": "Meine Karte zeigt Windarchive. Uralte Stationen, die jeden Wind aufgezeichnet haben. Das erste steht hier in der Steppe."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ihr habt ja keine Ahnung, wie lange ich mir diese Reise mit dir gewünscht habe, Helene."
+      }
+    ],
+    "yurt": [
+      {
+        "who": "lena",
+        "text": "Die Jurte steht. Drinnen ist es warm, auch wenn draußen der Wind pfeift."
+      },
+      {
+        "who": "mira",
+        "text": "Die Nomaden haben uns Tee mit Milch gebracht. Und Käse, sehr salzig."
+      }
+    ],
+    "horses": [
+      {
+        "who": "tom",
+        "text": "Die Koppel ist eingezäunt. Die Pferde sind klein, aber zäh."
+      },
+      {
+        "who": "viktor",
+        "text": "Das braune dort hat Tom gerade angeknabbert. Freundschaftlich, glaube ich."
+      }
+    ],
+    "falcon": [
+      {
+        "who": "mira",
+        "text": "Der Falknerplatz ist fertig. Der Adler der Nomaden heißt Wolke."
+      },
+      {
+        "who": "lena",
+        "text": "Er beobachtet uns die ganze Zeit. Sehr aufmerksam."
+      }
+    ],
+    "balloon": [
+      {
+        "who": "juri",
+        "text": "Hallo! Ich bin Juri. Ich bin mit dem Ballon gelandet – mehr oder weniger absichtlich."
+      },
+      {
+        "who": "tom",
+        "text": "Du bist in unseren Proviant gelandet, Juri."
+      },
+      {
+        "who": "juri",
+        "text": "Dafür kann ich euch mitnehmen. Mein Ballon fliegt überallhin, wo der Wind will."
+      }
+    ],
+    "windmast": [
+      {
+        "who": "tom",
+        "text": "Der Windmast steht. Er misst jeden Windstoß."
+      },
+      {
+        "who": "helene",
+        "text": "Jetzt kann das Archiv uns hören."
+      }
+    ],
+    "archive1": [
+      {
+        "who": "helene",
+        "text": "Das Windarchiv ist offen. Tausende Tontafeln mit Windzeichen!"
+      },
+      {
+        "who": "juri",
+        "text": "Und da steht ein Mann mit Krawatte und Klemmbrett. Er sagt, das Archiv gehört jetzt der Wolkenwerk AG."
+      }
+    ],
+    "visit:steppe": [
+      {
+        "who": "juri",
+        "text": "Hier bin ich in euren Proviant gelandet. Bester Absturz meines Lebens."
+      }
+    ],
+    "start:saltflat": [
+      {
+        "who": "juri",
+        "text": "Festhalten! Ich lande auf dem Salz. Es ist so glatt, dass man die Wolken darin sieht."
+      },
+      {
+        "who": "mira",
+        "text": "Es sieht aus, als würden wir im Himmel stehen."
+      }
+    ],
+    "salthotel": [
+      {
+        "who": "lena",
+        "text": "Das Salzhaus steht. Die Wände sind aus Salzblöcken, sogar die Betten."
+      },
+      {
+        "who": "tom",
+        "text": "Nicht ablecken, Tom. Ich weiß, du willst es."
+      }
+    ],
+    "mirrorpath": [
+      {
+        "who": "viktor",
+        "text": "Der Pfad ist markiert. Sonst verliert man hier die Orientierung."
+      },
+      {
+        "who": "helene",
+        "text": "Alles sieht gleich aus. Darum haben die Alten Steine aufgestellt."
+      }
+    ],
+    "saltcamels": [
+      {
+        "who": "tom",
+        "text": "Die Kameltränke ist fertig. Die Salzkarawane macht Rast."
+      },
+      {
+        "who": "mira",
+        "text": "Und kein einziges Kamel ist so grimmig wie Kurt."
+      }
+    ],
+    "weatherst": [
+      {
+        "who": "tom",
+        "text": "Die Wetterstation zeigt: Hier weht der Wind in Kreisen."
+      },
+      {
+        "who": "helene",
+        "text": "Genau so steht es auf den Tafeln aus der Steppe."
+      }
+    ],
+    "saltmine": [
+      {
+        "who": "lena",
+        "text": "Der Salzstollen ist gesichert. Drinnen glitzern die Wände rosa."
+      },
+      {
+        "who": "juri",
+        "text": "Der Mann mit dem Klemmbrett war schon hier. Er hat einen Zettel hinterlassen: „Betreten verboten. Wolkenwerk AG.“"
+      }
+    ],
+    "mirage": [
+      {
+        "who": "mira",
+        "text": "Die Fata Morgana zeigt dampfende Quellen am Horizont."
+      },
+      {
+        "who": "helene",
+        "text": "Kein Trugbild. Die Alten haben sie absichtlich so gezeigt. Dort liegt das nächste Archiv."
+      }
+    ],
+    "visit:saltflat": [
+      {
+        "who": "mira",
+        "text": "Wenn es geregnet hat, spiegelt sich hier der ganze Himmel. Ich könnte stundenlang zuschauen."
+      }
+    ],
+    "start:geysers": [
+      {
+        "who": "juri",
+        "text": "Achtung, heißer Dampf! Ich lande lieber am Rand."
+      },
+      {
+        "who": "lena",
+        "text": "Kluge Entscheidung, Juri. Diesmal."
+      }
+    ],
+    "boardwalk2": [
+      {
+        "who": "tom",
+        "text": "Die Holzstege führen sicher über die Quellen."
+      },
+      {
+        "who": "mira",
+        "text": "Die Becken leuchten türkis, orange und gelb. Wie gemalt!"
+      }
+    ],
+    "thermalhut": [
+      {
+        "who": "lena",
+        "text": "Die Thermalhütte wird von der Erde geheizt. Kostenlos und gemütlich."
+      },
+      {
+        "who": "viktor",
+        "text": "Ich habe ein Bad im warmen Becken genommen. Ich bleibe hier."
+      }
+    ],
+    "geyserclock": [
+      {
+        "who": "tom",
+        "text": "Die Geysiruhr sagt genau, wann die große Fontäne springt."
+      },
+      {
+        "who": "helene",
+        "text": "Alle siebzig Minuten. Pünktlicher als jeder Zug."
+      }
+    ],
+    "steamlab": [
+      {
+        "who": "mira",
+        "text": "Im Dampflabor wachsen Algen, die Hitze lieben."
+      },
+      {
+        "who": "helene",
+        "text": "Und die alten Wetterzeichen sind in den Sinter geritzt."
+      }
+    ],
+    "balloondock": [
+      {
+        "who": "juri",
+        "text": "Der Ballonmast steht! Mein Ballon wird jetzt nicht mehr weggeweht."
+      },
+      {
+        "who": "tom",
+        "text": "Schade. Das war immer so unterhaltsam."
+      }
+    ],
+    "steamarchive": [
+      {
+        "who": "helene",
+        "text": "Das Dampfarchiv ist frei. Es zeigt einen Wald, in dem der Wind Musik macht."
+      },
+      {
+        "who": "juri",
+        "text": "Und Dr. Nebel von der Wolkenwerk AG hat seinen Hut in die Fontäne fallen lassen. Er war sehr wütend."
+      }
+    ],
+    "visit:geysers": [
+      {
+        "who": "tom",
+        "text": "Die große Fontäne springt immer noch alle siebzig Minuten. Ich habe sie mitgezählt."
+      }
+    ],
+    "start:bamboo": [
+      {
+        "who": "mira",
+        "text": "Hört ihr das? Der Wald singt!"
+      },
+      {
+        "who": "helene",
+        "text": "Das sind die Windglocken der Alten. Manche hängen seit Jahrhunderten hier."
+      }
+    ],
+    "bridgeb": [
+      {
+        "who": "lena",
+        "text": "Die Hängebrücke ist geknüpft. Sie schwingt ein bisschen."
+      },
+      {
+        "who": "tom",
+        "text": "Ein bisschen sehr."
+      }
+    ],
+    "teahouseb": [
+      {
+        "who": "viktor",
+        "text": "Das Teehaus aus Bambus ist fertig. Leicht und luftig."
+      },
+      {
+        "who": "helene",
+        "text": "Und der grüne Tee hier ist der beste, den ich je getrunken habe."
+      }
+    ],
+    "pandas": [
+      {
+        "who": "mira",
+        "text": "In der Pandastation lebt ein Pandababy. Es schläft fast den ganzen Tag."
+      },
+      {
+        "who": "tom",
+        "text": "Endlich jemand, der mich versteht."
+      }
+    ],
+    "chimes": [
+      {
+        "who": "juri",
+        "text": "Die Windglocken hängen. Wenn mein Ballon vorbeifliegt, spielen sie ein Lied."
+      },
+      {
+        "who": "helene",
+        "text": "Jede Glocke hat einen eigenen Ton. Zusammen sind sie eine Karte."
+      }
+    ],
+    "watermill": [
+      {
+        "who": "tom",
+        "text": "Die Wassermühle dreht sich wieder."
+      },
+      {
+        "who": "lena",
+        "text": "Und Dr. Nebel ist in den Mühlbach gefallen. Er hat jetzt nasse Akten."
+      }
+    ],
+    "windtemple": [
+      {
+        "who": "helene",
+        "text": "Der Windtempel ist offen. Die Glocken spielen eine Melodie."
+      },
+      {
+        "who": "mira",
+        "text": "Sie klingt nach Wasser, nach Nebel … nach Reisfeldern an einem Berg."
+      }
+    ],
+    "visit:bamboo": [
+      {
+        "who": "mira",
+        "text": "Das Pandababy ist größer geworden. Es schläft trotzdem noch den ganzen Tag."
+      }
+    ],
+    "start:terraces": [
+      {
+        "who": "juri",
+        "text": "Wir fliegen über den Nebel – und darunter liegen grüne Treppen bis zum Tal!"
+      },
+      {
+        "who": "lena",
+        "text": "Reisterrassen. Jahrhunderte alt und immer noch bewirtschaftet."
+      }
+    ],
+    "waterwheel": [
+      {
+        "who": "tom",
+        "text": "Das Wasserrad schöpft Wasser auf die oberen Felder."
+      },
+      {
+        "who": "mira",
+        "text": "Die Bauern haben uns zum Dank Reiskuchen gebracht."
+      }
+    ],
+    "stiltbarn": [
+      {
+        "who": "viktor",
+        "text": "Der Reisspeicher steht auf Stelzen. Da kommt kein Ungeziefer ran."
+      },
+      {
+        "who": "lena",
+        "text": "Und kein Regen."
+      }
+    ],
+    "steps": [
+      {
+        "who": "lena",
+        "text": "Die Steintreppen sind ausgebessert. Jetzt rutscht niemand mehr."
+      },
+      {
+        "who": "tom",
+        "text": "Außer mir. Zweimal."
+      }
+    ],
+    "ducks": [
+      {
+        "who": "mira",
+        "text": "Im Entenhof schnattert es laut. Die Enten fressen die Schnecken auf den Feldern."
+      },
+      {
+        "who": "helene",
+        "text": "Ein kluges altes System. Ganz ohne Gift."
+      }
+    ],
+    "mistcatcher": [
+      {
+        "who": "tom",
+        "text": "Die Nebelfänger fangen Wassertropfen aus der Luft."
+      },
+      {
+        "who": "juri",
+        "text": "Dr. Nebel wollte sie patentieren. Die Bauern haben ihn ausgelacht."
+      }
+    ],
+    "mistarchive": [
+      {
+        "who": "helene",
+        "text": "Das Nebelarchiv ist offen. Die Tafeln zeigen einen Fjord mit einer Kirche aus Holz."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und eine Notiz: „Das Herz der Winde schlägt im Norden.“"
+      }
+    ],
+    "visit:terraces": [
+      {
+        "who": "lena",
+        "text": "Die Steintreppen halten immer noch. Tom rutscht trotzdem jedes Mal aus."
+      }
+    ],
+    "start:fjord": [
+      {
+        "who": "juri",
+        "text": "Der Fjord ist eng. Ich fliege ganz vorsichtig zwischen den Felsen durch."
+      },
+      {
+        "who": "tom",
+        "text": "Bitte nicht wieder in den Proviant, Juri."
+      }
+    ],
+    "pier2": [
+      {
+        "who": "lena",
+        "text": "Der Bootssteg steht. Das Wasser ist hier hundert Meter tief."
+      },
+      {
+        "who": "mira",
+        "text": "Und eiskalt. Aber kristallklar."
+      }
+    ],
+    "turfhut": [
+      {
+        "who": "viktor",
+        "text": "Das Grassodenhaus ist fertig. Auf dem Dach wächst Gras."
+      },
+      {
+        "who": "tom",
+        "text": "Und eine Ziege. Wie ist die da hochgekommen?"
+      }
+    ],
+    "longship": [
+      {
+        "who": "tom",
+        "text": "Das Wikingerboot schwimmt wieder!"
+      },
+      {
+        "who": "juri",
+        "text": "Dr. Nebel wollte es kaufen. Die Leute im Dorf haben Nein gesagt."
+      }
+    ],
+    "fishrack": [
+      {
+        "who": "mira",
+        "text": "Am Gestell trocknet der Fisch im Wind."
+      },
+      {
+        "who": "helene",
+        "text": "Hier ist der Wind ein Freund. Er macht den Fisch haltbar für den ganzen Winter."
+      }
+    ],
+    "falls": [
+      {
+        "who": "tom",
+        "text": "Die Turbine am Wasserfall liefert Strom für das ganze Dorf."
+      },
+      {
+        "who": "lena",
+        "text": "Und unsere Laternen leuchten die ganze Nacht."
+      }
+    ],
+    "stavechurch": [
+      {
+        "who": "helene",
+        "text": "In der Stabkirche hängt ein altes Segel. Darauf ist eine Karte gemalt."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das Land des Nordlichts. Dort soll das Herz der Winde sein."
+      }
+    ],
+    "visit:fjord": [
+      {
+        "who": "viktor",
+        "text": "Die Ziege steht immer noch auf dem Grasdach. Niemand weiß, wie sie da hochkommt."
+      }
+    ],
+    "start:tundra": [
+      {
+        "who": "mira",
+        "text": "Seht nur! Grünes Licht am Himmel! Das Nordlicht!"
+      },
+      {
+        "who": "helene",
+        "text": "Die Alten haben es „Wind aus Licht“ genannt. Hier ist das größte Archiv des Nordens."
+      }
+    ],
+    "lavvu": [
+      {
+        "who": "lena",
+        "text": "Das Zelt der Rentierhirten steht. Es ist erstaunlich warm darin."
+      },
+      {
+        "who": "juri",
+        "text": "Sie haben uns Rentiersuppe gekocht. Sie schmeckt nach Wald."
+      }
+    ],
+    "reindeer": [
+      {
+        "who": "mira",
+        "text": "Die Rentierkoppel ist fertig. Ein kleines Rentier folgt mir überall hin."
+      },
+      {
+        "who": "tom",
+        "text": "Du hast jetzt einen Fan, Mira."
+      }
+    ],
+    "sauna2": [
+      {
+        "who": "viktor",
+        "text": "Die Sauna ist geheizt. Danach springen wir in den Schnee."
+      },
+      {
+        "who": "tom",
+        "text": "Danach springst DU in den Schnee, Viktor."
+      }
+    ],
+    "skytower": [
+      {
+        "who": "tom",
+        "text": "Der Himmelsturm steht. Von oben sieht man das Nordlicht noch besser."
+      },
+      {
+        "who": "helene",
+        "text": "Und die Zeichen am Himmel. Sie bewegen sich wie Schrift."
+      }
+    ],
+    "icebar": [
+      {
+        "who": "juri",
+        "text": "Die Eisbar ist fertig! Gläser aus Eis, Stühle aus Eis …"
+      },
+      {
+        "who": "lena",
+        "text": "Und Dr. Nebel ist auf dem Eisboden ausgerutscht. Schon wieder."
+      }
+    ],
+    "lightarchive": [
+      {
+        "who": "helene",
+        "text": "Das Lichtarchiv ist offen. Das Nordlicht zeigt einen Berg mit flachem Gipfel."
+      },
+      {
+        "who": "albrecht",
+        "text": "Über den Wolken. Das Herz der Winde ist ganz nah."
+      }
+    ],
+    "visit:tundra": [
+      {
+        "who": "mira",
+        "text": "Das kleine Rentier erkennt mich immer noch. Es kommt sofort angelaufen."
+      }
+    ],
+    "start:tablemount": [
+      {
+        "who": "juri",
+        "text": "Wir fliegen durch die Wolkendecke … und oben ist strahlender Sonnenschein!"
+      },
+      {
+        "who": "lena",
+        "text": "Ein Tafelberg. Oben flach wie ein Tisch."
+      }
+    ],
+    "cablecar2": [
+      {
+        "who": "tom",
+        "text": "Die Seilbahn bringt uns sicher nach oben."
+      },
+      {
+        "who": "viktor",
+        "text": "Juri wollte lieber fliegen. Bei diesem Wind? Nein danke."
+      }
+    ],
+    "cloudhut": [
+      {
+        "who": "lena",
+        "text": "Die Wolkenhütte steht am Rand. Unter uns liegt ein weißes Meer."
+      },
+      {
+        "who": "mira",
+        "text": "Ich möchte am liebsten in die Wolken springen."
+      }
+    ],
+    "rareplants": [
+      {
+        "who": "mira",
+        "text": "Hier wachsen Pflanzen, die es nirgendwo sonst gibt!"
+      },
+      {
+        "who": "helene",
+        "text": "Der Berg ist eine Insel über den Wolken. Seit Jahrtausenden."
+      }
+    ],
+    "weathervane": [
+      {
+        "who": "tom",
+        "text": "Die riesige Wetterfahne dreht sich. Sie zeigt immer auf das Archiv."
+      },
+      {
+        "who": "juri",
+        "text": "Dr. Nebel ist mit der Seilbahn hochgekommen. Er sieht ziemlich müde aus."
+      }
+    ],
+    "telescope2": [
+      {
+        "who": "helene",
+        "text": "Durch das Fernrohr sieht man bis zum Meer."
+      },
+      {
+        "who": "lena",
+        "text": "Und Dr. Nebel fragt, ob er mal durchschauen darf. Ganz höflich."
+      }
+    ],
+    "windheart": [
+      {
+        "who": "helene",
+        "text": "Das Herz der Winde! Ein Glas, in dem sich Wolken drehen."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und Dr. Nebel sagt, er hört auf. Er wollte nur einmal etwas Großes finden."
+      },
+      {
+        "who": "mira",
+        "text": "Die Sterne zeigen eine weiße Wüste. Ein letztes Archiv fehlt noch."
+      }
+    ],
+    "visit:tablemount": [
+      {
+        "who": "helene",
+        "text": "Hier oben über den Wolken fühlt man sich, als wäre man allein auf der Welt. Herrlich."
+      }
+    ],
+    "start:chalkdesert": [
+      {
+        "who": "mira",
+        "text": "Die Felsen sehen aus wie riesige weiße Pilze!"
+      },
+      {
+        "who": "helene",
+        "text": "Kalkstein, vom Wind geformt. Der Wind ist hier ein Bildhauer."
+      }
+    ],
+    "starcamp": [
+      {
+        "who": "lena",
+        "text": "Das Sternenlager steht. Heute Nacht schlafen wir unter freiem Himmel."
+      },
+      {
+        "who": "juri",
+        "text": "Ich habe noch nie so viele Sterne gesehen."
+      }
+    ],
+    "foxden": [
+      {
+        "who": "mira",
+        "text": "Die Wüstenfuchs-Station ist fertig. Die Füchse haben riesige Ohren."
+      },
+      {
+        "who": "tom",
+        "text": "Einer hat meine Socke geklaut."
+      }
+    ],
+    "chalkarch": [
+      {
+        "who": "viktor",
+        "text": "Der Kalkbogen ist gesichert. Darunter ist es kühl."
+      },
+      {
+        "who": "lena",
+        "text": "Und darin sind Zeichen eingeritzt, die wie Sterne aussehen."
+      }
+    ],
+    "dunebuggy": [
+      {
+        "who": "tom",
+        "text": "Der Wüstenbuggy fährt wieder!"
+      },
+      {
+        "who": "juri",
+        "text": "Dr. Nebel hat geholfen. Er ist richtig gut mit Motoren."
+      }
+    ],
+    "starmap": [
+      {
+        "who": "helene",
+        "text": "Die Sternenkarte ist fertig. Alle Archive passen zusammen!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Steppe, Salz, Dampf, Bambus, Nebel, Fjord, Licht, Gipfel – und Sterne."
+      }
+    ],
+    "stararchive": [
+      {
+        "who": "helene",
+        "text": "Das Sternenarchiv ist offen. Die Sterne zeigen eine Station, die in den Wolken schwebt."
+      },
+      {
+        "who": "juri",
+        "text": "In den Wolken? Das ist mein Revier! Ich bringe euch hin."
+      }
+    ],
+    "visit:chalkdesert": [
+      {
+        "who": "tom",
+        "text": "Der Wüstenfuchs mit meiner Socke wohnt immer noch hier. Er trägt sie jetzt als Kissen."
+      }
+    ],
+    "start:cloudport": [
+      {
+        "who": "juri",
+        "text": "Da ist er! Der Wolkenhafen! Ballons, Stege, alles schwebt!"
+      },
+      {
+        "who": "albrecht",
+        "text": "Ich hätte nie gedacht, dass ich in meinem Alter noch über den Wolken stehe."
+      }
+    ],
+    "dock2": [
+      {
+        "who": "juri",
+        "text": "Der Ballonhafen ist ausgebaut. Mein Ballon hat endlich einen richtigen Platz."
+      },
+      {
+        "who": "tom",
+        "text": "Und landet zum ersten Mal ohne Absturz."
+      }
+    ],
+    "gondola2": [
+      {
+        "who": "lena",
+        "text": "Die Gondelbrücke verbindet die Plattformen."
+      },
+      {
+        "who": "mira",
+        "text": "Nicht nach unten schauen. Da sind nur Wolken."
+      }
+    ],
+    "windgarden": [
+      {
+        "who": "mira",
+        "text": "Im Windgarten drehen sich hunderte bunte Windräder."
+      },
+      {
+        "who": "helene",
+        "text": "Jedes Windrad misst einen anderen Wind. Wie ein lebendiges Archiv."
+      }
+    ],
+    "signalfire": [
+      {
+        "who": "tom",
+        "text": "Das Signalfeuer brennt. Man sieht es bis zum Meer."
+      },
+      {
+        "who": "viktor",
+        "text": "Dr. Nebel winkt von seinem eigenen Ballon. Er bringt Kuchen mit."
+      }
+    ],
+    "mapworkshop": [
+      {
+        "who": "helene",
+        "text": "In der Kartenstube legen wir alle Archive zusammen."
+      },
+      {
+        "who": "lena",
+        "text": "Und Dr. Nebel zeichnet mit. Er hat eine sehr ruhige Hand."
+      }
+    ],
+    "greatarchive": [
+      {
+        "who": "helene",
+        "text": "Das Große Windarchiv! Es zeigt eine Kette aus Inseln im Meer."
+      },
+      {
+        "who": "albrecht",
+        "text": "Dort sind alle Karten entstanden. Die Sternkarten, die Steintafeln, die Windarchive."
+      },
+      {
+        "who": "juri",
+        "text": "Dann segeln wir! Ich kenne eine Kapitänin, die jede Insel kennt."
+      }
+    ],
+    "visit:cloudport": [
+      {
+        "who": "juri",
+        "text": "Mein Ballon hat hier endlich einen festen Platz. Ich lande trotzdem jedes Mal ein bisschen schief."
+      }
+    ],
+    "start:turtlebeach": [
+      {
+        "who": "ama",
+        "text": "Willkommen an Bord! Ich bin Kapitänin Ama. Und das hier ist Kiko, mein Papagei. Er redet zu viel."
+      },
+      {
+        "who": "juri",
+        "text": "Ama kennt jede Insel im Ring. Ich habe ihr schon alles erzählt."
+      }
+    ],
+    "ranger": [
+      {
+        "who": "lena",
+        "text": "Die Ranger-Station steht. Von hier aus beschützen wir die Nester."
+      },
+      {
+        "who": "ama",
+        "text": "Die Schildkröten kommen seit tausend Jahren an diesen Strand. Genau wie die alten Seefahrer."
+      }
+    ],
+    "nestfence": [
+      {
+        "who": "mira",
+        "text": "Die Nester sind geschützt. Über zweihundert Eier!"
+      },
+      {
+        "who": "tom",
+        "text": "Und Kiko sitzt auf dem Zaun und passt auf. Er schimpft jeden Krebs weg."
+      }
+    ],
+    "outrigger": [
+      {
+        "who": "ama",
+        "text": "Mein Auslegerboot liegt sicher am Strand. Es ist schneller als jedes Motorboot."
+      },
+      {
+        "who": "viktor",
+        "text": "Das glaube ich erst, wenn ich es sehe."
+      }
+    ],
+    "palmhut": [
+      {
+        "who": "tom",
+        "text": "Die Palmenhütte ist fertig. Sie riecht nach Kokos."
+      },
+      {
+        "who": "helene",
+        "text": "Hier könnte ich auch dreißig Jahre bleiben."
+      }
+    ],
+    "lanterns2": [
+      {
+        "who": "lena",
+        "text": "Die Strandlaternen leuchten gedämpft, damit die kleinen Schildkröten den Weg zum Meer finden."
+      },
+      {
+        "who": "mira",
+        "text": "Sie gehen zum Mondlicht. Wir dürfen sie nicht verwirren."
+      }
+    ],
+    "shellgate": [
+      {
+        "who": "albrecht",
+        "text": "Hinter den Dünen steht ein Tor aus Muscheln. Mit denselben Zeichen wie überall."
+      },
+      {
+        "who": "ama",
+        "text": "Das ist das Zeichen der Kartenmacher. Ihre Spur führt zur Gewürzinsel. Riecht ihr den Zimt?"
+      }
+    ],
+    "visit:turtlebeach": [
+      {
+        "who": "mira",
+        "text": "Jedes Jahr kommen die Schildkröten zurück an diesen Strand. Ein bisschen wie wir."
+      }
+    ],
+    "start:spiceisle": [
+      {
+        "who": "ama",
+        "text": "Willkommen auf der Gewürzinsel! Atmet mal tief ein."
+      },
+      {
+        "who": "tom",
+        "text": "Zimt! Vanille! Ich glaube, ich bin im Himmel."
+      }
+    ],
+    "spicemarket": [
+      {
+        "who": "lena",
+        "text": "Der Gewürzmarkt steht. Alle Händler kennen Ama."
+      },
+      {
+        "who": "ama",
+        "text": "Ich segle seit zwanzig Jahren hierher. Kiko hat hier Erdnüsse geklaut. Viele."
+      }
+    ],
+    "vanilla": [
+      {
+        "who": "mira",
+        "text": "Im Vanillegarten wird jede Blüte von Hand bestäubt."
+      },
+      {
+        "who": "helene",
+        "text": "Geduld und Sorgfalt. Wie bei einer guten Ausgrabung."
+      }
+    ],
+    "dryhouse": [
+      {
+        "who": "viktor",
+        "text": "Das Trockenhaus ist fertig. Hier trocknen die Gewürze im warmen Wind."
+      },
+      {
+        "who": "juri",
+        "text": "Der Wind ist hier sanft. Ich lande heute ganz gerade."
+      }
+    ],
+    "spicemill": [
+      {
+        "who": "tom",
+        "text": "Die Gewürzmühle mahlt wieder. Ich habe Zimtpfannkuchen gemacht."
+      },
+      {
+        "who": "lena",
+        "text": "Tom, du bist ab sofort unser offizieller Koch."
+      }
+    ],
+    "dhow": [
+      {
+        "who": "ama",
+        "text": "Das Handelsschiff ist beladen. Morgen segelt es zum Festland."
+      },
+      {
+        "who": "mira",
+        "text": "Ein alter Händler hat uns eine Karte verkauft. Er sagt, sie gehörte einem Piraten."
+      }
+    ],
+    "spicetemple": [
+      {
+        "who": "albrecht",
+        "text": "Im Gewürztempel stehen dieselben Zeichen. Und eine Karte aus Zimtholz."
+      },
+      {
+        "who": "ama",
+        "text": "Sie zeigt die Piratenbucht. Kiko, hör auf zu krächzen. Ja, die Bucht mit der Festung."
+      }
+    ],
+    "visit:spiceisle": [
+      {
+        "who": "tom",
+        "text": "Ich komme nur wegen der Zimtpfannkuchen zurück. Und wegen der Vanille. Und wegen …"
+      }
+    ],
+    "start:piratecove": [
+      {
+        "who": "ama",
+        "text": "Die Piratenbucht. Meine Großmutter hat mir Geschichten darüber erzählt."
+      },
+      {
+        "who": "viktor",
+        "text": "Echte Piraten? Ich fühle mich gleich wie zu Hause."
+      }
+    ],
+    "fortgate": [
+      {
+        "who": "lena",
+        "text": "Das Festungstor ist repariert. Die Mauern sind dick wie ein Haus."
+      },
+      {
+        "who": "tom",
+        "text": "Kiko hat sich schon den besten Platz auf dem Tor gesucht."
+      }
+    ],
+    "cannons": [
+      {
+        "who": "tom",
+        "text": "Die alten Kanonen glänzen wieder. Geschossen wird aber nicht!"
+      },
+      {
+        "who": "juri",
+        "text": "Nicht mal ein ganz kleines bisschen?"
+      },
+      {
+        "who": "lena",
+        "text": "Nein, Juri."
+      }
+    ],
+    "jollyship": [
+      {
+        "who": "mira",
+        "text": "Das Wrack des Piratenschiffs ist gesichert. Im Bauch wohnen jetzt Fische."
+      },
+      {
+        "who": "helene",
+        "text": "Und an der Wand der Kajüte sind die Zeichen der Kartenmacher."
+      }
+    ],
+    "tavern": [
+      {
+        "who": "tom",
+        "text": "Die Hafentaverne ist eingerichtet. Ich koche Fischsuppe nach Piratenart."
+      },
+      {
+        "who": "ama",
+        "text": "Meine Großmutter hätte dich geliebt, Tom."
+      }
+    ],
+    "treasurecave": [
+      {
+        "who": "viktor",
+        "text": "Die Schatzhöhle ist gesichert. Kein Gold – nur Kisten voller Karten."
+      },
+      {
+        "who": "albrecht",
+        "text": "Das ist der größere Schatz, Viktor."
+      }
+    ],
+    "fortower": [
+      {
+        "who": "ama",
+        "text": "Im Festungsturm liegt die Karte der Vogelinsel. Mit einem Kreuz."
+      },
+      {
+        "who": "mira",
+        "text": "Ein Kreuz? Wie in den Piratengeschichten!"
+      }
+    ],
+    "visit:piratecove": [
+      {
+        "who": "ama",
+        "text": "Hier hat meine Großmutter als Kind gespielt. Sie wäre stolz, dass die Festung wieder steht."
+      }
+    ],
+    "start:birdisle": [
+      {
+        "who": "mira",
+        "text": "So viele Vögel! Möwen, Basstölpel, Papageitaucher!"
+      },
+      {
+        "who": "ama",
+        "text": "Und keiner davon so frech wie Kiko."
+      }
+    ],
+    "birdhut": [
+      {
+        "who": "mira",
+        "text": "Die Vogelwarte steht. Ich zähle Vögel, bis ich einschlafe."
+      },
+      {
+        "who": "helene",
+        "text": "Ich helfe dir. Ich habe dreißig Jahre lang Fische gezählt."
+      }
+    ],
+    "cliffpath": [
+      {
+        "who": "lena",
+        "text": "Der Klippenpfad ist gesichert. Mit Geländer und Seil."
+      },
+      {
+        "who": "tom",
+        "text": "Ich gehe trotzdem ganz innen."
+      }
+    ],
+    "puffins": [
+      {
+        "who": "mira",
+        "text": "Die Nistkästen hängen. Ein Papageitaucher-Paar ist sofort eingezogen!"
+      },
+      {
+        "who": "juri",
+        "text": "Sie sehen aus wie kleine Kellner. Mit bunten Schnäbeln."
+      }
+    ],
+    "lighthouse2": [
+      {
+        "who": "tom",
+        "text": "Der Leuchtturm leuchtet wieder. Die Fischer haben geklatscht."
+      },
+      {
+        "who": "ama",
+        "text": "Ohne ihn ist diese Küste gefährlich. Danke, Team."
+      }
+    ],
+    "foghorn": [
+      {
+        "who": "tom",
+        "text": "Das Nebelhorn ist aufgestellt. Ziemlich laut."
+      },
+      {
+        "who": "viktor",
+        "text": "Kiko hat versucht, es nachzumachen. Noch lauter."
+      }
+    ],
+    "xmark": [
+      {
+        "who": "viktor",
+        "text": "Wir graben am Kreuz … und finden kein Gold, sondern eine Kiste mit einem Kompass."
+      },
+      {
+        "who": "albrecht",
+        "text": "Die Nadel zeigt nicht nach Norden. Sie zeigt zur nächsten Insel – zur Perlenlagune."
+      }
+    ],
+    "visit:birdisle": [
+      {
+        "who": "mira",
+        "text": "Das Papageitaucher-Paar wohnt immer noch in unserem Nistkasten. Sie haben jetzt Junge."
+      }
+    ],
+    "start:pearllagoon": [
+      {
+        "who": "ama",
+        "text": "Die Perlenlagune. Hier bin ich geboren."
+      },
+      {
+        "who": "lena",
+        "text": "Dann bist du ja zu Hause, Ama."
+      }
+    ],
+    "lagoonhut": [
+      {
+        "who": "ama",
+        "text": "Das Pfahlhaus steht. Genau wie das meiner Familie, damals."
+      },
+      {
+        "who": "mira",
+        "text": "Durch die Ritzen im Boden sieht man Fische schwimmen."
+      }
+    ],
+    "pearlfarm": [
+      {
+        "who": "mira",
+        "text": "Die Perlenfarm ist angelegt. Es dauert Jahre, bis eine Perle wächst."
+      },
+      {
+        "who": "helene",
+        "text": "Geduld ist das Geheimnis. Bei Perlen und bei Brüdern."
+      },
+      {
+        "who": "albrecht",
+        "text": "Sehr witzig, Helene."
+      }
+    ],
+    "glassboat": [
+      {
+        "who": "tom",
+        "text": "Durch den Glasboden sieht man die ganze Lagune!"
+      },
+      {
+        "who": "juri",
+        "text": "Da ist ein Rochen! Er winkt. Glaube ich."
+      }
+    ],
+    "divers": [
+      {
+        "who": "lena",
+        "text": "Die Taucherplattform steht. Die Perlentaucher singen beim Tauchen."
+      },
+      {
+        "who": "ama",
+        "text": "Meine Mutter war die beste Taucherin der Lagune."
+      }
+    ],
+    "canoerace": [
+      {
+        "who": "tom",
+        "text": "Beim Kanurennen hat Viktor gewonnen!"
+      },
+      {
+        "who": "viktor",
+        "text": "Ich habe nicht geschummelt. Diesmal wirklich nicht."
+      }
+    ],
+    "pearlshrine": [
+      {
+        "who": "ama",
+        "text": "Im Perlenschrein liegt die schönste Perle der Lagune. Sie trägt ein Zeichen."
+      },
+      {
+        "who": "mira",
+        "text": "Ein Kokoswald mit Häusern in den Bäumen. Das ist die nächste Insel!"
+      }
+    ],
+    "visit:pearllagoon": [
+      {
+        "who": "ama",
+        "text": "Jedes Mal, wenn ich hierher zurückkomme, singen die Taucher mein Lieblingslied."
+      }
+    ],
+    "start:coconutgrove": [
+      {
+        "who": "juri",
+        "text": "Ein Dorf in den Bäumen! Ich lande vorsichtshalber am Boden."
+      },
+      {
+        "who": "tom",
+        "text": "Gute Entscheidung. Kokosnüsse sind hart."
+      }
+    ],
+    "treehouse2": [
+      {
+        "who": "lena",
+        "text": "Das Baumhaus steht. Es schaukelt leicht im Wind."
+      },
+      {
+        "who": "mira",
+        "text": "Man hört Vögel und Wellen gleichzeitig."
+      }
+    ],
+    "hammocks": [
+      {
+        "who": "viktor",
+        "text": "Die Hängematten hängen. Ich stehe nie wieder auf."
+      },
+      {
+        "who": "helene",
+        "text": "Das hast du dir verdient, Viktor."
+      }
+    ],
+    "coconutpress": [
+      {
+        "who": "tom",
+        "text": "Die Kokospresse läuft! Frische Kokosmilch für alle."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko hat eine ganze Kokosnuss allein geöffnet. Wie macht er das?"
+      }
+    ],
+    "ropebridge": [
+      {
+        "who": "lena",
+        "text": "Die Baumbrücke verbindet alle Häuser."
+      },
+      {
+        "who": "albrecht",
+        "text": "In meinem Alter klettere ich durch Baumkronen. Wer hätte das gedacht."
+      }
+    ],
+    "zipline": [
+      {
+        "who": "juri",
+        "text": "Die Seilrutsche ist fertig! Wer will zuerst?"
+      },
+      {
+        "who": "mira",
+        "text": "Ich! … Juuuuhuuuu!"
+      }
+    ],
+    "treetop": [
+      {
+        "who": "lena",
+        "text": "Vom höchsten Baumhaus sieht man über alle Inseln."
+      },
+      {
+        "who": "ama",
+        "text": "Und dort hinten rauchen die Gipfel. Die Feuerinsel. Wir müssen vorsichtig sein."
+      }
+    ],
+    "visit:coconutgrove": [
+      {
+        "who": "viktor",
+        "text": "Meine Hängematte hängt immer noch da. Ich prüfe sie regelmäßig."
+      }
+    ],
+    "start:fireisle": [
+      {
+        "who": "lena",
+        "text": "Hier gilt: Abstand halten. Der Vulkan ist aktiv."
+      },
+      {
+        "who": "helene",
+        "text": "Und trotzdem waren die Kartenmacher hier. Sie haben den Berg respektiert."
+      }
+    ],
+    "safehut": [
+      {
+        "who": "lena",
+        "text": "Die sichere Hütte steht weit weg vom Krater."
+      },
+      {
+        "who": "tom",
+        "text": "Sehr weit weg. Gut so."
+      }
+    ],
+    "lavawatch": [
+      {
+        "who": "mira",
+        "text": "Die Lavawarte zeigt jede Bewegung im Berg."
+      },
+      {
+        "who": "juri",
+        "text": "Ich fliege nicht über den Krater. Versprochen."
+      }
+    ],
+    "hotbath": [
+      {
+        "who": "viktor",
+        "text": "Die heiße Quelle ist gefasst. Viktor ist jetzt sehr entspannt."
+      },
+      {
+        "who": "ama",
+        "text": "Kiko auch. Er sitzt auf deinem Kopf, Viktor."
+      }
+    ],
+    "obsidian": [
+      {
+        "who": "tom",
+        "text": "In der Werkstatt wird schwarzer Obsidian geschliffen. Er glänzt wie Glas."
+      },
+      {
+        "who": "helene",
+        "text": "Die Kartenmacher haben ihre Kompasse damit gebaut."
+      }
+    ],
+    "helipad2": [
+      {
+        "who": "tom",
+        "text": "Der Hubschrauberplatz ist fertig. Für den Notfall."
+      },
+      {
+        "who": "lena",
+        "text": "Hoffentlich brauchen wir ihn nie."
+      }
+    ],
+    "firegate": [
+      {
+        "who": "albrecht",
+        "text": "Das Feuertor am Rand des Lavafeldes. Hört ihr das? Ein Lied aus Stein."
+      },
+      {
+        "who": "ama",
+        "text": "Das kommt von der Insel der Musik. Dort pfeifen die Steine im Wind."
+      }
+    ],
+    "visit:fireisle": [
+      {
+        "who": "lena",
+        "text": "Wir halten auch beim Besuch Abstand vom Krater. Der Berg verdient Respekt."
+      }
+    ],
+    "start:musicisle": [
+      {
+        "who": "ama",
+        "text": "Die Insel der Musik! Hier wird jeden Abend gefeiert."
+      },
+      {
+        "who": "tom",
+        "text": "Endlich mal eine Insel ohne Vulkan."
+      }
+    ],
+    "drums": [
+      {
+        "who": "lena",
+        "text": "Der Trommelplatz ist fertig. Die Kinder bringen Tom das Trommeln bei."
+      },
+      {
+        "who": "tom",
+        "text": "Ich habe Rhythmus! Sagt jedenfalls Kiko."
+      }
+    ],
+    "stage2": [
+      {
+        "who": "mira",
+        "text": "Die Festbühne steht. Heute Abend tanzt die ganze Insel."
+      },
+      {
+        "who": "juri",
+        "text": "Ich tanze auch. Ich kann es nicht, aber ich mache es trotzdem."
+      }
+    ],
+    "windstones": [
+      {
+        "who": "helene",
+        "text": "Die Pfeifsteine sind gesäubert. Wenn der Wind weht, spielen sie Töne."
+      },
+      {
+        "who": "albrecht",
+        "text": "Jeder Stein einen anderen. Das ist kein Zufall."
+      }
+    ],
+    "feasthall": [
+      {
+        "who": "tom",
+        "text": "Die Festhalle ist aufgebaut. Ich koche für hundert Leute."
+      },
+      {
+        "who": "ama",
+        "text": "Tom, du bist eine Legende."
+      }
+    ],
+    "lantern3": [
+      {
+        "who": "mira",
+        "text": "Die Lampions leuchten in allen Farben."
+      },
+      {
+        "who": "viktor",
+        "text": "Und Helene und Albrecht tanzen. Zum ersten Mal seit dreißig Jahren."
+      }
+    ],
+    "stonesong": [
+      {
+        "who": "helene",
+        "text": "Das Steinlied ist entschlüsselt! Es ist eine Wegbeschreibung."
+      },
+      {
+        "who": "ama",
+        "text": "Zum Atoll der Seefahrer. Das letzte Ziel vor der Kartenwerkstatt."
+      }
+    ],
+    "visit:musicisle": [
+      {
+        "who": "tom",
+        "text": "Die Kinder hier erinnern sich an mich. Sie rufen „Trommel-Tom“, wenn ich komme."
+      }
+    ],
+    "start:atoll": [
+      {
+        "who": "ama",
+        "text": "Das Atoll der Seefahrer. Mein Großvater hat hier gelernt, nach den Sternen zu segeln."
+      },
+      {
+        "who": "albrecht",
+        "text": "Ohne Karte, ohne Kompass. Nur mit Sternen, Wellen und Vögeln."
+      }
+    ],
+    "canoehouse": [
+      {
+        "who": "lena",
+        "text": "Das Bootshaus steht. Die großen Kanus haben jetzt ein Dach."
+      },
+      {
+        "who": "ama",
+        "text": "Mein Großvater hätte geweint vor Freude."
+      }
+    ],
+    "starcompass": [
+      {
+        "who": "helene",
+        "text": "Der Sternenkompass ist gelegt: ein Kreis aus Steinen, für jeden Stern einer."
+      },
+      {
+        "who": "mira",
+        "text": "Heute Nacht lernen wir, wie man damit segelt."
+      }
+    ],
+    "navschool": [
+      {
+        "who": "ama",
+        "text": "In der Seefahrerschule lernen die Kinder wieder die alten Wege."
+      },
+      {
+        "who": "juri",
+        "text": "Ich lerne auch mit. Vielleicht lande ich dann endlich gerade."
+      }
+    ],
+    "weatherfish": [
+      {
+        "who": "tom",
+        "text": "Die Fischwetter-Station zeigt, wo die Fische ziehen."
+      },
+      {
+        "who": "ama",
+        "text": "Die Fische wissen immer zuerst, wenn ein Sturm kommt."
+      }
+    ],
+    "voyagecanoe": [
+      {
+        "who": "viktor",
+        "text": "Das Reisekanu ist fertig. Groß genug für uns alle."
+      },
+      {
+        "who": "helene",
+        "text": "Und für Kiko. Leider."
+      }
+    ],
+    "navigatorstone": [
+      {
+        "who": "albrecht",
+        "text": "Der Stein der Seefahrer! Er zeigt alle Sterne, die wir auf unserer Reise gefunden haben."
+      },
+      {
+        "who": "ama",
+        "text": "Und einen, der fehlt. Er zeigt auf die letzte Insel: die Kartenwerkstatt."
+      }
+    ],
+    "visit:atoll": [
+      {
+        "who": "ama",
+        "text": "Mein Großvater hat hier gelernt, nach den Sternen zu segeln. Jetzt lernen es die Kinder wieder."
+      }
+    ],
+    "start:mapworkshop": [
+      {
+        "who": "ama",
+        "text": "Die Kartenwerkstatt. Hier endet der Ring der Inseln."
+      },
+      {
+        "who": "albrecht",
+        "text": "Und hier beginnt jede Karte, die wir je gefunden haben."
+      }
+    ],
+    "harbor3": [
+      {
+        "who": "lena",
+        "text": "Der Hafen der Werkstatt ist offen. Unser Kanu liegt neben den alten Booten."
+      },
+      {
+        "who": "juri",
+        "text": "Und mein Ballon schwebt darüber. Ganz gerade!"
+      }
+    ],
+    "papermill": [
+      {
+        "who": "tom",
+        "text": "Die Papiermühle läuft. Das Papier wird aus Rinde und Kokosfasern gemacht."
+      },
+      {
+        "who": "mira",
+        "text": "Es riecht nach Wald und Meer."
+      }
+    ],
+    "inkhouse": [
+      {
+        "who": "helene",
+        "text": "Im Tintenhaus wird Tinte aus Tintenfisch und Ruß gemischt."
+      },
+      {
+        "who": "viktor",
+        "text": "Kiko hat in die Tinte getreten. Jetzt sind überall kleine Fußspuren."
+      }
+    ],
+    "starhall": [
+      {
+        "who": "albrecht",
+        "text": "Der Sternensaal ist frei. An der Decke sind alle Sterne der Welt."
+      },
+      {
+        "who": "ama",
+        "text": "Hier haben die Seefahrer gelernt. Und hier lernen wir jetzt."
+      }
+    ],
+    "globe": [
+      {
+        "who": "tom",
+        "text": "Der riesige Globus steht! Er dreht sich ganz leicht."
+      },
+      {
+        "who": "lena",
+        "text": "Auf ihm sind alle Orte unserer Reise markiert. Vom Regenwald bis hierher."
+      }
+    ],
+    "greatmap": [
+      {
+        "who": "helene",
+        "text": "Die große Karte ist vollendet. Mit allen Orten, an denen wir waren."
+      },
+      {
+        "who": "albrecht",
+        "text": "Wir hinterlassen sie hier. Für die nächsten Entdecker."
+      },
+      {
+        "who": "mira",
+        "text": "Und seht mal: Am Rand der alten Karte ist ein Ort, den keiner von uns kennt. Ich glaube, wir packen schon mal."
+      }
+    ],
+    "visit:mapworkshop": [
+      {
+        "who": "albrecht",
+        "text": "Hier hängt unsere große Karte. Jedes Mal, wenn ich sie sehe, bin ich stolz auf euch alle."
+      }
     ]
   },
   "events": [
@@ -3733,6 +6657,786 @@
           "icon": "🧭"
         }
       ]
+    },
+    {
+      "id": "art_steppe",
+      "title": "Steppenfunde",
+      "color": "#c9a24a",
+      "items": [
+        {
+          "name": "Pfeilspitze aus Bronze",
+          "icon": "🪨"
+        },
+        {
+          "name": "Pferdeglocke",
+          "icon": "🔔"
+        },
+        {
+          "name": "Filzamulett",
+          "icon": "🧿"
+        },
+        {
+          "name": "Reiterflöte",
+          "icon": "🎶"
+        },
+        {
+          "name": "Silberner Steigbügel",
+          "icon": "🐎"
+        },
+        {
+          "name": "Adlerfeder-Fächer",
+          "icon": "🪶"
+        },
+        {
+          "name": "Windharfe",
+          "icon": "🎐"
+        },
+        {
+          "name": "Goldener Windvogel",
+          "icon": "🦅"
+        }
+      ]
+    },
+    {
+      "id": "art_saltflat",
+      "title": "Salzfunde",
+      "color": "#d8d2c4",
+      "items": [
+        {
+          "name": "Salzkristall",
+          "icon": "🧂"
+        },
+        {
+          "name": "Salzlöffel",
+          "icon": "🥄"
+        },
+        {
+          "name": "Muschelfossil",
+          "icon": "🐚"
+        },
+        {
+          "name": "Salzschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Spiegelstein",
+          "icon": "🪞"
+        },
+        {
+          "name": "Kristallkamel",
+          "icon": "🐪"
+        },
+        {
+          "name": "Salzlaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Spiegel des Himmels",
+          "icon": "🌤️"
+        }
+      ]
+    },
+    {
+      "id": "art_geysers",
+      "title": "Quellfunde",
+      "color": "#4fb3a5",
+      "items": [
+        {
+          "name": "Sinterstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Schwefelblume",
+          "icon": "🌼"
+        },
+        {
+          "name": "Quellperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Dampfpfeife",
+          "icon": "🎺"
+        },
+        {
+          "name": "Bronzethermometer",
+          "icon": "🌡️"
+        },
+        {
+          "name": "Regenbogenstein",
+          "icon": "🌈"
+        },
+        {
+          "name": "Kupferkessel",
+          "icon": "🫕"
+        },
+        {
+          "name": "Krone der Fontänen",
+          "icon": "⛲"
+        }
+      ]
+    },
+    {
+      "id": "art_bamboo",
+      "title": "Bambusfunde",
+      "color": "#6aa84f",
+      "items": [
+        {
+          "name": "Bambusflöte",
+          "icon": "🎋"
+        },
+        {
+          "name": "Jadeknopf",
+          "icon": "🟢"
+        },
+        {
+          "name": "Teeschale",
+          "icon": "🍵"
+        },
+        {
+          "name": "Seidenfächer",
+          "icon": "🪭"
+        },
+        {
+          "name": "Windglocke",
+          "icon": "🎐"
+        },
+        {
+          "name": "Jadedrache",
+          "icon": "🐉"
+        },
+        {
+          "name": "Tuschestein",
+          "icon": "🖌️"
+        },
+        {
+          "name": "Glocke des Windes",
+          "icon": "🔔"
+        }
+      ]
+    },
+    {
+      "id": "art_terraces",
+      "title": "Terrassenfunde",
+      "color": "#8fbf4a",
+      "items": [
+        {
+          "name": "Reiskorn aus Ton",
+          "icon": "🌾"
+        },
+        {
+          "name": "Holzrechen",
+          "icon": "🪮"
+        },
+        {
+          "name": "Bambuskorb",
+          "icon": "🧺"
+        },
+        {
+          "name": "Tonkrug",
+          "icon": "🏺"
+        },
+        {
+          "name": "Strohhut",
+          "icon": "👒"
+        },
+        {
+          "name": "Jadeschildkröte",
+          "icon": "🐢"
+        },
+        {
+          "name": "Bronzespiegel",
+          "icon": "🪞"
+        },
+        {
+          "name": "Goldene Reisgarbe",
+          "icon": "✨"
+        }
+      ]
+    },
+    {
+      "id": "art_fjord",
+      "title": "Fjordfunde",
+      "color": "#5a7fa6",
+      "items": [
+        {
+          "name": "Feuerstein",
+          "icon": "🔥"
+        },
+        {
+          "name": "Knochenkamm",
+          "icon": "🪮"
+        },
+        {
+          "name": "Silberfibel",
+          "icon": "📎"
+        },
+        {
+          "name": "Trinkhorn",
+          "icon": "🍺"
+        },
+        {
+          "name": "Runenstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Holzdrache",
+          "icon": "🐉"
+        },
+        {
+          "name": "Silberarmreif",
+          "icon": "💍"
+        },
+        {
+          "name": "Goldenes Wikingerschiff",
+          "icon": "⛵"
+        }
+      ]
+    },
+    {
+      "id": "art_tundra",
+      "title": "Tundrafunde",
+      "color": "#7fc7b8",
+      "items": [
+        {
+          "name": "Rentiergeweih-Stück",
+          "icon": "🦌"
+        },
+        {
+          "name": "Trommelschlegel",
+          "icon": "🥁"
+        },
+        {
+          "name": "Pelzhandschuh",
+          "icon": "🧤"
+        },
+        {
+          "name": "Zinnknopf",
+          "icon": "🔘"
+        },
+        {
+          "name": "Schamanentrommel",
+          "icon": "🪘"
+        },
+        {
+          "name": "Bernsteinkette",
+          "icon": "🟠"
+        },
+        {
+          "name": "Nordlichtstein",
+          "icon": "🌌"
+        },
+        {
+          "name": "Krone des Nordlichts",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_tablemount",
+      "title": "Gipfelfunde",
+      "color": "#a3b8c8",
+      "items": [
+        {
+          "name": "Wolkenquarz",
+          "icon": "💎"
+        },
+        {
+          "name": "Edelweiß",
+          "icon": "🌼"
+        },
+        {
+          "name": "Kompassrose",
+          "icon": "🧭"
+        },
+        {
+          "name": "Höhenmesser",
+          "icon": "📏"
+        },
+        {
+          "name": "Windfahne aus Kupfer",
+          "icon": "🐓"
+        },
+        {
+          "name": "Wolkenkristall",
+          "icon": "☁️"
+        },
+        {
+          "name": "Sturmglas",
+          "icon": "🫙"
+        },
+        {
+          "name": "Herz der Winde",
+          "icon": "💨"
+        }
+      ]
+    },
+    {
+      "id": "art_chalkdesert",
+      "title": "Kristallwüstenfunde",
+      "color": "#e8e4d8",
+      "items": [
+        {
+          "name": "Kalkstück",
+          "icon": "🪨"
+        },
+        {
+          "name": "Bergkristall",
+          "icon": "💎"
+        },
+        {
+          "name": "Sandrose",
+          "icon": "🌹"
+        },
+        {
+          "name": "Sternenkompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Meteoritenstück",
+          "icon": "☄️"
+        },
+        {
+          "name": "Kristallfuchs",
+          "icon": "🦊"
+        },
+        {
+          "name": "Sternenschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Krone der Sterne",
+          "icon": "⭐"
+        }
+      ]
+    },
+    {
+      "id": "art_cloudport",
+      "title": "Wolkenfunde",
+      "color": "#b8c9e8",
+      "items": [
+        {
+          "name": "Ballonseil",
+          "icon": "🪢"
+        },
+        {
+          "name": "Messingkompass",
+          "icon": "🧭"
+        },
+        {
+          "name": "Windmühlchen",
+          "icon": "🌀"
+        },
+        {
+          "name": "Flugbrille",
+          "icon": "🥽"
+        },
+        {
+          "name": "Wolkenfeder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Ballon aus Glas",
+          "icon": "🎈"
+        },
+        {
+          "name": "Himmelsglobus",
+          "icon": "🌐"
+        },
+        {
+          "name": "Krone der Lüfte",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_turtlebeach",
+      "title": "Strandfunde",
+      "color": "#e9c46a",
+      "items": [
+        {
+          "name": "Strandglas",
+          "icon": "🟢"
+        },
+        {
+          "name": "Kaurimuschel",
+          "icon": "🐚"
+        },
+        {
+          "name": "Treibholzfigur",
+          "icon": "🪵"
+        },
+        {
+          "name": "Muschelkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Schildkrötenpanzer",
+          "icon": "🐢"
+        },
+        {
+          "name": "Perlmuttkamm",
+          "icon": "🪮"
+        },
+        {
+          "name": "Goldmünze",
+          "icon": "🪙"
+        },
+        {
+          "name": "Goldene Schildkröte",
+          "icon": "✨"
+        }
+      ]
+    },
+    {
+      "id": "art_spiceisle",
+      "title": "Gewürzfunde",
+      "color": "#c2703d",
+      "items": [
+        {
+          "name": "Zimtstange",
+          "icon": "🟫"
+        },
+        {
+          "name": "Muskatnuss",
+          "icon": "🌰"
+        },
+        {
+          "name": "Vanilleschote",
+          "icon": "🌿"
+        },
+        {
+          "name": "Gewürzwaage",
+          "icon": "⚖️"
+        },
+        {
+          "name": "Messingdose",
+          "icon": "🥫"
+        },
+        {
+          "name": "Gewürzschiff-Modell",
+          "icon": "⛵"
+        },
+        {
+          "name": "Safranschale",
+          "icon": "🥣"
+        },
+        {
+          "name": "Goldener Gewürzbaum",
+          "icon": "🌳"
+        }
+      ]
+    },
+    {
+      "id": "art_piratecove",
+      "title": "Piratenfunde",
+      "color": "#8a5a44",
+      "items": [
+        {
+          "name": "Rostiger Haken",
+          "icon": "🪝"
+        },
+        {
+          "name": "Augenklappe",
+          "icon": "🏴"
+        },
+        {
+          "name": "Messingknopf",
+          "icon": "🔘"
+        },
+        {
+          "name": "Fernrohr",
+          "icon": "🔭"
+        },
+        {
+          "name": "Pistole aus Holz",
+          "icon": "🪵"
+        },
+        {
+          "name": "Schatzkarte",
+          "icon": "🗺️"
+        },
+        {
+          "name": "Rubinring",
+          "icon": "💍"
+        },
+        {
+          "name": "Kapitänshut mit Gold",
+          "icon": "🎩"
+        }
+      ]
+    },
+    {
+      "id": "art_birdisle",
+      "title": "Vogelinselfunde",
+      "color": "#9bb7c4",
+      "items": [
+        {
+          "name": "Möwenfeder",
+          "icon": "🪶"
+        },
+        {
+          "name": "Vogelei aus Ton",
+          "icon": "🥚"
+        },
+        {
+          "name": "Vogelpfeife",
+          "icon": "🎶"
+        },
+        {
+          "name": "Fernglas",
+          "icon": "🔭"
+        },
+        {
+          "name": "Messinglaterne",
+          "icon": "🏮"
+        },
+        {
+          "name": "Holzmöwe",
+          "icon": "🐦"
+        },
+        {
+          "name": "Leuchtturmglas",
+          "icon": "💡"
+        },
+        {
+          "name": "Kompass der Seefahrer",
+          "icon": "🧭"
+        }
+      ]
+    },
+    {
+      "id": "art_pearllagoon",
+      "title": "Lagunenfunde",
+      "color": "#7ad3d0",
+      "items": [
+        {
+          "name": "Kleine Perle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Austernschale",
+          "icon": "🦪"
+        },
+        {
+          "name": "Perlenschnur",
+          "icon": "📿"
+        },
+        {
+          "name": "Perlmuttspiegel",
+          "icon": "🪞"
+        },
+        {
+          "name": "Schwarze Perle",
+          "icon": "⚫"
+        },
+        {
+          "name": "Perlenarmband",
+          "icon": "💎"
+        },
+        {
+          "name": "Muscheldiadem",
+          "icon": "👸"
+        },
+        {
+          "name": "Perle des Ozeans",
+          "icon": "🌊"
+        }
+      ]
+    },
+    {
+      "id": "art_coconutgrove",
+      "title": "Kokoswaldfunde",
+      "color": "#8fa65a",
+      "items": [
+        {
+          "name": "Kokosschale",
+          "icon": "🥥"
+        },
+        {
+          "name": "Palmblattfächer",
+          "icon": "🌴"
+        },
+        {
+          "name": "Holzschüssel",
+          "icon": "🥣"
+        },
+        {
+          "name": "Kokosflöte",
+          "icon": "🎶"
+        },
+        {
+          "name": "Geschnitzte Maske",
+          "icon": "🎭"
+        },
+        {
+          "name": "Baumhausmodell",
+          "icon": "🛖"
+        },
+        {
+          "name": "Goldene Kokosnuss",
+          "icon": "🟡"
+        },
+        {
+          "name": "Krone der Palmen",
+          "icon": "👑"
+        }
+      ]
+    },
+    {
+      "id": "art_fireisle",
+      "title": "Feuerinselfunde",
+      "color": "#d9572b",
+      "items": [
+        {
+          "name": "Lavakiesel",
+          "icon": "🪨"
+        },
+        {
+          "name": "Obsidiansplitter",
+          "icon": "⬛"
+        },
+        {
+          "name": "Bimsstein",
+          "icon": "🧽"
+        },
+        {
+          "name": "Feuerstein",
+          "icon": "🔥"
+        },
+        {
+          "name": "Glühende Glasperle",
+          "icon": "🔴"
+        },
+        {
+          "name": "Obsidianmesser",
+          "icon": "🔪"
+        },
+        {
+          "name": "Feuervogel aus Glas",
+          "icon": "🐦‍🔥"
+        },
+        {
+          "name": "Herz des Feuers",
+          "icon": "❤️‍🔥"
+        }
+      ]
+    },
+    {
+      "id": "art_musicisle",
+      "title": "Musikfunde",
+      "color": "#d98bb6",
+      "items": [
+        {
+          "name": "Muscheltrompete",
+          "icon": "🐚"
+        },
+        {
+          "name": "Kleine Trommel",
+          "icon": "🥁"
+        },
+        {
+          "name": "Bambusflöte",
+          "icon": "🎋"
+        },
+        {
+          "name": "Rassel",
+          "icon": "🪇"
+        },
+        {
+          "name": "Holzxylofon",
+          "icon": "🎼"
+        },
+        {
+          "name": "Steinpfeife",
+          "icon": "🪨"
+        },
+        {
+          "name": "Goldene Trommel",
+          "icon": "🪘"
+        },
+        {
+          "name": "Harfe des Windes",
+          "icon": "🎵"
+        }
+      ]
+    },
+    {
+      "id": "art_atoll",
+      "title": "Atollfunde",
+      "color": "#4aa3c7",
+      "items": [
+        {
+          "name": "Korallenstück",
+          "icon": "🪸"
+        },
+        {
+          "name": "Muschelanker",
+          "icon": "⚓"
+        },
+        {
+          "name": "Stabkarte",
+          "icon": "🗺️"
+        },
+        {
+          "name": "Seilknoten",
+          "icon": "🪢"
+        },
+        {
+          "name": "Sternenstein",
+          "icon": "⭐"
+        },
+        {
+          "name": "Kanumodell",
+          "icon": "🛶"
+        },
+        {
+          "name": "Navigatorenkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Stern der Seefahrer",
+          "icon": "🌟"
+        }
+      ]
+    },
+    {
+      "id": "art_mapworkshop",
+      "title": "Werkstattfunde",
+      "color": "#c9a35c",
+      "items": [
+        {
+          "name": "Federkiel",
+          "icon": "🪶"
+        },
+        {
+          "name": "Tintenfass",
+          "icon": "🖋️"
+        },
+        {
+          "name": "Zirkel",
+          "icon": "📐"
+        },
+        {
+          "name": "Sextant",
+          "icon": "🧭"
+        },
+        {
+          "name": "Papierrolle",
+          "icon": "📜"
+        },
+        {
+          "name": "Messingglobus",
+          "icon": "🌐"
+        },
+        {
+          "name": "Kartenkiste",
+          "icon": "🧰"
+        },
+        {
+          "name": "Die Karte der Welt",
+          "icon": "🗺️"
+        }
+      ]
     }
   ],
   "album": [
@@ -3963,6 +7667,8 @@
   ],
   "people": {
     "viktor": "Viktor",
-    "helene": "Helene"
+    "helene": "Helene",
+    "juri": "Juri",
+    "ama": "Kapitänin Ama"
   }
 }

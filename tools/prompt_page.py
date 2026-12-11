@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 parts = []
-for md in ['BILDER_CAMPS.md', 'BILDER_SEASON2.md']:
+for md in ['BILDER_CAMPS.md', 'BILDER_SEASON2.md', 'BILDER_SEASON3.md', 'BILDER_SEASON4.md']:
     text = (ROOT / md).read_text(encoding='utf-8')
     head = ''
     sub = ''
