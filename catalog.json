@@ -507,6 +507,45 @@
           "icon": "💫"
         }
       ]
+    },
+    {
+      "id": "art_grotto",
+      "title": "Grottenfunde",
+      "color": "#2f6f8f",
+      "items": [
+        {
+          "name": "Tropfstein",
+          "icon": "🪨"
+        },
+        {
+          "name": "Grottenperle",
+          "icon": "⚪"
+        },
+        {
+          "name": "Muschelkette",
+          "icon": "📿"
+        },
+        {
+          "name": "Steinfisch",
+          "icon": "🐟"
+        },
+        {
+          "name": "Schildkrötenfigur",
+          "icon": "🐢"
+        },
+        {
+          "name": "Bronzespiegel",
+          "icon": "🪞"
+        },
+        {
+          "name": "Delfinamulett",
+          "icon": "🐬"
+        },
+        {
+          "name": "Krone des Meeres",
+          "icon": "🔱"
+        }
+      ]
     }
   ],
   "regions": [
@@ -1397,6 +1436,75 @@
       ],
       "artifact": "art_glowbay",
       "museum": "Die Krone der Lichter. In der Dunkelheit leuchtet sie so blau wie die Bucht.",
+      "minApp": "0.20.0",
+      "season": 2
+    },
+    {
+      "id": "grotto",
+      "title": "Unterwassergrotten",
+      "intro": "Unter den Klippen beginnt ein Labyrinth aus Grotten. Die Wände sind voller Zeichen.",
+      "outro": "Am Ende der Grotte führt ein warmer Strom zu einem Vulkan unter dem Meer.",
+      "chains": [
+        "power",
+        "rope",
+        "nav",
+        "shelter",
+        "water",
+        "food",
+        "art_grotto"
+      ],
+      "tasks": [
+        {
+          "id": "airpocket",
+          "title": "Luftblase sichern",
+          "cost": 77,
+          "x": 0.27,
+          "y": 0.78,
+          "w": 0.34
+        },
+        {
+          "id": "guideline",
+          "title": "Führungsleine spannen",
+          "cost": 83,
+          "x": 0.56,
+          "y": 0.86,
+          "w": 0.26
+        },
+        {
+          "id": "torches",
+          "title": "Unterwasserfackeln setzen",
+          "cost": 89,
+          "x": 0.82,
+          "y": 0.72,
+          "w": 0.22
+        },
+        {
+          "id": "minisub",
+          "title": "Mini-U-Boot einsetzen",
+          "cost": 95,
+          "x": 0.62,
+          "y": 0.62,
+          "w": 0.34
+        },
+        {
+          "id": "mural",
+          "title": "Wandbilder kopieren",
+          "cost": 101,
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.3
+        },
+        {
+          "id": "grottogate",
+          "title": "Grottentor öffnen",
+          "cost": 107,
+          "x": 0.45,
+          "y": 0.52,
+          "w": 0.3
+        }
+      ],
+      "artifact": "art_grotto",
+      "museum": "Die Krone des Meeres aus der tiefsten Grotte. Auf ihr ist dieselbe Stadt abgebildet wie auf Viktors Seite.",
       "minApp": "0.20.0",
       "season": 2
     }
@@ -2416,6 +2524,82 @@
       {
         "who": "albrecht",
         "text": "Hier am Feuer habe ich euch zum ersten Mal von Helene erzählt. Die Bucht leuchtet immer noch für sie."
+      }
+    ],
+    "start:grotto": [
+      {
+        "who": "lena",
+        "text": "Ein Labyrinth unter Wasser. Wir arbeiten nur mit Leine und zu zweit."
+      },
+      {
+        "who": "viktor",
+        "text": "Und wir lassen nichts liegen. Die Geier folgen uns."
+      }
+    ],
+    "airpocket": [
+      {
+        "who": "tom",
+        "text": "In der Grotte ist eine Luftblase! Man kann sogar den Helm abnehmen."
+      },
+      {
+        "who": "mira",
+        "text": "Und an der Decke sind Zeichnungen. Von einer Stadt mit Türmen."
+      }
+    ],
+    "guideline": [
+      {
+        "who": "lena",
+        "text": "Die Führungsleine ist gespannt. Jetzt findet jeder zurück."
+      },
+      {
+        "who": "tom",
+        "text": "Ich halte mich trotzdem an Viktor fest."
+      }
+    ],
+    "torches": [
+      {
+        "who": "mira",
+        "text": "Die Fackeln brennen unter Wasser! Ein alter Tauchertrick."
+      },
+      {
+        "who": "albrecht",
+        "text": "Helene hat diesen Trick erfunden. Ihr seid auf dem richtigen Weg."
+      }
+    ],
+    "minisub": [
+      {
+        "who": "tom",
+        "text": "Das Mini-U-Boot passt genau durch die Gänge."
+      },
+      {
+        "who": "lena",
+        "text": "Gut. Dann sieht es sich die engen Stellen zuerst an."
+      }
+    ],
+    "mural": [
+      {
+        "who": "mira",
+        "text": "Die Wandbilder sind kopiert. Sie erzählen von einer Stadt, die vor langer Zeit versank."
+      },
+      {
+        "who": "albrecht",
+        "text": "Thalassa. Helene hat ihr ganzes Leben nach ihr gesucht."
+      }
+    ],
+    "grottogate": [
+      {
+        "who": "lena",
+        "text": "Das Grottentor ist offen. Dahinter fließt warmes Wasser."
+      },
+      {
+        "who": "viktor",
+        "text": "Warmes Wasser in der Tiefe bedeutet nur eines: ein Vulkan."
+      }
+    ],
+    "visit:grotto": [
+      {
+        "who": "lena",
+        "text": "Die Führungsleine hängt noch. Ohne sie wären wir hier nie wieder herausgekommen."
       }
     ]
   },
