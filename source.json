@@ -11387,6 +11387,174 @@
           "rare": 3
         }
       ]
+    },
+    {
+      "id": "sea",
+      "title": "Meerestiere",
+      "unlock": 10,
+      "prize": {
+        "coins": 200,
+        "gems": 2
+      },
+      "stickers": [
+        {
+          "id": "sea1",
+          "name": "Seeotter",
+          "rare": 1
+        },
+        {
+          "id": "sea2",
+          "name": "Seelöwe",
+          "rare": 1
+        },
+        {
+          "id": "sea3",
+          "name": "Mantarochen",
+          "rare": 2
+        },
+        {
+          "id": "sea4",
+          "name": "Laternenfisch",
+          "rare": 2
+        },
+        {
+          "id": "sea5",
+          "name": "Silberfisch-Schwarm",
+          "rare": 1
+        },
+        {
+          "id": "sea6",
+          "name": "Schlittenhund Kompass",
+          "rare": 2
+        },
+        {
+          "id": "sea7",
+          "name": "Delfin",
+          "rare": 1
+        },
+        {
+          "id": "sea8",
+          "name": "Leuchtqualle",
+          "rare": 2
+        },
+        {
+          "id": "sea9",
+          "name": "Pottwal",
+          "rare": 3
+        }
+      ]
+    },
+    {
+      "id": "deep",
+      "title": "Unter Wasser",
+      "unlock": 13,
+      "prize": {
+        "coins": 250,
+        "gems": 3
+      },
+      "stickers": [
+        {
+          "id": "deep1",
+          "name": "Hafen-Leuchtturm",
+          "rare": 1
+        },
+        {
+          "id": "deep2",
+          "name": "Schiffswrack",
+          "rare": 1
+        },
+        {
+          "id": "deep3",
+          "name": "Tangwald",
+          "rare": 1
+        },
+        {
+          "id": "deep4",
+          "name": "Eisbrecher",
+          "rare": 2
+        },
+        {
+          "id": "deep5",
+          "name": "Bucht der Lichter",
+          "rare": 2
+        },
+        {
+          "id": "deep6",
+          "name": "Grottentor",
+          "rare": 2
+        },
+        {
+          "id": "deep7",
+          "name": "Unterwasservulkan",
+          "rare": 2
+        },
+        {
+          "id": "deep8",
+          "name": "Palast von Thalassa",
+          "rare": 3
+        },
+        {
+          "id": "deep9",
+          "name": "Helenes Station",
+          "rare": 3
+        }
+      ]
+    },
+    {
+      "id": "helene",
+      "title": "Helenes Welt",
+      "unlock": 16,
+      "prize": {
+        "coins": 300,
+        "gems": 4
+      },
+      "stickers": [
+        {
+          "id": "helene1",
+          "name": "Viktor",
+          "rare": 1
+        },
+        {
+          "id": "helene2",
+          "name": "Helene",
+          "rare": 2
+        },
+        {
+          "id": "helene3",
+          "name": "Mini-U-Boot",
+          "rare": 1
+        },
+        {
+          "id": "helene4",
+          "name": "Roter Schal",
+          "rare": 2
+        },
+        {
+          "id": "helene5",
+          "name": "Kompass der Geschwister",
+          "rare": 3
+        },
+        {
+          "id": "helene6",
+          "name": "Taucherhelm",
+          "rare": 1
+        },
+        {
+          "id": "helene7",
+          "name": "Kinderfoto",
+          "rare": 3
+        },
+        {
+          "id": "helene8",
+          "name": "Helenes Tagebuch",
+          "rare": 2
+        },
+        {
+          "id": "helene9",
+          "name": "Erdbeeren",
+          "rare": 1
+        }
+      ]
     }
   ],
   "people": {
